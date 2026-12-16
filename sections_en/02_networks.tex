@@ -1,0 +1,246 @@
+% =====================================================================
+%  Original pages 11-18: data bridges, schedule and regional nets
+% =====================================================================
+
+% ---------------------------------------------------------------- p. 11
+\pagina{Data Bridge Overview}
+
+\begin{bloque}[celeste]
+\textbf{North America--Europe Data Bridge}\par
+Established almost entirely on 20m, as this has the best chance of success over such a
+distance, while also being accessible to most people. Set up during the hours of
+1800--2000 GMT so as to take advantage of afternoon DX potential.
+\end{bloque}
+
+\begin{bloque}[crema]
+\textbf{North America--Australia Data Bridge}\par
+Established almost entirely on 80m, as this has the best chance of success over such a
+distance. This will limit users to those who have an 80m antenna system, but due to
+distance this is the best chance for reliable success. Set up during the hours of
+1200--1400 GMT due to 80m being most useful when both continents are in darkness
+(mostly), while also considering the feasibility of operating hours for those on a
+tight schedule.
+\end{bloque}
+
+\begin{bloque}[verdesuave]
+\textbf{Europe--Australia Data Bridge}\par
+Established on 20m, with an additional plan for 80m. Due to the long range, very short
+text-based options like JS8Call and VarAC will be most reliable. RTTY for blind
+transmissions or for maintaining comms when other modes are not ideal.
+\end{bloque}
+
+\begin{bloque}[rosafuerte]
+\textbf{Australia--South Pacific Data Bridge}\par
+Established on 20m, with an additional plan for 40m. Due to the combination of low
+population density and long range, most comms will have to use the traditional DX bands
+for “semi-local” comms to be reliable. 40m can also be used more effectively due to
+open ocean eliminating vegetation/terrain restricting ground waves. However, ocean
+conditions can also hinder transmissions, so relying on the F2 layer of traditional DX
+bands can also help to ensure reliable comms.
+\end{bloque}
+
+% ---------------------------------------------------------------- p. 12
+\pagina{GhostNet Schedule}
+
+\newcommand{\franja}[5]{% #1 row, #2 start, #3 end, #4 colour, #5 label
+  \fill[#4] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
+  \draw[black,line width=0.3pt] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
+  \node[anchor=west,font=\condfont\fontsize{7.5}{8}\selectfont] at (#3*0.5+0.08,-#1*0.62-0.23) {#5};}
+\newcommand{\rejilla}[1]{% #1 number of rows
+  \foreach \h in {0,...,24}{\draw[marco,line width=0.3pt] (\h*0.5,0.05) -- (\h*0.5,-#1*0.62-0.1);}
+  \foreach \h in {0,2,...,22}{\node[anchor=south,font=\condfont\fontsize{6.5}{7}\selectfont] at (\h*0.5+0.25,0.05) {\ifnum\h<10 0\fi\h00Z};}}
+
+\begin{center}
+{\impactfont\fontsize{15}{17}\selectfont Thursday}\par\vspace{1mm}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \rejilla{3}
+  \franja{0}{1}{3}{azulfuerte!80}{GhostNet North America (40m)}
+  \franja{1}{7}{9}{magenta!70}{GhostNet AUS (40m)}
+  \franja{2}{18}{20}{verdefuerte!80}{}
+  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {GhostNet EUR (40m)};
+\end{tikzpicture}
+
+\vspace{4mm}
+{\impactfont\fontsize{15}{17}\selectfont Saturday}\par\vspace{1mm}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \rejilla{4}
+  \franja{0}{8}{10}{amarillo}{AUS/PAC Data Bridge (20m, 40m)}
+  \franja{1}{12}{14}{magenta!70}{NA/AUS Data Bridge (20m, 80m)}
+  \franja{2}{18}{20}{verdefuerte!80}{}
+  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {NA/EUR Data Bridge (20m)};
+  \franja{3}{20}{22}{azulfuerte!80}{}
+  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (20*0.5-0.08,-3*0.62-0.23) {EUR/AUS Data Bridge (20m, 80m)};
+\end{tikzpicture}
+\end{center}
+
+\begin{bloque}[celeste]
+\textbf{Ad Hoc Crisis Nets}\par
+In the event GhostNet communications are needed, GhostNets can be established at will.
+Chances are, if a major incident is underway of grave importance, someone will be
+talking about it on GhostNet. Hopping on JS8Call to check for message traffic, or firing
+up Ion2G during a crisis is not only helpful for sharing information, but also great
+practice for when GhostNets might be needed for more substantial emergencies.
+\end{bloque}
+
+\begin{bloque}[arena]
+\textbf{Persistent Comms Networks}\par
+For those who have the resources to spare, simply keeping an eye on the predetermined
+JS8Call freqs throughout the day can be quite helpful. Setting up a receive-only JS8Call
+arrangement and just leaving it running all day and night can be a great way to receive
+critical indications and warnings of world events in real time. Though this may be a
+bit resource intensive for some, running JS8Call around the clock requires very little
+CPU power, especially in receive-only mode. Though it would be great to see JS8Call
+being used to share information 24/7, right now JS8 is more of a hobby for hams than a
+tool for circumventing censorship/targeting. However, in due time JS8Call’s unique
+characteristics are great for group messages, and the heartbeat feature is a very
+resilient way to make sure comms networks are functional at any time of day.
+\end{bloque}
+
+{\footnotesize Note that the time of day is listed in ZULU time (UTC). This means that
+the comm window can technically be across the International Date Line (and therefore the
+next day), depending on where you are in the world. For instance, the GhostNet for North
+America starts at 0100Z. This is technically the next day, on Friday morning ZULU time.
+Local to North America, this translates to Thursday night.\par}
+
+% ---------------------------------------------------------------- regional card
+% \tarjetaregional{Title}{h1}{h2}{h3}{h4}{h5}{Winlink start}{closing note}
+\newcommand{\tarjetaregional}[8]{%
+\pagina{#1}
+\begin{minipage}[t]{0.62\linewidth}\small
+Weekly HF radio communications network. For efficiency, this will largely be a data-only
+net, with voice comms only being used in an emergency to coordinate further link-ups.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.35\linewidth}\raggedleft
+{\impactfont\fontsize{13}{15}\selectfont Weekly Every Thursday Night}
+\end{minipage}
+
+\vspace{1.5mm}
+\renewcommand{\arraystretch}{1.1}%
+\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{4.2mm}|>{\Centering\arraybackslash}m{20mm}|L|}
+\hline
+\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{All Times GMT}} & \textbf{Details}\\ \hline
+\cellcolor{verdeclaro}\rotatebox{90}{\condfont\footnotesize #2--#3 UTC}
+& \cellcolor{verdeclaro}\textbf{JS8Call}\newline (40m)\newline NVIS\newline
+\textbf{7.107\,MHz}\newline\vspace{1mm}{\footnotesize Use Offsets to find a clear space to
+transmit. All messages along the band will be decoded anyway, so pick any offset that’s
+available.}
+& \cellcolor{verdeclaro}\footnotesize\textbf{NOTE: NOT STANDARD JS8 CONFIG, YOU MUST CHANGE
+THE FREQ!} Offset chosen based on availability. For standard message traffic,
+check-ins and POSREPs. Heartbeats sent below offset of 1000\,Hz. If many stations are
+present, JS8 can be used to allocate freqs for further comms. Groups shall be used to
+organize traffic and all stations shall monitor at minimum @GHOSTNET and @GSTFLASH.
+See below for complete list of Group Names.\\ \hline
+\cellcolor{amarilloclaro}\rotatebox{90}{\condfont\footnotesize #3--#4 UTC}
+& \cellcolor{amarilloclaro}\textbf{Winlink P2P}\newline (Vara, USB)\newline NVIS\newline
+\textbf{7.107\,MHz}
+& \cellcolor{amarilloclaro}\footnotesize Stations wishing to exchange emails may do so
+during this comm window. Use Vara HF Peer-to-Peer Connection with designated callsigns to
+avoid linking with formal Winlink nodes. Handshakes start at #7, data burst as long as
+it takes. Use the JS8Call window to determine callsigns, and the order of stations
+sending emails. Emails should be posted to outbox BEFORE comm window to maximize
+efficiency.\\ \hline
+\cellcolor{naranjaclaro}\rotatebox{90}{\condfont\footnotesize #4--#5 UTC}
+& \cellcolor{naranjaclaro}\textbf{RTTY}\newline\textbf{7.077\,MHz}\newline 45.45 Baud
+& \cellcolor{naranjaclaro}\footnotesize Use short RTTY bursts to transmit blindly to
+stations that missed check-in. Stations missing windows are to use RTTY presets on radio
+to communicate problem. If contact is re-acquired, can re-send critical msg traffic that
+was missed earlier. If so desired, RTTY can also be used to send traffic to SWL-only
+stations during this window.\\ \hline
+\cellcolor{rojoclaro}\rotatebox{90}{\condfont\footnotesize #5--#6 UTC}
+& \cellcolor{rojoclaro}\textbf{HF Voice}\newline Simplex LSB\newline (40m)\newline
+\textbf{7.190\,MHz}
+& \cellcolor{rojoclaro}\footnotesize\textbf{ONLY FOR USE IN A DIRE EMERGENCY, NOT A
+STANDARD NET.} HF voice freq shall be monitored for the last five minutes of all comm
+windows, no matter how the window flexes. If a station misses all prior check-ins,
+stations with highest likelihood of comm success will initiate voice calls for missing
+station as required. If station is expected to participate in the net, but is still not
+heard, proceed with Emergency PACE plan.\\ \hline
+\end{xltabular}
+
+\begin{bloquesin}[grisclaro]\footnotesize
+\textbf{@GHOSTNET} -- Generalized group for tagging routine messages. Also very useful for
+identifying callsigns not previously known.\par
+\textbf{@GN(Country Three Letter Code)(State Two-Letter Code)} -- For example: “@GNUSASC”
+is the GhostNet group for South Carolina, USA. For regional comms directed to a specific
+state. State-level organizations may choose to further divide into districts within a
+state or other geographic area.\par
+\textbf{@GSTFLASH} -- Emergency FLASH traffic: Any station in receipt of a GSTFLASH
+message shall transmit at once to highest level HQ within range via any means necessary.
+\end{bloquesin}
+
+{\footnotesize Though set up to be a weekly event, during contingent circumstances this
+plan can be used for battle tracking incidents as needed. #8\par}
+}
+
+% \tarjetapuentes{Title}{content}
+\newcommand{\tarjetapuentes}[2]{%
+\pagina{#1}
+\begin{bloque}[celestesuave]\small
+40 meters is a great band for region-wide communications. Long-range data links are
+perhaps best served by the more traditional DX bands, but 40m offers a good blend of
+range and ease-of-use as it is usually the lowest band of frequencies that most radio
+amateurs are capable of transmitting on regularly.
+\end{bloque}
+\hfill{\impactfont\fontsize{13}{15}\selectfont Weekly Every Saturday}\par
+#2
+\vfill
+\textbf{Notes} {\small (use this blank space for notes, such as converting comm windows
+into your local time):}\par
+\lineas{6}
+}
+\newcommand{\puente}[3]{% #1 colour, #2 name, #3 time slots
+  \begin{bloque}[#1]
+  \begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{22mm}L@{}}
+  \textbf{#2} & #3
+  \end{tabularx}
+  \end{bloque}}
+\newcommand{\franjajs}[3]{\textbf{#1 UTC} -- JS8Call Net on #2 @ \textbf{#3}.\newline
+  {\footnotesize Use same GhostNet groups and naming conventions as on previous page.}\newline}
+\newcommand{\franjaale}[1]{\textbf{#1 UTC} -- Ion2G ALE Comm Window.\newline
+  {\footnotesize Use provided config file for frequency list, or refer to Ion2G setup page
+  for complete frequency list.}\newline}
+
+% ---------------------------------------------------------------- p. 13-14 (North America)
+\tarjetaregional{GhostNet North America}{0100}{0130}{0200}{0230}{0300}{0135Z}%
+  {Due to Time Zones, these times are technically the next day (Friday). Locally to North
+  America, this comm window is Thursday Night.}
+
+\tarjetapuentes{North America Data Bridges}{%
+  \puente{amarilloclaro}{North America--Europe Data Bridge}{%
+    \franjajs{1800--1900}{20m}{14.107\,MHz}%
+    \franjaale{1900--2000}{\footnotesize Best for point-to-point comms between known
+    users/callsigns.}}
+  \puente{verdeclaro}{North America--Australia Data Bridge}{%
+    \franjajs{1200--1300}{20m}{14.107\,MHz}%
+    \franjaale{1300--1330}%
+    \franjajs{1330--1400}{80m}{3.575\,MHz}}}
+
+% ---------------------------------------------------------------- p. 15-16 (Europe)
+\tarjetaregional{GhostNet Europe}{1800}{1830}{1900}{1930}{2000}{1835Z}{}
+
+\tarjetapuentes{Europe Data Bridges}{%
+  \puente{amarilloclaro}{North America--Europe Data Bridge}{%
+    \franjajs{1800--1900}{20m}{14.107\,MHz}%
+    \franjaale{1900--2000}{\footnotesize Best for point-to-point comms between known
+    users/callsigns.}}
+  \puente{verdeclaro}{Europe--Australia Data Bridge}{%
+    \franjajs{2000--2100}{20m}{14.107\,MHz}%
+    \franjaale{2100--2130}%
+    \franjajs{2130--2200}{80m}{3.575\,MHz}}}
+
+% ---------------------------------------------------------------- p. 17-18 (Australia)
+\tarjetaregional{GhostNet Australia}{0700}{0730}{0800}{0830}{0900}{0735Z}{}
+
+\tarjetapuentes{Australia Data Bridges}{%
+  \puente{amarilloclaro}{North America--Australia Data Bridge}{%
+    \franjajs{1200--1300}{20m}{14.107\,MHz}%
+    \franjaale{1300--1330}%
+    \franjajs{1330--1400}{80m}{3.575\,MHz}}
+  \puente{verdeclaro}{Europe--Australia Data Bridge}{%
+    \franjajs{2000--2100}{20m}{14.107\,MHz}%
+    \franjaale{2100--2130}%
+    \franjajs{2130--2200}{80m}{3.575\,MHz}}
+  \puente{rosaclaro}{Australia--South Pacific Data Bridge}{%
+    \franjajs{0800--0900}{20m}{14.107\,MHz}%
+    \franjajs{0900--0930}{40m}{7.107\,MHz}%
+    \franjaale{0930--1000}}}

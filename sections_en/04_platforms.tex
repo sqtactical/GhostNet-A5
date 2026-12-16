@@ -1,0 +1,516 @@
+% =====================================================================
+%  Original pages 27-34
+% =====================================================================
+\newcommand{\rojo}[1]{{\color{magenta}\bfseries #1}}
+
+% ---------------------------------------------------------------- p. 27
+\pagina{Help! My JS8Call Isn’t Working!}
+
+Follow this checklist in the event your receive-only JS8Call setup is not working.
+
+\tit{SDR Functioning?}
+1 -- Check to see if your SDR is plugged in.\\
+2 -- If using a WebSDR, check that you have clicked the button to “start audio” within
+the web browser.
+
+\begin{minipage}[t]{0.52\linewidth}
+\tit{Check Audio Cables and Settings}
+1 -- If using Virtual Audio Cables, check to make sure that VBCable is selected as the
+output device.\\
+2 -- If using a physical USB SDR, check that your antenna connection has not become
+unscrewed, either at the SDR itself or the antenna.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.45\linewidth}\vspace{2mm}
+\includegraphics[width=\linewidth]{img/vbcable.png}\par
+\rojo{\small If using VBCable, your sound bar should look like this.}
+\end{minipage}
+
+\tit{Check Time Sync}
+1 -- Make sure you have run BKTTimeSync, and that a connection to an appropriate
+server/GPS has been made. Without super-accurate time, JS8Call will not decode messages
+as depicted below:
+
+\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth]{img/cascada.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\small
+\rojo{If messages are between the green lines on the waterfall, they will be decoded. If
+not, either your or the transmitting station’s time sync is off and no messages will be
+decoded.}\par\medskip
+\rojo{This is what a proper time sync should look like, all messages within the green.}
+\end{minipage}
+
+\tit{Check Audio Sources within JS8}
+1 -- Check to make sure your audio settings are appropriate for the SDR you are using.
+Depicted below is what your settings should look like if using VBCable with an online
+SDR:
+
+\begin{center}
+\includegraphics[width=0.9\linewidth]{img/js8_audio.png}
+\end{center}
+
+% ---------------------------------------------------------------- p. 28
+\pagina{Platform Overview}
+
+\begin{bloque}[js8]
+\textbf{JS8Call}\par
+Primarily an HF-based platform that, when installed on a computer linked to an HF radio,
+provides the operator with keyboard-to-keyboard texting capabilities. JS8 excels at
+weak-signal interception, and is well known for its comparatively user friendly
+interface. JS8 can also be used to relay messages to stations BLOS, and is also capable
+of sending automated “heartbeat” messages to all stations, providing instantaneous
+confirmation of range. Groups can also be established, creating ad hoc nets as needed,
+with every station being notified of a group message, regardless of that station’s
+callsign. As a result, JS8Call can be used to easily create medium-to-long range
+communications networks as needed. And if a person knows which Group to follow, it’s not
+necessary for everyone to know each other’s callsign. JS8 can also easily be used with
+custom, user-defined callsigns, in the event of a cataclysmic emergency. JS8 is ideal for
+monitoring 24/7 as it requires little power, and the automated Heartbeat messages
+periodically confirm that you are on the net. All the while, you can receive messages,
+including messages from all over the world via JS8 relays. By primarily staying on JS8,
+one’s own station can be readily available to relay others’ messages as well. Though far
+from perfect, JS8 is the closest to an all-in-one solution for medium-long range
+text-based comms.
+\end{bloque}
+
+\begin{bloque}[ion]
+\textbf{Ion2G HF-ALE}\par
+One of the most effective Automatic Link Establishment platforms for civilian HF radios.
+This program, when installed on a computer linked to an HF radio (with compatible
+antenna), allows operators to remove the guesswork of which HF band will work best for
+their intended communication. In short, ALE software such as this simply “scans” all of
+the HF bands, and automatically selects the best one for a link to be established between
+two or more radios. This provides the advantages of being very hard to direction find,
+and very resistant to jamming, albeit with a much more complex system that is relatively
+new to civilian HF radio. ALE is tough to implement on the civilian side of radio comms,
+but with better SDR-based radios, and easier to use software coming to the market, ALE
+technology is a very valuable addition to any comm plan. However, the somewhat
+developmental nature of ALE software is still not reliable enough to forgo the usual
+contingency communication methods (such as JS8Call), which are much more established,
+reliable, and easy for everyone to use with most hardware and antenna systems.
+\end{bloque}
+
+\begin{bloque}[winlink]
+\textbf{WinLink}\par
+The undisputed champion of HF data connections, WinLink is one of the only email clients
+for sending emails over HF radio. Comprising a global network of gateways, WinLink is
+one of the most reliable methods of sending emails with zero local infrastructure.
+However, there are some significant disadvantages. Any connection whatsoever to internet
+servers presents very serious data privacy and censorship concerns. Additionally,
+WinLink developers routinely verify callsigns on their platform, so using WinLink
+without an FCC-approved callsign, even during an emergency, will result in your account
+being deleted. We have verified this personally many times. Gatekeeping behavior such
+as this is normally a dealbreaker for reliable communications. However, WinLink can be
+used in Peer-to-Peer mode, completely bypassing WinLink gateways to send an email from
+one radio, to another. This eliminates the main benefit of using WinLink (the global
+network of internet gateways), but is censorship proof and hard to tamper with, either
+by authorities or by the developers themselves.
+\end{bloque}
+
+\begin{bloque}[mesh]
+\textbf{Meshtastic}\par
+A relatively new addition to the world of communications, Meshtastic has become the
+primary tool for communities centered around low-power mesh communications using DIY
+LoRa (Long Range) devices. The extremely low cost of equipment, and the compatibility of
+Meshtastic with the TAK suite of software has resulted in Meshtastic becoming an
+extremely popular platform for short-medium range text based communication, or
+CoT-style data exchange. Though this seems like a miracle platform, the nature of
+open-source, grassroots development undertaken by volunteers means that Meshtastic as an
+enterprise solution has had trouble getting out of the developmental phase. Meshtastic
+will be hard pressed to replace military-grade comms tools, and it is quite buggy at
+times. But Meshtastic is a fantastic, low-cost addition to any comm plan, and is one of
+the most reliable ways to run ATAK effectively without using cellular data.
+\end{bloque}
+
+% ---------------------------------------------------------------- p. 29
+\pagina{Ion2G Setup and Configuration}
+
+\tit{Standard Config Works}
+As you install Ion2G ALE, the base configuration works fine to make contacts. However,
+you will need to check a few settings to make sure everyone is on the same page.
+
+\begin{minipage}[t]{0.64\linewidth}\vspace{0pt}
+\textbf{1 -- Load Codeplug:} Without a codeplug, you will talk to no one. You have three
+main options: You can load the standard codeplug using the “Load from Web” button
+(requires an internet connection). You can also load the GhostNet codeplug which can be
+downloaded via a variety of sources. Or you can manually create a list of channels,
+choosing frequencies by hand. If you wish to manually recreate the GhostNet freqs without
+access to the digital file, you can do so easily on the next page.
+\par\medskip
+{\small\color{rojo}\bfseries
+· If you already have a Codeplug or are using the GhostNet Codeplug, select Load From
+File and choose the codeplug file.\\
+· If you are starting from scratch, and have internet access, you can load the standard
+codeplug here.\\
+· Without internet access or a codeplug file: Settings -> Channels -> click the Plus
+symbol on the upper right, and add in each channel manually.\par}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth]{img/ion2g_codeplug.png}
+\end{minipage}
+
+\begin{minipage}[t]{0.64\linewidth}\vspace{0pt}
+\textbf{2 -- Set Self Address:} It’s not super clear in the documentation, but you cannot
+transmit at all unless you set a self address for each of the networks you want to
+operate on. This setting is not cross-referenced with any database, so in the event of
+an apocalyptic emergency, or for MARS work, any callsign will be accepted by the
+software. To change this, click Settings -> ALE Self Addresses -> click Plus symbol at
+upper right to add New ALE Address.
+
+Put your callsign in the Address box, select a network in the drop down menu, and check
+the box marked Primary. You will need to create a Self Address for each of the networks
+you operate on. When using the standard codeplug, this means you will need 3 addresses,
+one for HFN, HLN, and HFN AQC. If using the GhostNet, you will need an additional address
+for that.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
+\includegraphics[width=\linewidth]{img/ion2g_direccion.png}\par
+{\small\color{rojo}\bfseries Put your callsign here and check this box.}\par\medskip
+\includegraphics[width=0.8\linewidth]{img/ion2g_canal.png}
+\end{minipage}
+
+\textbf{3 -- Check Audio Source:} This is not set automatically, you need to select your
+audio input and output manually. Go to Settings -> Audio and select the appropriate input
+and output audio sources from the drop down menus.
+
+\textbf{4 -- Check Radio CAT Control:} If you are familiar with setting up JS8Call or
+FT8, this should be familiar. This is found under Settings -> Radio Control. Make sure
+the appropriate radio is selected, along with the correct CI-V address, com port, and
+baud rate. If any of these settings do not match your radio, comms will not be
+successful.
+
+\textbf{5 -- Disable Bands not compatible with your antenna:} Using the standard
+codeplugs, BE CAREFUL! Most people do not have 160m, 80m, or 60m antennas, but these
+freqs are a part of the standard codeplugs. This means that your radio will try to
+transmit on these freqs, even if your antenna is not tuned for it. This can damage your
+transceiver.
+
+% ---------------------------------------------------------------- p. 30
+\pagina{GhostNet ALE Frequency List}
+
+If you would like to verify your codeplug, or make sure that you have input all channels
+correctly, below are the channels as they are set up in the codeplug file.
+
+\begin{minipage}[t]{0.44\linewidth}\vspace{0pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|l|r|}
+\hline
+\rowcolor{celeste}\textbf{Channel Name} & \textbf{Frequency (USB)}\\ \hline
+01GHOSTNET & 3598.5\,kHz\\ \hline
+02GHOSTNET & 7104.5\,kHz\\ \hline
+03GHOSTNET & 7106.5\,kHz\\ \hline
+04GHOSTNET & 7108.5\,kHz\\ \hline
+05GHOSTNET & 10128.5\,kHz\\ \hline
+06GHOSTNET & 14111.5\,kHz\\ \hline
+07GHOSTNET & 14113.5\,kHz\\ \hline
+08GHOSTNET & 14115.5\,kHz\\ \hline
+09GHOSTNET & 18108.5\,kHz\\ \hline
+10GHOSTNET & 28108.5\,kHz\\ \hline
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.52\linewidth}\vspace{0pt}\small
+\textbf{Note:} All of the frequencies are intended for data modes, not voice
+transmissions. This is for several reasons mostly pertaining to the efficiency of data
+transmissions.
+
+ALE, by its very nature, is not necessarily a low-power mode. Thus, smaller QRP
+transceivers will have trouble maintaining strong links with other ALE stations. By
+restricting ourselves to data-only modes during ALE nets, we can squeeze as much
+efficiency out of the system as possible. In other words, you will probably not be able
+to use Ion2G to make a voice phone call using a QRP radio. However, sending a text might
+be more feasible. Developments are being made in the world of ALE, and as technology
+improves more reliable links can be established by equipment that today is less than
+desirable.
+\end{minipage}
+
+\vspace{3mm}
+\begin{center}
+\includegraphics[width=0.95\linewidth]{img/ion2g_canales.png}
+\end{center}
+
+{\small This is a work-in-progress, so some problems may be reported with these freqs.
+Expect future updates to address any concerns that may be present with this rather new
+communications tool. ALE has been around for a long time, but as more people begin to
+use it, more problems become exposed. Consider these freqs to be a sort of Early Alpha
+version as we begin to implement ALE more heavily.\par}
+
+\begin{center}
+{\impactfont\fontsize{22}{24}\selectfont\color{magenta!60} WORKING DRAFT}
+\end{center}
+
+% ---------------------------------------------------------------- p. 31
+\pagina{GhostNet Receive-Only Options}
+
+Persons limited by a lack of license or transceiver, but still desiring to participate
+in GhostNets can set up a receive-only station to listen in on transmissions. Though
+there are many ways of doing this, a common setup requires the following:
+
+\begin{bloque}[naranjaclaro]
+\textbf{Needed Hardware}\par
+\textbf{1 -- Software Defined Radio with a Windows (or Linux) PC to run it:} A simple SDR
+dongle can be configured to receive HF radio transmissions. Some SDRs are more efficient
+on HF frequencies, but with an appropriate antenna any SDR should be sufficient.\par
+\textbf{2 -- HF Antenna:} Suitable for the frequencies you wish to receive. HF antennas
+for receiving can be built more easily than ones used for transmitting, and in a pinch a
+long, random length of wire will work (albeit, not very well).\par
+\textbf{3 -- GPS Receiver:} A simple USB GPS dongle will function perfectly. You may need
+to install specific USB drivers to allow it to function on your particular operating
+system.
+\end{bloque}
+
+\begin{bloque}[celestesuave]
+\textbf{Needed Software}\par
+\textbf{1 -- A simple SDR software package:} A common option is SDR\# (also known as
+SDRSharp). This will be used for a variety of tasks, but mostly to ensure that your HF
+antenna and audio settings are functional.\par
+\textbf{2 -- Virtual Audio Cable:} A common option is VBAudio Cable. Radio signals are
+received by your SDR, where they are displayed as audio. That audio has to be input into
+the appropriate software in order to be decoded. If your radio isn’t “piped in” to
+software that will hear it, no communications will be heard. Since our SDR is a device
+plugged in to a USB hub, we have to make this connection virtually, with software.
+VBAudio cable allows the audio from the SDR to be input into JS8Call, instead of coming
+out of your computer’s speakers.\par
+\textbf{3 -- JS8Call:} The main software package for decoding the bulk of our GhostNet
+signals, which use the JS8 protocol. This program will decode the audio that is fed into
+it (the audio that comes from your SDR) into plain text.\par
+\textbf{4 -- FLRig and FLDigi:} Supplementary software that decodes a variety of other
+signals, such as Radio Teletype or RTTY, instead of the JS8 protocol. Needed for GhostNet
+comm windows that require decoding RTTY.\par
+\textbf{5 -- BKTTimeSync:} Software to set your computer’s time to accurate GPS time.
+Necessary to decode JS8Call messages which rely on a very accurate clock.\par
+\textbf{6 -- Zadig:} Software to install the proper driver for your SDR device.
+\end{bloque}
+
+\tit{Simplified Setup Checklist for Receive-Only JS8Call}
+{\small
+\textbf{1 -- Install SDR\# and Complete Setup:} Install SDR Software, install appropriate
+drivers for your SDR dongle.\\
+\textbf{2 -- Open VBCable:} Download VBAudio Cable, open the .exe file, and install the
+driver.\\
+\textbf{3 -- Insert SDR, launch Driver Replacement:} Plug in your antenna to the SDR,
+insert your SDR into an open USB port, and use Zadig to install the proper driver for
+your SDR (Windows will automatically install the incorrect driver for most SDRs, so
+Zadig is needed to correct this mistake).\\
+\textbf{4 -- Note Com Port:} With your SDR dongle inserted into your PC, open Device
+Manager and ensure that your SDR shows up under Ports. Note the Comm Port number.\\
+\textbf{5 -- Open SDR\#:} Confirm the SDR is working by clicking Settings -> Device, and
+from the drop down menu, select your SDR device. You should see signals coming in on the
+waterfall. This program is necessary to receive signals using your SDR (if you don’t want
+to use FLRig/FLDigi). You can pipe the audio from SDR\# directly into JS8Call using
+VBCable.\\
+\textbf{6 -- Install and open BKTTimeSync:} This will sync your PC clock to the most
+accurate time, required for JS8Call to decode messages. This app will require an
+internet connection (not ideal) or a GPS dongle/internal GPS on your computer/tablet.
+Alternatively, you can use the Automatic Time Drift function in JS8.\\
+\textbf{7 -- Install and Open JS8Call:} Follow the prompts for installation. When prompted
+to select a rig, choose “none”. Open File -> Settings -> Audio, and under the Input drop
+down menu, make sure to select the VBAudio OUTPUT. Remember, your SDR (using the VBAudio
+cable software) is OUTPUTTING audio, which needs to be piped in to the INPUT of JS8Call.
+This “connects” the audio cable so that JS8Call can hear the signals that are being
+received by your SDR. You should now begin decoding JS8 signals.\\
+\textbf{8 -- Install and open FLRig and FLDigi:} These can be set up in a similar fashion
+as JS8Call. FLDigi can be used to send and receive RTTY messages (along with many other
+data modes). A receive-only arrangement can be established using FLDigi as well.\par}
+
+% ---------------------------------------------------------------- p. 32
+\pagina{Last-Ditch Receive-Only Options}
+
+Unfortunately, the sharp reality is that most people will simply not take the
+appropriate precautions to establish a comm plan before comms are lost. Most people will
+simply be caught unaware and uninformed in the event of an incident of some kind taking
+out internet servers, cellular networks, or satellite ground control stations.
+Nevertheless, how can we help these people at minimum receive some communications?
+
+The tips below are a suggested standard for absolute last-ditch communications methods,
+to be used by those who have not taken measures to get on HF radio.
+
+\tit{You Still Need a Radio!}
+Preferably, every prepared citizen should own a small battery powered Shortwave radio.
+These radios can usually receive most radio transmissions on Earth. If you have a
+shortwave radio, here’s what’s worth monitoring:
+
+{\footnotesize\renewcommand{\arraystretch}{1.1}
+\begin{xltabular}{\linewidth}{|>{\RaggedRight\arraybackslash}m{17mm}|>{\RaggedRight\arraybackslash}m{33mm}|L|}
+\hline
+\rowcolor{celestepalido}\textbf{The Gear You Have} & \textbf{What You Can Receive} & \textbf{Best Practices}\\ \hline
+\textbf{Simple Shortwave Receiver} &
+- Global news reports\newline
+- Any voice comms transmitted by hams on amateur freqs\newline
+- All commercial AM/FM signals\newline
+- With a 3.5\,mm aux cable and a USB sound card, can be used as a primitive receiver for
+JS8/FT8/RTTY messages (which are decoded on a computer). &
+- Try scanning every hour for the first 24 hrs following an incident. Though this will
+burn through battery power, most shortwave receivers store the frequencies on which they
+received transmissions. In short, if you let your receiver scan for a while (or run the
+scan function throughout the day, as band conditions change), it will build a library of
+channels that you can quickly change between. Not all shortwave receivers do this
+efficiently, so check your specific model to determine if it’s worth it.\newline
+- At minimum, scan the airwaves with your receiver at sunrise and sunset. This conserves
+maximum battery power, and also creates a standard plan for those who may be blindly
+transmitting to others in their local area.\\ \hline
+\textbf{Software Defined Radio (with antenna and Windows/Linux PC)} &
+- All digital HF data modes\newline
+- Most digital voice modes\newline
+- Almost every radio signal in existence (depending on the SDR)\newline
+- Weather satellite imagery\newline
+- Weather balloon data\newline
+- Aircraft ACARS data\newline
+- ADS-B/Mode S data &
+SDRs have infinite uses. Scanning utilities are useful for local traffic. Can also be
+used to decode modes like RTTY and JS8Call in listen-only modes. Requires a computer to
+process signals.\\ \hline
+\textbf{Analog VHF/UHF Transceiver (such as a Baofeng)} &
+- Unencrypted, analog local radio traffic\newline
+- NOAA Weather Radio\newline
+- Local amateur radio repeaters\newline
+- Aviation and Marine traffic &
+When not used for limited communications, analog VHF/UHF radios are very useful for
+scanning local freqs or monitoring local ham radio repeaters for information.\\ \hline
+\textbf{Handheld Scanner} &
+- Trunked radio signals, such as public service traffic\newline
+- All publicly available governmental agency frequencies\newline
+- All common radio signals used for voice communications &
+Scanning local radio traffic persistently is beneficial for local events. Be mindful of
+battery usage.\\ \hline
+\end{xltabular}}
+
+% ---------------------------------------------------------------- p. 33
+% Same layout as the original sheet: two tables per page (rural and urban
+% SOI), "Band and Mode" column (31 %) and a "Details" grid of data cells.
+\newlength{\bzq}\newlength{\bdr}\newlength{\bgap}\newlength{\bmedia}
+\newlength{\bcel}\setlength{\bcel}{1.3pt}% cell rule (grid like the original)
+\setlength{\bgap}{-\bcel}
+\newcommand{\fijarbanda}{%
+  \setlength{\bzq}{0.31\linewidth}%
+  \setlength{\bdr}{\dimexpr\linewidth-\bzq-14pt-3\arrayrulewidth\relax}%
+  \setlength{\bmedia}{\dimexpr(\bdr+\bcel)/2\relax}}
+\newcommand{\casilla}[2]{% #1 total width, #2 text
+  {\setlength{\fboxsep}{2pt}\setlength{\fboxrule}{\bcel}%
+   \fbox{\makebox[\dimexpr#1-4pt-2\bcel\relax][l]{\rule[-0.36em]{0pt}{1.26em}#2}}}}
+\newcommand{\pardatos}[2]{%
+  \hbox to \bdr{\casilla{\bmedia}{#1}\kern-\bcel\casilla{\bmedia}{#2}}\vskip\bgap}
+\newcommand{\datoancho}[1]{\hbox to \bdr{\casilla{\bdr}{#1}}\vskip\bgap}
+\newcommand{\casillaclave}[2]{%
+  \hbox to \bdr{{\setlength{\fboxsep}{2pt}\setlength{\fboxrule}{\bcel}%
+   \fbox{\parbox[t][#1][t]{\dimexpr\bdr-4pt-2\bcel\relax}{\normalbaselines\normalsize
+     \impactfont\Clave\hfill{\normalfont\fontsize{8}{8}\selectfont *Remove spaces when loading*}\par
+     \vspace{2pt}{\ttfamily\bfseries\fontsize{9.3}{11}\selectfont #2}}}}}}
+\newcommand{\Clave}{Key:}
+\newcommand{\proword}[2]{{\impactfont\fontsize{#1}{#1}\selectfont
+  \contourlength{0.75pt}\contour{black}{#2}}}
+\newcommand{\soloemergencia}{THIS IS NOT A STANDARD NET, ONLY FOR USE IN A SCENARIO IN
+  WHICH FCC AMATEUR RADIO REGULATIONS NO LONGER EXIST.}
+\newcommand{\filabanda}[4]{%
+  \cellcolor{#2}\begin{minipage}[c][#1][s]{\bzq}#3\end{minipage} &
+  \cellcolor{#2}\begin{minipage}[c][#1][c]{\bdr}\offinterlineskip\impactfont
+    \fontsize{10}{10}\selectfont #4\end{minipage}\\ \hline}
+\newcommand{\titulosoi}[1]{%
+  \noindent{\titfont\fontsize{19.5}{20}\selectfont #1}\hfill
+  {\fontsize{7.5}{8.1}\selectfont\itshape\begin{tabular}[b]{@{}r@{}}
+    *Australia/Pacific, use USA freqs*\\ *Africa, use EUR freqs*
+  \end{tabular}}\par\vspace{1pt}}
+% \tablabanda{title}{band}{digital data}{digital proword}{analog data}
+%            {analog proword}{encrypted data}{encrypted proword}
+\newcommand{\tablabanda}[8]{%
+  \titulosoi{#1}%
+  {\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1}%
+   \setlength{\arrayrulewidth}{1.6pt}\fijarbanda
+  \noindent\begin{tabular}{|l|l|}
+  \hline
+  \makebox[\bzq]{\impactfont\fontsize{10}{10}\selectfont\rule[-0.4em]{0pt}{1.4em}Band and Mode} &
+  \makebox[\bdr]{\impactfont\fontsize{10}{10}\selectfont Details}\\ \hline
+  \filabanda{26.5mm}{verdeclaro}{%
+    {\Centering\impactfont\fontsize{18}{18}\selectfont #2 DIGITAL\par}
+    \vspace{1.5pt}{\Centering\fontsize{9}{9}\selectfont DMR TIER II STANDARD\par}
+    \vfill{\bfseries\fontsize{11}{11}\selectfont PROWORD:\par}\vspace{2pt}
+    {\color{verdefuerte}\proword{19}{#4}\par}\vspace{3.5pt}}{#3}
+  \filabanda{15mm}{amarilloclaro}{%
+    \vspace{1pt}{\Centering\impactfont\fontsize{18}{18}\selectfont #2 ANALOG\par}\vfill
+    {\bfseries\fontsize{11}{11}\selectfont PROWORD: }{\color{amarillo}\proword{16}{#6}}\par
+    \vspace{3.5pt}}{#5}
+  \filabanda{41mm}{rojoclaro}{%
+    \vspace{1pt}{\Centering\impactfont\fontsize{17}{17}\selectfont ENCRYPTED #2\par}
+    \vspace{1.5pt}{\Centering\fontsize{9}{10}\selectfont DMR TIER II STANDARD\\
+    {\fontsize{10}{11}\selectfont AES-256}\par}
+    \vfill{\Centering\bfseries\fontsize{7.6}{8.6}\selectfont\soloemergencia\par}\vfill
+    {\bfseries\fontsize{11}{11}\selectfont PROWORD:\par}\vspace{2pt}
+    {\color{magenta}\proword{19}{#8}\par}\vspace{3.5pt}}{#7}
+  \end{tabular}\par}}
+
+\paginasintitulo{Band and Mode Details}
+
+\tablabanda{Rural Line-of-Sight SOI}{VHF}%
+{\pardatos{USA TX: 145.105 MHz}{USA RX: 145.105 MHz}%
+ \pardatos{EUR TX: 145,105 MHz}{EUR RX: 145,105 MHz}%
+ \pardatos{Color Code: 7}{Timeslot/Repeater Slot: 1}%
+ \pardatos{Groupcall ID Number}{1105}}{SPARROW}%
+{\pardatos{USA TX: 146.105 MHz}{USA RX: 146.105 MHz}%
+ \pardatos{EUR TX: 144,605 MHz}{EUR RX: 144,605 MHz}}{DENALI}%
+{\pardatos{USA TX: 147.105 MHz}{USA RX: 147.105 MHz}%
+ \pardatos{EUR TX: 145,605 MHz}{EUR RX: 145,605 MHz}%
+ \pardatos{Color Code: 7}{Timeslot/Repeater Slot: 1}%
+ \pardatos{Groupcall ID Number}{1107}%
+ \casillaclave{11.5mm}{33 91 A8 A9 59 77 C2 D2 B8 43 E4 65 83 89 C3 01\\
+   9F A8 C7 0F 80 B6 B7 03 BB AE 25 41 4E FD 56 4E}}{SAHARA}
+
+\vfill
+\tablabanda{Urban Line-of-Sight SOI}{UHF}%
+{\pardatos{USA TX: 445.105 MHz}{USA RX: 445.105 MHz}%
+ \pardatos{EUR TX: 436,105 MHz}{EUR RX: 436,105 MHz}%
+ \pardatos{Color Code: 7}{Timeslot/Repeater Slot: 1}%
+ \pardatos{Groupcall ID Number}{1105}}{BLUEJAY}%
+{\pardatos{USA TX: 446.105 MHz}{USA RX: 446.105 MHz}%
+ \pardatos{EUR TX: 437,105 MHz}{EUR RX: 437,105 MHz}}{EVEREST}%
+{\pardatos{USA TX: 447.105 MHz}{USA RX: 447.105 MHz}%
+ \pardatos{EUR TX: 438,105 MHz}{EUR RX: 438,105 MHz}%
+ \pardatos{Color Code: 7}{Timeslot/Repeater Slot: 1}%
+ \pardatos{Groupcall ID Number}{1107}%
+ \casillaclave{11.5mm}{D0 49 E2 0C B4 3A 19 52 2A 0D 8D BE EB F3 74 C0\\
+   5A A0 C7 7D 08 F5 A9 0D 09 35 27 EF 62 EC DE 88}}{ATACAMA}
+
+\vfill
+
+% ---------------------------------------------------------------- p. 34
+\pagina{GhostMesh}
+
+\begin{bloque}[naranjaclaro]
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+{\impactfont\fontsize{15}{17}\selectfont MESHTASTIC}\par\vspace{1mm}
+\includegraphics[width=\linewidth]{img/qr_ghostmesh.png}\par
+\textbf{PROWORD:} {\impactfont\large SANDMAN}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\linewidth}\vspace{0pt}\small
+\textbf{Important!} Make sure you set up a personal Meshtastic channel BEFORE scanning
+this QR code. This will prevent this channel from importing in as your “Channel 0”,
+which may result in your GPS location being shared with the net.\par
+ALWAYS SCAN THIS QR CODE FROM WITHIN THE MESHTASTIC APP, NOT A RANDOM QR SCANNER.
+Always ensure that for GhostNet Meshtastic nodes, your GPS location data is not shared
+with the net. Always remember, since this channel is available to the public, sensitive
+data should not be shared over this channel.\par\medskip
+\textbf{915\,MHz for USA} (other regions, use permitted ISM band).\par\medskip
+Mode: LONG\_FAST\\
+Frequency Slot: 20\\
+Channel Name: GhostMesh\\
+Channel Key:\\
+{\ttfamily\scriptsize u99Hy2GbFLPhP36QGT7VOF8iF6zQs+Lto7hI6itNv/I=}
+\end{minipage}
+\end{bloque}
+
+\begin{bloque}[salmon]\small
+\textbf{BE ADVISED:} Scanning this QR code may override your existing Meshtastic
+settings. Make sure to save your pre-existing channel data BEFORE importing the
+GhostMesh channel.
+\end{bloque}
+
+\begin{bloque}[naranjaclaro]
+{\impactfont\fontsize{15}{17}\selectfont PERSONAL/TEAM MESHTASTIC}\par
+\textbf{PROWORD:} \rule{40mm}{0.4pt}\par\vspace{2mm}
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+\fcolorbox{black}{white}{\rule{0pt}{42mm}\rule{42mm}{0pt}}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.51\linewidth}\vspace{0pt}\small
+Before laminating, print and paste your personal Meshtastic channel settings here in
+the space provided. This will ensure you always have a paper copy of your personal
+Meshtastic channels and encryption data.
+\end{minipage}
+\end{bloque}

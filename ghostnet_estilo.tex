@@ -1,0 +1,356 @@
+% =====================================================================
+%  GhostNet 1.5 -- edicion en castellano, formato A5
+%  Estilo que imita el maquetado original de S2 Underground
+%  (marco de corte gris, titulos en Minion Pro versalitas, apartados
+%   en Impact, texto en Bahnschrift SemiCondensed, bloques pastel).
+%  Medidas: las del original (4x6 pulgadas) escaladas a A5 (x1,38).
+%  Compilar con XeLaTeX (en Overleaf: Menu > Compiler > XeLaTeX).
+% =====================================================================
+\documentclass[10pt]{article}
+
+\usepackage[a5paper,top=3.2mm,bottom=6.5mm,left=5mm,right=5mm,
+            headheight=0pt,headsep=0pt,footskip=0pt]{geometry}
+
+% ---------- Idioma de la edicion ----------
+% Cada archivo principal puede poner \def\idioma{en} antes de \input{ghostnet_estilo}.
+% Sin nada, la edicion es en castellano.
+\providecommand{\idioma}{es}
+\def\idiomaingles{en}
+\newif\ifingles
+\ifx\idioma\idiomaingles \inglestrue \fi
+
+% ---------- Fuentes ----------
+% Si existe la carpeta fuentes/ con las fuentes del original (Bahnschrift,
+% Minion Pro, Impact, Consolas; son comerciales y NO se distribuyen), se usan.
+% Si no, se usan fuentes libres incluidas en TeX Live / Overleaf:
+% IBM Plex Sans Condensed, EB Garamond, Roboto Condensed e Inconsolata.
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\IfFileExists{fuentes/Bahnschrift-SemiCondensed.ttf}{%
+% Texto: Bahnschrift SemiCondensed, como en el original
+\setmainfont{Bahnschrift}[
+  Path=fuentes/, Extension=.ttf,
+  UprightFont=*-SemiCondensed, BoldFont=*-SemiCondensedBold,
+  ItalicFont=*-SemiCondensed, ItalicFeatures={FakeSlant=0.18},
+  BoldItalicFont=*-SemiCondensedBold, BoldItalicFeatures={FakeSlant=0.18}]
+\setsansfont{Bahnschrift}[
+  Path=fuentes/, Extension=.ttf,
+  UprightFont=*-SemiCondensed, BoldFont=*-SemiCondensedBold,
+  ItalicFont=*-SemiCondensed, ItalicFeatures={FakeSlant=0.18},
+  BoldItalicFont=*-SemiCondensedBold, BoldItalicFeatures={FakeSlant=0.18}]
+\setmonofont{Consolas}[Path=fuentes/, Extension=.ttf, BoldFont=*-Bold]
+% Titulos de pagina y portada: Minion Pro con versalitas
+\newfontfamily\titfont{MinionPro-Regular}[Path=fuentes/, Extension=.otf,
+  Letters=SmallCaps, Numbers=OldStyle]
+\newfontfamily\impactfont{Impact}[Path=fuentes/, Extension=.ttf]
+\newfontfamily\condfont{Bahnschrift}[Path=fuentes/, Extension=.ttf,
+  UprightFont=*-Condensed, BoldFont=*-CondensedBold]
+\newfontfamily\semifont{Bahnschrift}[Path=fuentes/, Extension=.ttf,
+  UprightFont=*-SemiBold, BoldFont=*-Bold]
+}{%
+% Fuentes libres (sustitutas con un aspecto parecido)
+\setmainfont{IBMPlexSansCondensed}[Extension=.otf, Scale=0.97,
+  UprightFont=*-Regular, BoldFont=*-SemiBold,
+  ItalicFont=*-Italic, BoldItalicFont=*-SemiBoldItalic]
+\setsansfont{IBMPlexSansCondensed}[Extension=.otf, Scale=0.97,
+  UprightFont=*-Regular, BoldFont=*-SemiBold,
+  ItalicFont=*-Italic, BoldItalicFont=*-SemiBoldItalic]
+\setmonofont{Inconsolatazi4}[Extension=.otf,
+  UprightFont=*-Regular, BoldFont=*-Bold]
+\newfontfamily\titfont{EBGaramond}[Extension=.otf, UprightFont=*-Regular,
+  Letters=SmallCaps, Numbers=OldStyle]
+\newfontfamily\impactfont{RobotoCondensed}[Extension=.otf,
+  UprightFont=*-Bold, BoldFont=*-Bold]
+\newfontfamily\condfont{IBMPlexSansCondensed}[Extension=.otf,
+  UprightFont=*-Regular, BoldFont=*-Bold]
+\newfontfamily\semifont{IBMPlexSansCondensed}[Extension=.otf,
+  UprightFont=*-SemiBold, BoldFont=*-Bold]
+}
+
+\ifingles
+  \usepackage[english]{babel}
+\else
+  \usepackage[spanish,es-noshorthands,es-nolists]{babel}
+\fi
+
+% ---------- Paquetes ----------
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc,positioning,shapes.geometric}
+\usepackage{eso-pic}
+\usepackage{contour}\contourlength{0.9pt}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xltabular}
+\setlength{\LTpre}{1ex}\setlength{\LTpost}{1ex}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{ragged2e}
+\usepackage[most]{tcolorbox}
+\usepackage{xurl}
+\usepackage{hyperref}
+% Texto segun el idioma: \esen{castellano}{ingles}
+\newcommand{\esen}[2]{\ifingles #2\else #1\fi}
+
+% ---------- Credito de esta edicion (un solo sitio para cambiarlo) ----------
+\providecommand{\usuariogithub}{@sqtactical}
+\providecommand{\fechaedicion}{\esen{diciembre de 2026}{December 2026}}
+\newcommand{\creditoadaptacion}{\esen{Traducción por \usuariogithub}%
+  {A5 adaptation by \usuariogithub}}
+
+\hypersetup{hidelinks, bookmarksnumbered=false}
+\AtBeginDocument{\hypersetup{
+  pdftitle={\esen{GhostNet 1.5 - Edición en castellano (A5)}{GhostNet 1.5 - A5 edition}},
+  pdfauthor={S2 Underground; \creditoadaptacion}}}
+
+% ---------- Colores tomados del PDF original ----------
+\definecolor{marco}{HTML}{BDB8AD}       % marco de corte de cada pagina
+\definecolor{grisportada}{HTML}{939598}
+\definecolor{adaptacion}{HTML}{004D40}  % "texto en verde" (adaptaciones)
+\definecolor{azulfuerte}{HTML}{0072B2}
+\definecolor{verdefuerte}{HTML}{22A947}
+\definecolor{verdeemcon}{HTML}{319C47}
+\definecolor{magenta}{HTML}{D81B60}
+\definecolor{amarillo}{HTML}{FDD24B}
+\definecolor{naranja}{HTML}{F45D04}
+\definecolor{rojo}{HTML}{ED2124}
+% pasteles
+\definecolor{rosa}{HTML}{F1D2D2}
+\definecolor{melocoton}{HTML}{FDDFCD}
+\definecolor{celeste}{HTML}{CCE3F0}
+\definecolor{celestesuave}{HTML}{D9EAF4}
+\definecolor{celestepalido}{HTML}{E6F1F7}
+\definecolor{crema}{HTML}{FEF6DB}
+\definecolor{verdeclaro}{HTML}{DDECDB}
+\definecolor{verdesuave}{HTML}{D3E7D0}
+\definecolor{amarilloclaro}{HTML}{FFF8E4}
+\definecolor{naranjaclaro}{HTML}{FDE7D9}
+\definecolor{rojoclaro}{HTML}{F5DDDD}
+\definecolor{rosafuerte}{HTML}{F7D1DF}
+\definecolor{rosaclaro}{HTML}{F9DDE7}
+\definecolor{grisclaro}{HTML}{EBEAE7}
+\definecolor{arena}{HTML}{F4E7D8}
+\definecolor{si}{HTML}{CBE6D1}
+\definecolor{quiza}{HTML}{FEF4D2}
+\definecolor{no}{HTML}{EEC6C6}
+\definecolor{sigint}{HTML}{E8D5D5}
+\definecolor{imint}{HTML}{E1DDD1}
+\definecolor{masint}{HTML}{F2F1EF}
+\definecolor{osint}{HTML}{CCDBD9}
+\definecolor{js8}{HTML}{B2D5E8}
+\definecolor{ion}{HTML}{FCCEB4}
+\definecolor{winlink}{HTML}{FEF1C9}
+\definecolor{mesh}{HTML}{DDC0C0}
+\definecolor{equipoazul}{HTML}{BFDCEC}
+\definecolor{equipogris}{HTML}{D9D5C6}
+\definecolor{equipoverde}{HTML}{BFD2CF}
+\definecolor{equiporosa}{HTML}{E2CACA}
+\definecolor{equipoarena}{HTML}{F1E1CF}
+\definecolor{equipoverde2}{HTML}{CAE2C6}
+\definecolor{salmon}{HTML}{FCD6C0}
+
+% ---------- Texto ----------
+% Original: texto 7/7 pt, cajas 6,5 pt, notas 6 y 5 pt -> x1,35 en A5
+\renewcommand\normalsize{\fontsize{9.3}{9.5}\selectfont}
+\normalsize
+\renewcommand\small{\fontsize{8.8}{9.4}\selectfont}
+\renewcommand\footnotesize{\fontsize{8.1}{8.7}\selectfont}
+\renewcommand\scriptsize{\fontsize{6.9}{7.5}\selectfont}
+\renewcommand\large{\fontsize{11.5}{12.5}\selectfont}
+\renewcommand\Large{\fontsize{13.5}{15}\selectfont}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.3ex plus 0.3ex}
+\setlist{nosep,leftmargin=*,itemsep=0.25ex}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\renewcommand\tabularxcolumn[1]{m{#1}}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{C}{>{\Centering\arraybackslash}X}
+\arrayrulecolor{black}
+\emergencystretch=2em
+\pagestyle{empty}
+\frenchspacing
+
+% ---------- Marco de corte y numero de pagina (como el original) ----------
+\newif\ifmostrarnum \mostrarnumtrue
+\AddToShipoutPictureFG{\AtPageLowerLeft{%
+  \begin{tikzpicture}[x=1pt,y=1pt]
+    \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+    \draw[marco,line width=4pt] (2pt,2pt) rectangle (\paperwidth-2pt,\paperheight-2pt);
+    \ifmostrarnum
+      \node[anchor=base east,inner sep=0pt,font=\fontsize{8}{8}\selectfont]
+        at (\paperwidth-5mm,2.6mm) {\thepage};
+    \fi
+  \end{tikzpicture}}%
+  \global\mostrarnumtrue}
+
+% ---------- Titulos ----------
+% Cada pagina del original es una "tarjeta" con su titulo en Minion Pro
+% versalitas (18 pt en 4x6 -> 24,5 pt en A5) arriba a la izquierda.
+\newcommand{\fuentetitulo}{\titfont\fontsize{24.5}{24.5}\selectfont}
+\newcommand{\pagina}[1]{%
+  \clearpage\normalsize\setlength{\parskip}{0.3ex plus 0.3ex}\gdef\fuentebloque{\normalsize}
+  \phantomsection\addcontentsline{toc}{section}{#1}%
+  \noindent{\fuentetitulo #1\par}%
+  \vspace{0.3mm}}
+% Titulo con el aviso rosa de "documento sensible" a la derecha
+\newcommand{\paginaconnota}[1]{%
+  \clearpage\normalsize\setlength{\parskip}{0.3ex plus 0.3ex}\gdef\fuentebloque{\normalsize}
+  \phantomsection\addcontentsline{toc}{section}{#1}%
+  \noindent{\fuentetitulo #1}\hfill
+  {\setlength{\fboxsep}{1.5pt}\setlength{\fboxrule}{\grosor}%
+   \fcolorbox{black}{rosa}{\parbox[b]{36mm}{\fontsize{7.3}{7.9}\selectfont
+   \esen{\textbf{NOTA: una vez rellenado, ¡es un documento sensible!} Prevé cómo
+   destruirlo para no perder datos personales.}{\textbf{NOTE: When filled out, this
+   is a sensitive document!} Consider destruction procedures to prevent loss of PII.}}}}\par
+  \vspace{0.6mm}}
+% Pagina sin titulo visible (solo marcador del PDF)
+\newcommand{\paginasintitulo}[1]{%
+  \clearpage\normalsize\setlength{\parskip}{0.3ex plus 0.3ex}\gdef\fuentebloque{\normalsize}
+  \phantomsection\addcontentsline{toc}{section}{#1}}
+% Titulo de pagina sin salto (continuacion en la misma hoja)
+\newcommand{\paginacont}[1]{%
+  \par\vspace{2.5mm}\noindent{\fuentetitulo #1\par}\vspace{0.3mm}}
+% Pagina algo mas apretada (cuando el texto no cabe por poco): \compacto tras \pagina{}
+\newcommand{\fuentebloque}{\normalsize}
+\newcommand{\compacto}{\fontsize{8.9}{9.02}\selectfont\setlength{\parskip}{0.15ex plus 0.2ex}%
+  \gdef\fuentebloque{\fontsize{8.9}{9.02}\selectfont}}
+% Encabezado de apartado (Impact 10 pt en el original -> 13,5 pt)
+\newcommand{\tit}[1]{\par\addvspace{0.8ex}{\impactfont\fontsize{13.5}{14.5}\selectfont #1\par}\nopagebreak\vspace{0.1ex}}
+% Encabezado en linea (Impact, como "The Need for Aliases")
+\newcommand{\titl}[1]{{\impactfont\fontsize{12}{12}\selectfont #1}\enspace}
+\newcommand{\verde}[1]{{\color{adaptacion}#1}}
+\newcommand{\aviso}[1]{\par\addvspace{1ex}{\bfseries #1}\par}
+% Nota de la traduccion (adaptaciones para Espana / Region 1 IARU)
+\newcommand{\ndt}[1]{{\small\itshape [N.\,del\,T.: #1]}}
+
+% ---------- Grosor de lineas (el original usa ~1 pt en 4x6 -> ~1,1 pt en A5) ----------
+\newlength{\grosor}\setlength{\grosor}{1.1pt}
+\newlength{\grosorfino}\setlength{\grosorfino}{0.85pt}
+\setlength{\arrayrulewidth}{\grosor}
+\AtBeginDocument{\setlength{\arrayrulewidth}{\grosor}}
+
+% ---------- Bloques de color ----------
+\newtcolorbox{bloque}[1][rosa]{enhanced, breakable, colback=#1, colframe=black,
+  boxrule=\grosor, arc=0pt, outer arc=0pt, left=1.6mm, right=1.6mm,
+  top=1mm, bottom=1mm, boxsep=0pt, before skip=0.9ex, after skip=0.9ex,
+  fontupper=\fuentebloque}
+\newtcolorbox{bloquesin}[1][rosa]{enhanced, colback=#1, frame hidden,
+  boxrule=0pt, arc=0pt, outer arc=0pt, left=1.6mm, right=1.6mm,
+  top=1mm, bottom=1mm, boxsep=0pt, before skip=0.9ex, after skip=0.9ex}
+
+% Caja simple (sin tcolorbox) para usar dentro de minipages
+\newcommand{\cajamini}[2][celestesuave]{%
+  {\setlength{\fboxsep}{1.6mm}\setlength{\fboxrule}{\grosor}%
+   \fcolorbox{black}{#1}{\parbox{\dimexpr\linewidth-3.2mm-2\grosor\relax}{\small #2}}}}
+
+% Etiqueta de nivel (EMCON, STRADCON...): numero en Impact y nombre en negrita
+\newcommand{\nivel}[4]{% #1 fondo, #2 color texto, #3 numero, #4 nombre
+  \cellcolor{#1}\Centering\color{#2}%
+  {\impactfont\fontsize{20}{21}\selectfont #3}\newline
+  {\bfseries\fontsize{9.5}{10.5}\selectfont #4}}
+
+% Lineas para rellenar a mano
+\newcommand{\lineas}[2][\linewidth]{% #2 = numero de lineas
+  \begin{tikzpicture}
+    \foreach \i in {1,...,#2}{\draw[marco,line width=0.4pt] (0,-\i*7mm) -- (#1,-\i*7mm);}
+  \end{tikzpicture}}
+\newcommand{\hueco}[1]{\rule{0pt}{#1}}
+
+% ---------- Portada y contraportada ----------
+\edef\imgportada{portadas/camo_\camuflaje _portada.jpg}
+\edef\imgcontra{portadas/camo_\camuflaje _contra.jpg}
+% El original oscurece el camuflaje con un velo negro al 70 % y escribe en
+% negro (las imagenes de portadas/ ya vienen oscurecidas: 70 %, 45 % y 55 %). En boscoso y desierto el velo es mas suave para que se vea el
+% dibujo; en boscoso el texto va en gris claro para que se pueda leer.
+\def\camoboscoso{boscoso}
+\def\camodesierto{desierto}
+\def\veloportada{0.7}
+\colorlet{textoportada}{black}
+\ifx\camuflaje\camoboscoso
+  \def\veloportada{0.45}
+  \colorlet{textoportada}{grisportada!70!white}
+\fi
+\ifx\camuflaje\camodesierto
+  \def\veloportada{0.55}
+\fi
+
+\newcommand{\fondocamo}[1]{%
+  \AddToShipoutPictureBG*{\AtPageLowerLeft{%
+    \begin{tikzpicture}[x=1pt,y=1pt]
+      \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+      \node[anchor=south west,inner sep=0pt] at (0,0)
+        {\includegraphics[width=\paperwidth,height=\paperheight]{#1}};
+    \end{tikzpicture}}}}
+
+% Medidas del original (288 x 432 pt) escaladas a A5 (x1,458 en ancho, x1,378 en alto)
+\newcommand{\portada}{%
+  \global\mostrarnumfalse
+  \fondocamo{\imgportada}%
+  \AddToShipoutPictureBG*{\AtPageLowerLeft{%
+    \begin{tikzpicture}[x=1pt,y=1pt]
+      \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+      \fill[grisportada] (16,348.5) rectangle ($(\paperwidth-16pt,440.4)$);
+      \draw[black,line width=0.7pt] (16,348.5) rectangle ($(\paperwidth-16pt,440.4)$);
+      \node[anchor=base west,inner sep=0pt,font=\titfont\fontsize{55}{55}\selectfont]
+        at (27,393.8) {GhostNet};
+      \node[anchor=base west,inner sep=0pt,font=\titfont\fontsize{31.7}{31.7}\selectfont]
+        at (27,364) {\esen{Versión 1.5}{Version 1.5}};
+      \node[anchor=base,inner sep=0pt,text=textoportada,
+            font=\titfont\fontsize{19}{19}\selectfont]
+        at (0.5\paperwidth,328.5) {\esen{Soluciones de comunicación provisionales}{Stopgap Comms Solutions}};
+      \node[anchor=base,inner sep=0pt,text=textoportada,
+            font=\titfont\fontsize{13}{13}\selectfont]
+        at (0.5\paperwidth,311) {\esen{Edición en castellano · formato A5}{A5 edition}};
+      \node[anchor=base,inner sep=0pt,text=textoportada,
+            font=\titfont\fontsize{11}{11}\selectfont]
+        at (0.5\paperwidth,297) {\creditoadaptacion};
+      \node[anchor=base,inner sep=0pt,text=textoportada,
+            font=\titfont\fontsize{24.8}{24.8}\selectfont]
+        at (0.5\paperwidth,18.8) {S2 Underground};
+    \end{tikzpicture}}}%
+  \null\clearpage}
+
+\newlength{\anchocontra}
+\setlength{\anchocontra}{\dimexpr\paperwidth-32pt-8mm\relax}
+\newcommand{\contraportada}{%
+  \clearpage
+  \global\mostrarnumfalse
+  \fondocamo{\imgcontra}%
+  \AddToShipoutPictureBG*{\AtPageLowerLeft{%
+    \begin{tikzpicture}[x=1pt,y=1pt]
+      \useasboundingbox (0,0) rectangle (\paperwidth,\paperheight);
+      \node[fill=grisportada,draw=black,line width=0.7pt,inner sep=4mm,
+            text width=\anchocontra,align=center,anchor=center]
+        at (0.5\paperwidth,0.5\paperheight) {%
+          \includegraphics[width=24mm]{img/logo_s2.jpg}\\[3mm]
+          {\titfont\fontsize{34}{36}\selectfont GhostNet}\\[1mm]
+          {\titfont\fontsize{17}{19}\selectfont \esen{Soluciones de comunicación provisionales}{Stopgap Comms Solutions}}\\[3mm]
+          {\fontsize{9}{11}\selectfont
+          \esen{GhostNet © 2024 S2 Underground, con licencia CC BY-NC-SA 4.0.}%
+               {GhostNet © 2024 by S2 Underground is licensed under CC BY-NC-SA 4.0.}\\
+          \url{https://creativecommons.org/licenses/by-nc-sa/4.0/}\\[1.5mm]
+          \esen{Versión original y actualizaciones:}{Original version and updates:}\\
+          \url{https://github.com/s2underground/GhostNet}\\[1.5mm]
+          \esen{Edición no oficial en castellano y formato A5:}%
+               {Unofficial A5 edition:}\\
+          \creditoadaptacion, \fechaedicion.
+          \esen{Se distribuye con la misma licencia.}{Shared under the same license.}}};
+    \end{tikzpicture}}}%
+  \null\clearpage}
+
+% ---------- Paginas de notas y relleno hasta multiplo de 4 ----------
+\newcommand{\paginanotas}{%
+  \pagina{\esen{Notas}{Notes}}
+  \lineas{26}
+  \clearpage}
+\newcount\gnaux
+\newcommand{\rellenarcuadernillo}{%
+  \clearpage
+  \loop
+    \gnaux=\value{page}\divide\gnaux by 4 \multiply\gnaux by 4
+  \ifnum\gnaux<\value{page}\relax
+    \paginanotas
+  \repeat}
+

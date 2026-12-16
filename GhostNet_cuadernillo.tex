@@ -1,0 +1,10 @@
+% !TEX program = pdflatex
+% Imposicion en cuadernillo: dos paginas A5 por cara de un A4 apaisado.
+% 1) Compila GhostNet_original.tex (o boscoso/desierto) y descarga el PDF.
+% 2) Subelo a este proyecto con el nombre indicado abajo.
+% 3) Compila este archivo e imprime a doble cara, volteando por el borde corto.
+\documentclass[a4paper]{article}
+\usepackage{pdfpages}
+\begin{document}
+\includepdf[pages=-,booklet=true,landscape]{GhostNet_original.pdf}
+\end{document}

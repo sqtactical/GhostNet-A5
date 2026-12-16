@@ -1,0 +1,10 @@
+% !TEX program = pdflatex
+% Booklet imposition: two A5 pages per side of a landscape A4 sheet.
+% 1) Compile GhostNet_EN_original.tex (or woodland/desert).
+% 2) Make sure GhostNet_EN_original.pdf is in this folder/project.
+% 3) Compile this file and print double-sided, flipping on the short edge.
+\documentclass[a4paper]{article}
+\usepackage{pdfpages}
+\begin{document}
+\includepdf[pages=-,booklet=true,landscape]{GhostNet_EN_original.pdf}
+\end{document}

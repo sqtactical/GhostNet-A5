@@ -1,0 +1,771 @@
+% =====================================================================
+%  Paginas 35-50 del original
+% =====================================================================
+
+% ---------------------------------------------------------------- p. 35
+\pagina{Herramientas BLoS frente a LoS}
+
+Crear una red de comunicaciones de alcance mundial es difícil y suele excluir lo que la
+mayoría tiene a mano: los portátiles de VHF/UHF. Como GhostNet es sobre todo un plan y
+un recurso estratégico, es un compromiso aceptable.
+
+Elegir una frecuencia cualquiera para usar en todo el país no ha resultado del todo
+eficaz. Un par de «frecuencias de preparacionista» que distintas comunidades
+programan en sus radios puede parecer buena idea, pero en el uso real su eficacia es
+dudosa, por cómo se usan estas herramientas.
+
+\tit{Herramientas distintas para necesidades distintas}
+La HF es una herramienta de comunicación más allá de la visión directa (BLoS); los
+portátiles de VHF/UHF lo son con visión directa (LoS). Pueden complementarse, pero en
+general no sustituirse. Donde terminan las vulnerabilidades de la HF, los portátiles
+alivian la carga. La HF es una herramienta estratégica para comunicar a gran distancia
+asuntos de mayor alcance. Por ejemplo, avisar por HF de un robo o una emboscada no es el
+mejor uso, porque a alguien a miles de kilómetros no le afecta lo que pasa en un barrio
+o una calle. A la inversa, no usarías un portátil para contar una invasión al otro lado
+del mundo, porque no afecta directamente a quien está a su alcance. Hay excepciones,
+pero en general los portátiles son mejores para comunicaciones tácticas cercanas, donde
+cuentan los segundos y la movilidad es clave; y las redes de HF, para intercambiar
+tráfico más estratégico desde posiciones fijas y seguras, seguir lo que pasa fuera de la
+zona y mantener el enlace con el exterior. No se debe confiar en la HF para enviar de
+forma fiable tráfico del que dependan vidas.
+
+\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \fill[amarillo!85!black] (0,3.9) -- (-0.75,2.6) -- (0.75,2.6) -- cycle;
+  \fill[verdefuerte] (-0.75,2.6) -- (-1.5,1.3) -- (1.5,1.3) -- (0.75,2.6) -- cycle;
+  \fill[azulfuerte] (-1.5,1.3) -- (-2.25,0) -- (2.25,0) -- (1.5,1.3) -- cycle;
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white,
+        draw=none] at (0,2.95) {\contour{black}{ESTRATÉGICO}};
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white] at (0,1.9) {\contour{black}{OPERACIONAL}};
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white] at (0,0.6) {\contour{black}{TÁCTICO}};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.57\linewidth}\vspace{0pt}\footnotesize
+Las redes de comunicación pueden organizarse, de forma aproximada, según los niveles de
+la guerra.\par\smallskip
+\textbf{Nivel estratégico:} para compartir información a nivel de Estado. Ejemplos:
+enlaces entre regiones, sobre todo por HF, satélite o internet. Más general: solo se
+comparten noticias locales de posible trascendencia. Suelen montarlo los «de
+transmisiones», porque una red de HF exige dedicación y conocimientos.\par\smallskip
+\textbf{Nivel operacional:} más regional que el táctico, sin el alcance de la HF.
+Ejemplos: redes de huracanes, repetidores de comarca o ciudad, etc. Suele ser LoS, con
+antenas mayores, más potencia, repetidores, etc.\par\smallskip
+\textbf{Nivel táctico:} comunicaciones de pequeñas unidades, urgentes. Muy corto alcance
+(un par de kilómetros como mucho), pero rápidas de montar y accesibles a más gente,
+porque los portátiles son baratos, móviles y fáciles de aprender.
+\end{minipage}
+
+\tit{Entender la historia y la cultura}
+Casi toda la doctrina de radio viene del uso militar; de hecho, gran parte de la que se
+usa en radioafición es consecuencia de que las radios militares llegaran al público tras
+la Segunda Guerra Mundial. La cultura y la historia importan MUCHO. Casi todas las
+empresas o personas que crean doctrina de radio para la ciudadanía preparada tienen
+experiencia sobre todo en los niveles bajos de la guerra. Pasa lo mismo en otros
+ámbitos: hay infinitas empresas que enseñan tácticas de pequeña unidad, pero muy poco
+sobre dirigir y organizar grandes grupos en niveles superiores… muchos exmilitares
+formando jefes de sección, pero pocos exoficiales superiores formando altos mandos. No es
+necesariamente malo, pero significa que la comunidad está sesgada hacia la doctrina de
+comunicaciones de pelotón. Se desarrolla mucha doctrina para voz con portátiles, para
+cuando cuentan los segundos, y se da menos prioridad a redes de mayor alcance para
+tráfico rutinario y menos urgente. Sin embargo, la HF puede cubrir un papel vital
+conectando comunidades de todo el mundo, si se gestionan las expectativas sobre para
+qué sirve. La HF no es un «Baofeng más grande», sino una tecnología totalmente distinta
+para otro uso. Es importante tenerlo en cuenta al ampliar redes más allá del pelotón o
+la familia.
+
+% ---------------------------------------------------------------- p. 36
+\pagina{Limitaciones de la visión directa}
+
+\begin{bloque}[grisclaro]
+\textbf{Gestión de expectativas:} incluso con una implantación amplia del plan GhostNet,
+es astronómicamente improbable contactar con otra persona usando estas frecuencias
+compartidas. Quizá se logre en zonas más pobladas, pero la utilidad de esos enlaces es
+discutible.
+
+Aun así, tener una o dos frecuencias en el \emph{codeplug} puede tranquilizar a quien
+quiere algún plan de último recurso, aunque sea muy improbable que sirva. Pero cuidado
+con confiar tanto en estos procedimientos que den una falsa sensación de seguridad. Lo
+realmente desaconsejable sería programar estas frecuencias y creer que ya se tiene un
+plan sólido que no requiere más trabajo. Por eso se incluyen en GhostNet a regañadientes
+y con muchas advertencias.
+
+Este plan LoS se creó solo para quien únicamente tiene un Baofeng u otro portátil
+barato. Estas herramientas dan mucha capacidad a algunas personas en ciertas
+situaciones, pero sus vulnerabilidades y limitaciones deben conocerse, planificarse y
+mitigarse siempre que sea posible. Las partes digitales del plan ayudan a avanzar en ese
+sentido y a extender la radio digital.
+\end{bloque}
+
+\tit{Integración con Meshtastic}
+Meshtastic puede ser útil para muchos, pero funciona mejor en grupos pequeños con visión
+directa entre sí, y usarlo así no aprovecha casi ninguna de sus ventajas. Aun así, puede
+tener sentido un canal Meshtastic dedicado para quien ya lo usa. El propio Meshtastic
+usa lo que es, en esencia, una frecuencia de llamada nacional (el canal «Long Fast»
+predeterminado), así que tener uno para usuarios GhostNet también puede ayudar. Como
+mínimo, añadirlo a la lista de canales cuesta poco, así que aunque nunca se use no
+estorba. Además, sienta las bases para más funciones a medida que evolucione el
+proyecto.
+
+\tit{Rapidez frente a seguridad… y gestión del riesgo}
+Como casi todo en comunicaciones, hay que equilibrar seguridad y capacidad en cada
+situación, y es muy difícil hacer un plan que contemple ambas. La mayoría de planes se
+basan en doctrina militar o en doctrina de gestión de emergencias, con muy poco en común
+entre ambas comunidades incluso en lo más básico. Casi toda la doctrina militar asume que
+las comunicaciones van cifradas por defecto; las no cifradas apenas se tratan. En
+cambio, el cifrado no solo es raro en la gestión de emergencias, sino ilegal en muchos
+casos para no profesionales (como en la radioafición).
+
+El dilema es evidente: seguir doctrina de emergencias en una zona de guerra podría
+atraer un ataque de artillería a los 60 segundos de transmitir, pero usar cifrado en la
+respuesta a un gran huracán tampoco sería muy eficaz.
+
+Todo es un equilibrio, y cada riesgo tiene su técnica de mitigación. En la guerra, la
+radio se apoya en la doctrina EMCON para que se pueda comunicar con la mayor seguridad
+posible dado el riesgo. Las comunicaciones en desastres suelen requerir técnicas más
+abiertas, pero a veces necesitan más seguridad: incluso una respuesta a un desastre no
+siempre es un entorno permisivo, y difundir datos personales por el aire no siempre es
+buena idea.
+
+Aunque es muy difícil de llevar a la práctica, toda la idea de GhostNet busca salvar esa
+brecha: permitir un estándar común para quien lo necesite en tiempo de paz, dejando la
+puerta abierta a un uso más consciente de la seguridad si llegara a hacer falta. Las
+opciones de VHF/UHF buscan ese efecto, aunque por la naturaleza de LoS su utilidad a
+grandes distancias sea discutible.
+
+Donde este plan sí puede aportar es en la rapidez de tener un plan previo. Un grupo
+puede reunirse rápidamente con las radios ya «hablando el mismo idioma». Cuando cuentan
+los segundos, ahorra un tiempo precioso. Si tienes que coger la mochila y salir en
+cualquier momento, no preocuparte por las frecuencias ayuda. Como no es complicado y es
+compatible con casi todas las radios habituales, también es fácil comunicar con usuarios
+diversos, lo que permite levantar muy rápido una jerarquía de comunicaciones ad hoc. Por
+ejemplo, el jefe de equipo o el radiooperador puede llevar una radio digital para
+trabajar con otros equipos, y cada miembro seguir usando su Baofeng dentro del equipo.
+
+% ---------------------------------------------------------------- p. 37
+\pagina{Concepto CrisisNet}
+
+Los retos de levantar un plan de comunicaciones durante un desastre o una contingencia
+son muchos, así que tomar las precauciones básicas antes de la crisis es fundamental.
+Es una de las funciones principales de GhostNet, que no solo sirve como red de
+entrenamiento e intercambio semanal, sino también como red de emergencia ante un
+acontecimiento mundial excepcional.
+
+Con tantas posibilidades que planificar, a veces hace falta un plan más específico para
+cada incidente. Desde el punto de vista de las comunicaciones, la urgencia con la que
+los ciudadanos quieren recurrir a comunicaciones fuera de la red varía según la crisis.
+Por ejemplo, salir corriendo del trabajo para activar un plan de HF puede ser excesivo
+por una caída de 15 minutos de las redes sociales. Pero si caen a la vez móvil, internet
+e incluso el satélite (y siguen caídos horas), quizá merezca una respuesta más seria.
+
+\tit{Lecciones aprendidas}
+En los meses desde que se adoptó GhostNet, ha quedado una pregunta: ¿cuándo merece la
+pena montar una radio de HF para ver qué tráfico hay en GhostNet? En el (improbable)
+caso de un apagón total y simultáneo de móvil e internet, la respuesta es clara:
+GhostNet (u otra HF) puede ser tu única forma de mantener el contacto con el exterior.
+Pero ¿y si ocurre un incidente que no llega a apocalíptico pero afecta a las
+plataformas habituales? ¿Cuándo debe GhostNet tener más prioridad, y qué deben hacer los
+ciudadanos (en comunicaciones) ante distintos incidentes?
+
+\tit{Los retos de la descentralización}
+Un plan muy descentralizado (pero algo coordinado) como GhostNet está muy limitado por
+las plataformas y el software disponibles. Esas barreras tecnológicas, unidas a un
+ecosistema descentralizado, generan mucha ineficiencia y desorganización. En el caos de
+un gran acontecimiento, la niebla de la guerra lo complica aún más. GhostNet ya es un
+sistema del que cada uno saca lo que pone. Los ciudadanos comprometidos se beneficiarán
+mucho de un enfoque deliberado de su preparación. Pero GhostNet también atrae a usuarios
+más ocasionales, que quizá solo quieran entrar en las redes habituales y no les interese
+la respuesta a incidentes. Además, GhostNet se diseñó pensando en la persona que
+trabaja: tener una guía sencilla sobre qué justifica dejar el trabajo puede ayudar a
+quien tiene que seguir en su puesto durante un gran suceso nacional. Así, pequeños grupos
+y comunidades descentralizados de todo el mundo saben cuándo enlazar por HF.
+
+\begin{minipage}[t]{0.56\linewidth}
+\tit{Criterio personal}
+Por todo lo anterior, cada usuario tendrá que usar su mejor criterio al activar
+cualquier parte de este plan.
+
+Puedes despertarte un día sin internet y sin que funcione el móvil. Una tormenta puede
+dejarte sin luz. Un misil puede alcanzar tu televisión local.
+
+En cualquier escenario imaginable, del más inocente al más malintencionado, las
+comunicaciones serán importantes… pero igual de importante será el criterio para saber
+cuándo usar cada herramienta. La HF no lo resolverá todo, pero tendrás que saber
+discernir cuándo es más útil. Cuando tienes un martillo, no todo es un clavo.
+
+Ese criterio llega con la experiencia, pero mientras tanto los conceptos STRADCON y
+CrisisNet ayudan a decidir mejor cuándo y cómo usar la radio en cada situación. Tener un
+plan para comunicar es importante, pero saber cuándo aplicar todos estos procedimientos
+es fundamental. Será, en gran medida, una decisión de los propios ciudadanos aislados
+del exterior.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}\vspace{3mm}
+\begin{bloque}[ion]\small
+\textbf{Una CrisisNet es muy sencilla}\par
+Piensa en ella como una red semanal de JS8Call, pero en lugar de seguir un horario se
+levanta al instante como respuesta a una crisis concreta. Como GhostNet es un plan
+descentralizado, una parte IMPORTANTE de una CrisisNet es saber cuándo levantarla. No se
+controla desde arriba: cualquier usuario puede establecer una CrisisNet. Pero con los
+criterios de activación de la página siguiente, todos podemos seguir más o menos el
+mismo estándar ante ciertos sucesos. De la red semanal a la CrisisNet no cambia nada
+salvo el tema.\par
+Ahora el plan debería estar más claro… y las redes semanales de JS8Call, RTTY, Winlink y
+ALE deberían tener más sentido: nos preparan para levantar una CrisisNet en cualquier
+momento.
+\end{bloque}
+\end{minipage}
+
+% ---------------------------------------------------------------- p. 38
+\pagina{Activación de CrisisNet}
+
+El concepto es sencillo: si ocurre alguno de los sucesos de la tabla, a la derecha se
+indica la postura de comunicaciones recomendada. Para simplificar, «CrisisNet» es solo
+el nombre de la actividad colectiva en JS8Call como respuesta a un suceso. ¿Entra en
+erupción un volcán? Los de la isla de al lado pueden entrar en JS8Call y ver si se está
+pasando información: eso es una «CrisisNet». Los de la zona afectada aportan
+información, otros contactan con sus enlaces regionales, y se montan transmisiones de
+datos más complejas, todo coordinado inicialmente en JS8Call según las páginas de redes
+regionales. El concepto es simplemente tener una palabra para «entrar en JS8Call con los
+procedimientos GhostNet» y vincular la preparación (STRADCON) con los sucesos reales.
+
+{\footnotesize\renewcommand{\arraystretch}{1.15}
+\begin{xltabular}{\linewidth}{|L|L|}
+\hline
+\rowcolor{grisclaro}\textbf{Incidente} & \textbf{Postura de comunicaciones recomendada}\\ \hline
+\cellcolor{rojoclaro}\textbf{Escenarios de planificación nacional
+«todo riesgo», 1--15}\newline
+Según los define el Consejo de Seguridad Nacional de EE.\,UU.: detonación nuclear,
+ataque biológico, ataque químico, gran terremoto, gran huracán, ataque radiológico,
+ataque con artefacto explosivo, gran ciberataque.\newline
+{\itshape *También incidentes similares en cualquier parte del mundo.} &
+\cellcolor{rojoclaro}Si estás dentro de la zona afectada, ¡la seguridad PRIMERO!\newline
+Si estás fuera, se recomienda STRADCON 1.\newline
+Se recomienda distribuir comunicaciones de nivel táctico según haga falta,
+preprogramadas con todas las frecuencias y procedimientos.\newline
+Usa los procedimientos de red estándar de cada región para establecer una CrisisNet
+(es decir, entra en JS8Call, 7,107\,MHz, y mira si alguien está pasando información).\\ \hline
+\cellcolor{naranjaclaro}\textbf{Gran caída de internet y/o móvil}\newline
+Varias caídas nacionales o regionales de móvil y/o internet, de origen y alcance
+desconocidos, que afectan a varias empresas y redes.\newline
+Ejemplo: varios ciberataques que afectan a sistemas totalmente independientes. &
+\cellcolor{naranjaclaro}Si no te afecta la caída, se recomienda STRADCON 3. Si te afecta
+y las comunicaciones por internet o móvil están muy dañadas, pasa a STRADCON 2 o 1 (según
+la gravedad).\\ \hline
+\cellcolor{amarilloclaro}\textbf{Caída menor o de un solo sistema}\newline
+Caída nacional o regional de móvil y/o internet, de origen y alcance desconocidos, que
+afecta solo a una gran red. Incluye caídas informáticas con un único origen.\newline
+Ejemplo: caída nacional o regional de un solo operador móvil.\newline
+{\itshape *Si se extiende a varias redes, plantéate subir la gravedad.} &
+\cellcolor{amarilloclaro}Si no te afecta la caída, se recomienda STRADCON 3. Si te afecta
+y las comunicaciones por internet o móvil están muy dañadas, pasa a STRADCON 2 o 1 (según
+la gravedad).\\ \hline
+\end{xltabular}}
+
+\ndt{el equivalente español a esos escenarios estaría en la Estrategia de Seguridad
+Nacional y el Plan Estatal General de Emergencias de Protección Civil (PLEGEM).}
+
+% ---------------------------------------------------------------- p. 39
+\pagina{Concepto STRADCON}
+
+\begin{center}
+{\impactfont\fontsize{13}{15}\selectfont «¿Cuánto debo preocuparme?» -- «¿Monto la radio?»}
+\end{center}
+
+La HF es difícil, no solo porque la onda corta cuesta de entender, sino porque montar una
+radio de HF da mucho trabajo. En lugar de sentarse en el sofá y pulsar el PTT, la HF suele
+exigir montar una antena grande en el exterior, tender coaxial y configurar un ordenador
+con la radio. Para quien acaba de salir de un turno largo, montar la radio es lo último
+que apetece.
+
+Por eso puede merecer la pena un sistema de condiciones de alistamiento (o «condiciones
+estratégicas de radio») que fije un estándar para levantar redes estratégicas de HF como
+GhostNet. Se puede aplicar a cualquier red, pero está pensado sobre todo para modos de
+datos de HF o planes parecidos a GhostNet.
+
+En resumen, STRADCON solo pretende estandarizar la respuesta a dos preguntas: «¿cuánto
+debo preocuparme?» y «¿monto la radio?». Son preguntas distintas, pero si la respuesta es
+«pasamos a STRADCON 1», cualquiera entiende que ha ocurrido algo muy grave y que hay que
+activar los planes de emergencia. En cambio, STRADCON 3 quizá no justifique dejarlo todo
+para montar la HF. En los desastres más habituales se pierde mucho tiempo porque la gente
+no sabe que algo ha pasado; puede tardar horas en notar una caída de internet o de
+comunicaciones. Alguien en el trabajo quizá solo lo note porque no le llegó el mensaje de
+su pareja a la hora de siempre, o porque unos compañeros no volvieron de comer. Una vez
+detectada la caída, hay que saber qué hacer y tener un plan previo.
+
+\begin{minipage}[t]{0.57\linewidth}
+\tit{Predecir caídas de comunicaciones}
+Casi todas las redes de radioafición asumen que en cualquier momento puede producirse un
+apagón total de móvil, internet terrestre, cables submarinos y satélites. Planificar lo
+peor es preferible, pero la mayoría de caídas son localizadas y breves. A medida que los
+ciberataques formen parte de la vida diaria en los próximos años, las caídas de sistemas
+críticos serán rutinarias, quizá hasta el punto de que los métodos «de emergencia»
+tradicionales se conviertan en una carga. Con un desastre de comunicaciones cada día,
+esperar que alguien lo deje todo para tender una antena de HF no es realista.
+
+Por otro lado, a veces sí se puede prever un desastre de comunicaciones (o al menos su
+probabilidad). No se sabe el día ni la hora, pero sí cuándo aumenta el riesgo de
+ciberataques u otras acciones hostiles: las semanas previas a unas elecciones importantes,
+las grandes fiestas, los momentos de tensión internacional… todos son buenos momentos para
+dar más prioridad a las comunicaciones resilientes.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}\vspace{2mm}
+\begin{bloque}[white]\small
+\textbf{Concepto de condición estratégica de radio (STRADCON)}\par
+Piensa en este sistema como una mezcla de la mentalidad de los procedimientos MOPP,
+REDCON y EMCON: un plan basado en el equipo, sobre cuánto prepararse, que escala según la
+probabilidad de necesitar herramientas de radio a nivel estratégico (para seguir sucesos
+regionales, nacionales o mundiales).\par\medskip
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\impactfont\fontsize{10}{10}\selectfont]
+  \fill[amarillo,opacity=0.7] (0,0.55) circle (0.85);
+  \fill[verdefuerte,opacity=0.6] (-0.5,-0.3) circle (0.85);
+  \fill[magenta!60!blue,opacity=0.5] (0.5,-0.3) circle (0.85);
+  \draw (0,0.55) circle (0.85) (-0.5,-0.3) circle (0.85) (0.5,-0.3) circle (0.85);
+  \node at (0,1.0) {MOPP};
+  \node at (-0.75,-0.55) {REDCON};
+  \node at (0.75,-0.55) {EMCON};
+\end{tikzpicture}
+\end{bloque}
+\end{minipage}
+
+\tit{Naturaleza estratégica de la HF}
+Por la naturaleza de la HF, el enorme alcance de la onda corta es más bien un activo
+estratégico. Por eso STRADCON solo encaja de verdad con la HF y será difícil de aplicar en
+un papel más táctico… no hace falta para portátiles de VHF/UHF, que se montan y usan
+rápido. No así casi todas las radios de HF, que requieren varios minutos de montaje y no
+suelen poder montarse en marcha.
+
+CrisisNet, junto con los niveles STRADCON, da una forma rápida y sencilla de saber cuánta
+prioridad dar a la HF. Un jefe de equipo puede decirle al radiooperador «pásanos a
+STRADCON 2, vamos a estar parados aquí un rato», y todo el equipo sabrá qué significa. Se
+busca reducir el tiempo muerto de las comunicaciones regionales para ganar un tiempo
+precioso en saber qué pasa fuera de la zona inmediata. Si ocurre algo grave, ahorrar
+tiempo en comunicaciones reduce la carga del ciudadano, que sin duda tendrá mucho más de
+lo que ocuparse que de la radio.
+
+% ---------------------------------------------------------------- p. 40
+\pagina{Criterios STRADCON}
+
+{\footnotesize\renewcommand{\arraystretch}{1.1}
+\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{21mm}|L|}
+\hline
+\cellcolor{rojoclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 1} &
+\cellcolor{rojoclaro}\textbf{Alerta total: todas las herramientas de radio desplegadas y
+en red.}\newline
+Seguridad personal establecida en la zona.\newline
+En equipos o grupos pequeños, portátiles repartidos y ENCENDIDOS.\newline
+Antenas de HF montadas y ROE comprobada dentro de límites seguros para la radio.\newline
+Radio de HF (y ordenador) ENCENDIDOS, en la frecuencia GhostNet de JS8Call (y/o la del
+SOP del equipo) y en red.\newline
+Segunda radio de HF (si la hay) ENCENDIDA, escaneando la red ALE.\\ \hline
+\cellcolor{naranjaclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 2} &
+\cellcolor{naranjaclaro}\textbf{Alerta total: todas las herramientas de radio desplegadas
+y listas para transmitir.}\newline
+Seguridad personal establecida en la zona.\newline
+En equipos, grupos o elementos pequeños, portátiles repartidos y APAGADOS.\newline
+Antenas de HF montadas y ROE comprobada dentro de límites seguros para la radio.\newline
+Equipo de HF DESPLEGADO, pero NO encendido ni transmitiendo.\\ \hline
+\cellcolor{amarilloclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 3} &
+\cellcolor{amarilloclaro}\textbf{Alerta reducida.}\newline
+Equipo de HF TRANSPORTADO, pero NO desplegado.\newline
+Antenas de HF listas para desplegar.\newline
+Baterías cargadas y empaquetadas para moverse.\\ \hline
+\cellcolor{verdeclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 4} &
+\cellcolor{verdeclaro}\textbf{Alerta mínima.}\newline
+Todo el equipo de radio accesible en menos de una hora. Baterías cargando.\\ \hline
+\end{xltabular}}
+
+\tit{¡Nota importante: no olvides el EMCON!}
+Estas condiciones de radio son independientes del nivel EMCON vigente. La seguridad
+personal siempre prevalece sobre los procedimientos generales, así que habrá momentos en
+que no convenga transmitir ni seguir estos niveles. Los niveles STRADCON encajan mejor
+cuando el EMCON permite comunicaciones en red. Puedes verte en una situación en la que
+debas operar en STRADCON 1, pero la situación táctica desaconseje transmitir. En todos
+los casos, el EMCON tiene prioridad sobre el STRADCON. Como casi todo el mundo opera en
+EMCON 1 la mayor parte del tiempo (incluso durante una crisis nacional), tener una guía
+para priorizar la radio puede ser útil. Y lo más importante: tenerla antes de una crisis
+permite que los ciudadanos preparados sepan de forma independiente y simultánea qué
+hacer, y enlacen por HF sin ninguna dirección desde arriba. De nuevo, por la naturaleza
+estratégica de la HF, estos criterios son una idea muy de nicho, pero muy necesaria si
+las caídas nacionales o regionales se vuelven rutinarias. En tiempo de guerra, este
+estándar probablemente sirva de poco: el EMCON de una zona de combate lo hace casi
+irrelevante, o exige adaptarlo tanto a cada usuario que un estándar común no ayuda.
+Aun así, como el resto del plan GhostNet, estos criterios son solo una solución
+provisional a problemas estratégicos a largo plazo que hoy no tienen una solución
+satisfactoria. Las experiencias, y la utilidad real de este estándar, pueden variar.
+
+% ---------------------------------------------------------------- p. 41
+\pagina{Equipo de HF recomendado}
+
+\tit{Gestión de expectativas}
+Casi todas las radios de HF se desarrollan para la comunidad de radioaficionados, así que
+hay que conocer la historia y la cultura que han moldeado este mercado.
+
+Prácticamente nadie ha diseñado una radio pensando en lo técnicamente posible… todas se
+basan en lo que permiten las normas (con frecuencia arbitrarias y caprichosas) del
+regulador. Con los años, eso ha creado un mercado muy peculiar: las radios de HF usan una
+tecnología básicamente igual a la de los años 30, pero cuestan lo que un smartphone
+moderno. A casi todos los nuevos operadores les sorprende. Decirle a alguien que tendrá
+que gastarse lo que cuesta un iPhone para usar una radio casi como lo hacían sus
+bisabuelos es un trago difícil. En HF todo es injustificadamente caro: encontrarás radios
+usadas, descatalogadas hace décadas, casi al precio original; antenas hechas con cable
+barato y tubo de PVC vendidas por cientos de euros; y radios nuevas «punteras» con
+funciones que deberían ser estándar desde hace décadas. Puedes gastarte miles de euros y
+acabar decepcionado con lo que hace la HF comparada con la infraestructura moderna.
+
+\begin{minipage}[t]{0.69\linewidth}\vspace{0pt}
+\tit{Barreras de acceso}
+Por todo ello, a veces hay mucho «guardianismo» a la hora de aprender radio. Hoy no hay
+forma legal de usar el plan GhostNet de HF sin una licencia de radioaficionado que dé
+acceso a esas bandas (en EE.\,UU., como mínimo la clase General de la FCC). A diferencia de
+GMRS o LMR para portátiles, no hay forma de esquivar la radioafición y usar la radio
+pagando sin más (como comprar una licencia GMRS). Esto, unido al precio desorbitado del
+equipo, ha creado un elitismo fuerte; tanto que muy poca gente quiere explicar las cosas
+abiertamente. Por eso muchos radioaficionados no tienen ganas de enseñar… no quieren que
+alguien se dé cuenta de que solo el autocontrol mantiene a los no licenciados fuera del
+aire. Técnicamente, cualquiera puede comprar el equipo, montarlo y comunicar por HF sin
+licencia (aunque ilegalmente). Como no hay barrera física, muchos ponen barreras al
+conocimiento para proteger «su» afición. Aunque no es aconsejable incumplir la normativa
+(ni animar a otros a hacerlo), la mayoría lleva esto al extremo y se niega incluso a
+considerar un ejercicio puramente hipotético.
+
+Por eso, abordar la afición desde lo técnicamente posible suele dar malos resultados:
+toda la radioafición, de las multinacionales al usuario, está sesgada hacia lo que es
+posible dentro de los límites legales. Si alguien (hipotéticamente) no se preocupara de
+la normativa, seguiría a merced de un mercado que SÍ se preocupa. Así que, aunque no le
+importen las normas (como en un escenario de colapso en el que el regulador ya no
+existe), su radio estaría limitada para cumplir la ley de todos modos. Si las radios de
+HF pudieran construirse sin límites de velocidad, de ancho de banda ni de potencia, y con
+anonimato, en teoría cubrirían las necesidades de comunicación de cualquiera. Tal como
+son, incluso en un desastre en que las normas ya no importen, nuestras radios se
+construyeron para cumplirlas.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.28\linewidth}\vspace{2mm}
+\includegraphics[width=\linewidth]{img/radio_hf.jpg}\par\vspace{2mm}
+\cajamini[white]{\footnotesize\itshape En radio, casi nadie pregunta qué se puede hacer dentro de las leyes de la física…
+solo qué se puede hacer dentro de la normativa vigente. Si va contra las normas, toda
+innovación se frena por los problemas culturales de la radioafición. La mentalidad de
+«se puede hacer» y de llevar las cosas al límite se desanima mucho en la comunidad;
+de ahí el estancamiento… y que paguemos miles por tecnología de los años 30.}
+\end{minipage}
+
+\tit{Un valor incalculable}
+¿Y entonces? La razón para aceptar todo esto es que la HF es la única opción para
+comunicar punto a punto a larga distancia sin infraestructura previa. Tiene muchos
+defectos, no es la más fiable por la meteorología solar, y es cara y frustrante de
+montar; por eso casi todo el mundo la evita. Pero para quien persevera y monta un plan
+básico con otros (como GhostNet), la HF demuestra su valor incalculable en una crisis.
+
+¿Cuánto vale un torniquete cuando te estás desangrando? Pagar 30\,€ o más por un CAT
+nuevo puede parecer caro al comprarlo, pero cuando te salva la vida su valor es
+incalculable. Invertir en HF requiere una mentalidad parecida: cuando el móvil, internet
+y el satélite caen por cualquier motivo (y solo queda la HF), poder hablar con alguien
+fuera de tu región no tiene precio. Y además, la radio se puede usar de forma habitual,
+en lugar de dejarla olvidada en una estantería.
+
+% ---------------------------------------------------------------- p. 42
+\pagina{Equipo de HF recomendado}
+
+\tit{Transceptores de HF}
+En general, los transceptores de HF (radios que transmiten y reciben) se dividen en tres
+categorías:
+
+\begin{bloque}[equipoazul]
+\textbf{Equipos de base:} enormes, pensados para estar en una mesa. Suelen transmitir a
+100\,W. Ideales para emitir mucha potencia sin que se calienten, y a menudo baratos de
+segunda mano. No suelen recomendarse como primera compra, porque los equipos móviles
+modernos suelen convenir más a la ciudadanía preparada. Pero si transmites mucho en modos
+digitales, su mejor disipación puede ayudar. Para casi todos los demás, un móvil encaja
+mejor, incluso instalado de forma fija.\par
+\textbf{Modelos populares:} Icom IC-7100, Icom IC-7300.
+\end{bloque}
+
+\begin{bloque}[quiza]
+\textbf{Equipos móviles:} el nombre lleva a engaño: «móvil» se refiere a su uso previsto,
+instalados en un vehículo. Tienen menos potencia que uno de base, pero son más compactos y
+fáciles de alimentar a 12\,V (la fuente más habitual en HF). Se convierten fácilmente en
+equipos de mochila (\emph{manpack}). Son un buen compromiso entre peso y potencia, pero si
+tienes que operar mucho tiempo fuera de la red, ese peso (más baterías y paneles solares)
+se hace muy pesado muy rápido. Son ideales cuando las comunicaciones tienen que ser casi a
+prueba de fallos y aun así transportables.\par
+\textbf{Modelos populares:} Yaesu FT-891, Xiegu G90.
+\end{bloque}
+
+\begin{bloque}[equipogris]
+\textbf{Equipos portátiles:} más pequeños y autónomos, de pocos kilos, para máxima
+portabilidad. Lo pagan con menos potencia y/o sin acoplador de antena. Por eso los
+portátiles (a menudo llamados «QRP», de baja potencia) van mejor con antenas resonantes,
+para sacar el máximo partido. Suelen consumir menos y ser más fáciles de cargar sobre la
+marcha (como el IC-705, con batería interna). Pero por su baja potencia exigen buena
+técnica y experiencia con antenas. Bien usados, pueden ser tan fiables como los móviles.\par
+\textbf{Modelos populares:} Icom IC-705, Xiegu X6100, Lab599 Discovery TX-500,
+(tr)uSDX.
+\end{bloque}
+
+{\small\textbf{Nota:} hoy no hay transceptores de HF «de mano». Algunas empresas los están
+desarrollando, pero es tecnología punta y no está en el mercado, sobre todo por la antena:
+la radio puede ser muy pequeña, pero arrastrar 20 metros de hilo es contraproducente para
+cualquier movimiento táctico.\par}
+
+\tit{Cables, conectores y adaptadores}
+Como cabe esperar, hacen falta varias piezas para conectarlo todo.
+
+\begin{bloque}[no]
+\textbf{Cables:} hará falta al menos un cable coaxial entre la radio y la antena. Por las
+pérdidas, cuanto más corto mejor, pero el montaje y el tipo de antena marcarán la
+longitud. Algunas antenas usan el propio coaxial como parte del sistema, así que investiga
+qué longitud conviene a la tuya. Sea cual sea, compra el mejor coaxial que puedas
+permitirte. NO es algo en lo que ahorrar: un coaxial de calidad (y caro) aumenta mucho el
+alcance y te facilita la vida.
+
+\textbf{Conectores y adaptadores:} hay varios conectores habituales en radio. Los más
+frecuentes son BNC y PL-259/SO-239; menos comunes (pero cada vez más) los tipo N. Puede
+que tengas suerte y antena, coaxial y radio usen el mismo, pero casi siempre necesitarás
+un surtido de adaptadores. De nuevo, no escojas lo más barato: los buenos adaptadores
+hacen que todo funcione mejor y facilitan localizar averías.
+\end{bloque}
+
+\tit{Condiciones adversas}
+La radioafición suele ser una afición de buen tiempo, así que casi ningún cable o
+conector está pensado para la lluvia. Casi siempre hay que improvisar para mantener secas
+las conexiones y la electrónica de la antena. El coaxial en sí es bastante estanco: si
+mantienes secas las conexiones, habrás avanzado mucho para usar tu equipo con lluvia.
+
+% ---------------------------------------------------------------- p. 43
+\pagina{Equipo de HF recomendado}
+
+\tit{Opciones de antena}
+Las antenas se dividen en dos categorías: resonantes y no resonantes («con
+acoplador»). El tipo de radio que elijas marcará qué antena necesitas.
+
+\begin{bloque}[equipoverde]
+\textbf{Resonantes:} doctrinalmente, el «mejor» tipo: el más eficiente y el que mejor se
+lleva con la radio. El precio es el tamaño: necesitarás terreno para tender al menos unos
+20 metros de hilo lo más recto posible, algo a veces imposible en jardines pequeños. Pero
+si hay espacio, siempre se recomiendan frente a las «acopladas», porque perdonan más, son
+más fáciles de usar y es más difícil quemar la radio con ellas. Hay de todo: desde la
+«especial de eBay» fabricada en un garaje (y vendida cara) hasta multibanda más
+profesionales con más opciones (a costa de longitud y de tener que subirlas bien alto, por
+ejemplo a un árbol). Algunas usan bobinas de carga para «hacer trampa» a la física y
+acortar el sistema (Buddipole revolucionó este modelo), a cambio de un factor «Q» más alto
+(un ancho de banda más «estrecho»), así que quizá tengas que reajustar la antena a menudo
+si cambias mucho de frecuencia. Con antenas resonantes probablemente necesitarás un
+analizador de antenas (medidor de ROE) para comprobar que resuena en las bandas que
+quieres. Algunas radios lo traen integrado, pero quizá quieras un NanoVNA (u otro).\par
+\textbf{Marcas y modelos populares:} Chameleon: LEFS 8010, serie EMCOMM. Buddipole:
+sistema Buddipole, sistema BuddiStick (para los Buddipole se recomienda sin duda un
+analizador de antenas, por comodidad).
+\end{bloque}
+
+\begin{bloque}[equiporosa]
+\textbf{No resonantes («con acoplador»):} funcionan de forma muy distinta y necesitan un
+acoplador. Algunas radios lo integran; otras necesitan uno aparte entre radio y antena.
+Suelen ser más compactas y acceder a más bandas que las resonantes. Normalmente usan un
+transformador de adaptación para que el hilo sea más corto pero seguro para transmitir.
+Esto permite usar casi cualquier trozo de metal o cable: alambre de valla, tejados
+metálicos y canalones se han usado con cierto éxito en espacios reducidos sin sitio para
+una resonante. Pero recuerda que siempre hay compromisos: el acoplador NO mejora la
+antena; una antena mal colocada dará malos resultados. El acoplador solo «engaña» a la
+radio para que crea que el hilo (o lo que esté conectado) es seguro para transmitir sin
+reventarla. Si conectas una mala antena y pulsas el micro, la potencia no sale por la
+antena… vuelve reflejada a la radio y probablemente la queme. Por eso puede hacer falta
+un acoplador. Sus ventajas se notan sobre todo cuando falta espacio: hay que subir todo el
+hilo posible y ponerle un acoplador para que funcione con la radio.\par
+\textbf{Marcas y modelos populares:} sistema Chameleon MPAS (versión Lite o estándar).
+Las antenas de pequeños fabricantes para comunidades con restricciones también suelen ser
+con acoplador, así que hay muchas opciones. Chameleon es solo la mayor empresa de
+sistemas con transformador de adaptación que necesitan acoplador.
+\end{bloque}
+
+{\small Las antenas son la causa de casi todos los tacos y ataques de ira en radio.
+Tomarse el tiempo de hacer las cosas bien y seguir las instrucciones de la antena es muy
+importante. En física no hay almuerzo gratis, y hay compromisos por todas partes. Las
+antenas compactas funcionan, pero de entrada son malas. Las antenas de hilo largo
+gigantes son un fastidio de montar, pero muchísimo mejores en todo lo que importa a la
+física. Si vives en un piso o en zona urbana, quizá tengas que optar por una no resonante y
+esperar lo mejor. Por eso casi todos los portátiles de baja potencia no llevan acoplador y
+se espera que uses una antena resonante: el fabricante sabe que el usuario no va a
+desperdiciar su escasa potencia en un acoplador, porque las resonantes son más
+eficientes. Y por eso muchos móviles y equipos de base llevan acoplador interno, porque se
+usan mucho en urbanizaciones con restricciones (donde nace casi toda la teoría de
+«antenas ocultas»).\par}
+
+% ---------------------------------------------------------------- p. 44
+\pagina{Equipo de HF recomendado}
+
+\tit{Ordenadores, software e interfaces digitales}
+Para participar en GhostNet tendrás que manejarte con modos digitales como JS8Call. A
+diferencia de antes, cuando bastaba con encender la radio y pulsar el micro, estos modos
+permiten trabajar con programas de texto o chat en lugar de solo voz. En lugar de
+controlar tú la radio con el PTT, el ordenador se conecta a la radio y lo hace todo. Para
+que funcione necesitas:
+
+\begin{minipage}[t]{0.36\linewidth}
+\begin{bloque}[equipoarena]\small
+\textbf{El ordenador:} sirve cualquier PC o portátil, pero casi todo el software de
+radioafición se desarrolló para Windows. Muchos programas funcionan en Linux, pero sin
+garantías. Por desagradable que sea Windows en privacidad y seguridad, para la mayoría
+sigue siendo, a regañadientes, la opción más cómoda para empezar.
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.61\linewidth}
+\begin{bloque}[equipoverde2]\small
+\textbf{Software de control de la radio:} para conectar el ordenador a la radio hace
+falta que el ordenador pueda controlarla. A veces el fabricante ofrece su propio
+programa; otras, hay que usar una solución genérica. Las más populares son FLRig y
+Omni-Rig (FLRig es más fácil).\par
+Algunos modos necesitan «control CAT» (control asistido por ordenador), que permite al
+ordenador cambiar frecuencia, modo, etc., sin tocar la radio. No todas las radios lo
+tienen, pero casi todas las de HF sí. Consulta al fabricante qué ajustes poner en FLRig
+para el CAT. En FLRig, ve a CONFIG > Transceiver e introduce los datos: como mínimo,
+marca y modelo, velocidad (baudios) y puerto COM (mira el Administrador de
+dispositivos).
+\end{bloque}
+\end{minipage}
+
+\begin{bloque}[equipoverde]\small
+\textbf{Interfaces digitales:} para usar modos digitales como JS8Call, la radio tiene que
+aceptar señales digitales. Casi todas las radios de HF actuales usan, en esencia,
+tecnología de los años 30 y son solo analógicas, así que hace falta un aparato externo.
+Hay varias opciones, pero la más popular con diferencia es DigiRig: una cajita que se
+conecta a la radio por un lado y al PC (por USB) por el otro y hace de interfaz,
+convirtiendo el audio del ordenador en una señal que transmite la radio.\par
+La DigiRig es estándar y sirve para casi cualquier radio, pero probablemente tendrás que
+comprar un cable específico para la tuya, y quizá controladores para el ordenador.\par
+Algunas marcas (como Icom) fabrican radios (como el IC-705) que no necesitan este
+hardware externo, pero para casi todas las radios del mercado DigiRig es la mejor opción.
+\end{bloque}
+
+\begin{minipage}[t]{0.48\linewidth}
+\begin{bloque}[no]\small
+\textbf{Software específico:} hay muchos programas para comunicar por HF. JS8Call (en el
+que se apoya GhostNet) permite mensajes de teclado a teclado por el aire. Winlink envía
+mensajes tipo correo. Ion2G es un programa avanzado para crear, en esencia, redes 2G
+primitivas por HF. El límite es el cielo. JS8Call es una gran plataforma para empezar:
+es la más fácil de configurar y la base de GhostNet.
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{bloque}[quiza]\small
+\textbf{Sincronización horaria:} para casi todos los modos digitales es muy útil
+BktTimeSync, que pone en hora el PC con GPS (o internet). Parece innecesario, pero en
+modos como JS8Call el reloj debe ir con pocos segundos de error o no se decodificará
+nada. Se olvida a menudo: ejecuta BktTimeSync siempre que abras JS8.\par
+\textbf{Nota:} no es estrictamente imprescindible. JS8 puede funcionar totalmente fuera
+de la red sin satélites. Hay mucha desinformación: mucha gente cree que JS8Call no
+funciona sin internet o satélite, pero ES FALSO. JS8Call puede sincronizarse con las
+transmisiones de otros, de forma total y absolutamente desconectada. BktTimeSync solo es
+más cómodo si hay satélites disponibles.
+\end{bloque}
+\end{minipage}
+
+% ---------------------------------------------------------------- p. 45
+\pagina{Equipo de HF recomendado}
+
+\tit{Alimentar la radio}
+Al sacar tu primera radio de HF de la caja quizá te desanime ver dos cables pelados
+detrás en lugar de un cable de alimentación; algunas ni lo traen. Alimentar la radio es
+con diferencia lo más descuidado, y las soluciones varían mucho según el tipo de radio.
+En general:
+
+\begin{minipage}[t]{0.40\linewidth}
+\begin{bloque}[equipoazul]\small
+\textbf{Equipos de base:} los más fáciles, porque muchos traen un cable de red estándar
+para enchufarlos a la pared o a una fuente dedicada. No suelen alimentarse con
+baterías, aunque podría hacerse (con algo de trabajo).
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.57\linewidth}
+\begin{bloque}[quiza]\small
+\textbf{Portátiles y móviles:} recuerda que están pensados para un vehículo, así que casi
+todas las opciones giran en torno a baterías de 12\,V. Casi todas son caseras, con muy
+pocas opciones comerciales que no exijan algo de electrónica. Algunos portátiles pueden
+usar batería interna o un \emph{powerbank} USB estándar (normalmente con menos potencia
+de emisión).
+\end{bloque}
+\end{minipage}
+
+\tit{Montaje de batería tradicional}
+Para casi todos los que quieren usar un móvil o portátil fuera de la red, la solución es
+casera y requiere algo de electricidad. Para montar tu propio sistema necesitas:
+
+{\small
+\textbf{Batería:} según la química; la más común en radio es LiFePO4 («LFP»). Suelen
+traer dos cables pelados para conectar a un regulador de carga solar.\\
+\textbf{Regulador de carga solar:} para cargar la batería con seguridad con un panel.
+Conectar el panel directamente a la batería es buscarse un desastre: puedes matarla o
+incendiarla. Elige un regulador específico para la química (y tensión) de tu batería.
+Una de las pocas marcas con reguladores seguros para LFP es Genasun.\\
+\textbf{Panel(es) solar(es):} el medio más popular para cargar baterías de radio en el
+campo. Probablemente necesitarás mucha más capacidad solar de la que crees.\\
+\textbf{Voltímetro/polímetro:} opcional, pero útil para saber la carga.\\
+\textbf{Clavijas, conectores, cable, etc.:} necesarios para conectarlo todo; varían mucho
+según la batería.\\
+\textbf{Cargador de red:} opcional, útil para cargar la batería desde un enchufe si tienes
+que operar y no hay sol.\par}
+
+\begin{minipage}[t]{0.55\linewidth}
+\tit{Opciones comerciales}
+Con la mejora de las baterías en los últimos años, ya hay baterías comerciales que no
+exigen bricolaje. Las estaciones de energía portátiles o «generadores solares» son muy
+populares para quien no quiere montarse su batería. Antes, estos equipos generaban mucho
+ruido inadecuado para radio (la radio necesita una alimentación «limpia», sin
+interferencias que produzcan zumbidos al transmitir o recibir). Hoy, casi todas las de
+marca ofrecen una toma de 12\,V lo bastante «limpia» para usar con radio sin apenas
+interferencias. Para lo más «llave en mano», compra el cable de mechero de 12\,V del
+fabricante de tu radio y enchúfalo a una estación de energía. Así de simple.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{3mm}
+\includegraphics[width=\linewidth]{img/estacion_energia.jpg}\par
+{\footnotesize\itshape Las estaciones de energía portátiles modernas ya son una opción
+viable en el campo, si se conocen sus limitaciones y las posibles implicaciones EMCON.\par}
+\end{minipage}
+
+\begin{bloque}[equipoazul]\small
+\textbf{Desventajas:} las opciones prefabricadas no están libres de pegas. Las clavijas
+de mechero de 12\,V no son famosas por su fiabilidad: el menor golpe puede soltarlas y
+apagar la radio. Para casi todos es irrelevante, pero conviene tenerlo en cuenta en uso
+de campo duro. Además, no soportan mucha corriente, así que normalmente no se puede
+transmitir a 100\,W; con equipos de menos de 50\,W suele ir bien sin calentarse. Y las
+clavijas baratas pueden causar interferencias (normalmente por malas soldaduras): el
+90\,\% de las interferencias de las clavijas de 12\,V se resuelve con una de calidad.
+\end{bloque}
+
+% ---------------------------------------------------------------- p. 46
+\pagina{Notas}
+\lineas{26}
+
+% ---------------------------------------------------------------- p. 47-48
+\newcommand{\plantillaregional}{%
+\pagina{GhostNet \texorpdfstring{\rule{40mm}{0.6pt}}{(plantilla)}}
+{\impactfont\fontsize{13}{15}\selectfont Plantilla}\par\vspace{2mm}
+{\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{|>{\Centering\arraybackslash}m{8mm}|>{\Centering\arraybackslash}m{22mm}|L|}
+\hline
+\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{Horas UTC}} & \textbf{Detalles}\\ \hline
+\cellcolor{verdeclaro}\rule{0pt}{28mm} & \cellcolor{verdeclaro} & \cellcolor{verdeclaro}\\ \hline
+\cellcolor{amarilloclaro}\rule{0pt}{24mm} & \cellcolor{amarilloclaro} & \cellcolor{amarilloclaro}\\ \hline
+\cellcolor{naranjaclaro}\rule{0pt}{24mm} & \cellcolor{naranjaclaro} & \cellcolor{naranjaclaro}\\ \hline
+\cellcolor{rojoclaro}\rule{0pt}{24mm} & \cellcolor{rojoclaro} & \cellcolor{rojoclaro}\\ \hline
+\end{tabularx}}
+\vfill
+\textbf{Grupos y notas:}\par
+\lineas{4}}
+\plantillaregional
+\plantillaregional
+
+% ---------------------------------------------------------------- p. 49-50
+% Plantillas en blanco, igual que las del original
+\newcommand{\camposdmr}{\pardatos{Frec. TX:}{Frec. RX:}%
+  \pardatos{Color code:}{Timeslot/ranura:}\pardatos{Groupcall ID (número)}{}}
+\newcommand{\sinproword}{\phantom{SAHARA}}
+\newcommand{\plantillabanda}{%
+\paginasintitulo{Detalles de banda y modo (plantilla)}
+\tablabanda{SOI rural con visión directa}{VHF}%
+{\camposdmr}{\sinproword}{\pardatos{Frec. TX:}{Frec. RX:}}{\sinproword}%
+{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}
+\vfill
+\tablabanda{SOI urbano con visión directa}{UHF}%
+{\camposdmr}{\sinproword}{\pardatos{Frec. TX:}{Frec. RX:}}{\sinproword}%
+{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}}
+\plantillabanda
+\plantillabanda

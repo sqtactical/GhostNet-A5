@@ -1,0 +1,878 @@
+% =====================================================================
+%  Original pages 35-50
+% =====================================================================
+
+% ---------------------------------------------------------------- p. 35
+\pagina{BLoS vs LoS Comms Tools}\compacto
+
+Creating a communications network that functions on a global scale is challenging, and
+usually precludes the options that most people have to hand, namely handheld VHF/UHF
+radios. As the GhostNet is largely a more strategic plan and resource, this is an
+acceptable trade-off.
+
+In the past, the effectiveness of just picking a random frequency that can be used
+nationwide has not been completely effective. One or two “prepper freqs” that various
+communities can program into their radios may seem like a good idea, but in real-world
+use this doctrine’s effectiveness is questionable due to the ways that these tools are
+used.
+
+\tit{Different Tools for Different Needs}
+HF communications are Beyond-Line-of-Sight (BLoS) communications tools. Handheld VHF/UHF
+radios are Line-of-Sight communications tools. These two tools can complement each
+other, but generally not replace each other in most situations. Consequently, where the
+vulnerabilities of HF radio leave off, handheld radios can ease the burden of
+communications needs. HF radios are strategic tools meant for communication between long
+distances, at higher levels of concern. For instance, calling in a report of a robbery or
+an ambush over HF radio would not be the best use case since someone potentially
+thousands of miles away is not likely to be influenced by an event that only affects one
+neighborhood or street. Conversely, you wouldn’t want to use a handheld radio to share
+details of an invasion taking place around the world, because that international
+incident is not likely to directly impact those within range of your handheld radio. Of
+course, there are exceptions, but for the most part handheld radios are best for
+close-range, tactical communications where seconds count and maneuverability is
+paramount, whereas HF radio networks are best for exchanging more strategic message
+traffic from more secure, fixed positions in order to keep tabs on events outside of a
+local area, maintain links with the outside world, etc. No potentially life-saving
+message traffic should be expected to reliably be sent over HF.
+
+\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \fill[amarillo!85!black] (0,3.9) -- (-0.75,2.6) -- (0.75,2.6) -- cycle;
+  \fill[verdefuerte] (-0.75,2.6) -- (-1.5,1.3) -- (1.5,1.3) -- (0.75,2.6) -- cycle;
+  \fill[azulfuerte] (-1.5,1.3) -- (-2.25,0) -- (2.25,0) -- (1.5,1.3) -- cycle;
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white,
+        draw=none] at (0,2.95) {\contour{black}{STRATEGIC}};
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white] at (0,1.9) {\contour{black}{OPERATIONAL}};
+  \node[font=\impactfont\fontsize{15}{15}\selectfont,text=white] at (0,0.6) {\contour{black}{TACTICAL}};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.57\linewidth}\vspace{0pt}\footnotesize
+Comms networks can loosely be organized to coincide with the levels of
+warfare.\par\smallskip
+\textbf{Strategic Level:} Usually to share information at the nation-state level.
+Examples: comms links between states or regions, mostly via HF radio, satellite, or
+internet-based means. Usually more broad; only local news of a potentially wider
+significance is shared. Usually only established by “comms guys”, as dedication and
+technical know-how is needed to run HF networks effectively.\par\smallskip
+\textbf{Operational Level:} More regional than Tactical comms, but not as much reach as
+HF options. Examples: Hurricane Nets, county/city specific repeaters, etc. Usually LoS,
+but with larger antennas, more power, repeaters, etc.\par\smallskip
+\textbf{Tactical Level:} Time sensitive, small unit-based comms. Usually very short range
+(i.e. a couple of miles at best), but more rapid to implement. Also more easily accessed
+by more people as these highly-mobile handheld radios are readily available and easy to
+learn how to use.
+\end{minipage}
+
+\tit{Understanding History and Culture}
+Most radio communications doctrine comes from military use. In fact, most of the radio
+doctrine currently in use within the ham radio hobby is the direct result of the impact
+of military radios becoming available to the public after WW2. As such, culture and
+history matter a LOT. Most of the companies or individuals creating prepared citizen
+doctrine regarding the use of radios primarily have experience at lower levels of
+warfare. This is very similar to other communities within the prepared-citizen space;
+there are infinite companies teaching small unit tactics, but very little emphasis on
+leading/organizing large groups of people at higher levels of operation… there are a lot
+of former service members training citizens to become platoon leaders, but not so many
+former field-grade officers teaching others how to become senior leaders. This isn’t
+necessarily a bad thing, but from a comms perspective, this does mean that the prepared
+citizen community is skewed in favor of squad-level comms doctrine. Lots of doctrine and
+tactics are being developed for handheld voice comms, for when seconds count. Right now,
+less priority is placed on longer-range networks that are helpful for passing more
+routine, less-time-sensitive information. However, HF radio can fill a vitally needed
+role in connecting communities around the world, if expectations are managed with
+regards to what HF is beneficial for. HF radio is not simply a “bigger Baofeng”, but a
+totally different technology intended for a different use case. This is important to
+consider for those who wish to scale-up comms networks beyond the squad/family level.
+
+% ---------------------------------------------------------------- p. 36
+\pagina{Line-of-Sight Concerns}
+
+\begin{bloque}[grisclaro]
+\textbf{Expectation Management:} Even considering the widespread implementation of the
+GhostNet plan, it’s astronomically unlikely for anyone to actually make contact with
+another human being via the use of these shared frequencies. Contact may be made in more
+populated areas, but the utility and usefulness of such link-ups is debatable.
+
+Nevertheless, having a freq or two stored in a radio’s codeplug may provide peace of mind
+for those who want to have some sort of last-ditch plan, even if it’s very unlikely to be
+helpful. However, care must be taken to not rely on these specific procedures to the
+point of gaining a false sense of security. What would be extraordinarily ill-advised
+would be for someone to program in these freqs, and think they’re all set with a solid
+plan that needs no additional work. This is the reasoning as to why these freqs are
+included in the GhostNet only hesitantly, and with much warning.
+
+This LoS plan was created solely for those who only have a Baofeng or other low-cost
+handheld radio. These tools can provide a lot of capability for some people in certain
+situations, however the vulnerabilities and trade-offs should be known, planned for, and
+mitigated wherever and whenever possible. The digital portions of this plan serve to help
+users move towards these ends, and encourage the adoption of digital radio use on a more
+widespread scale.
+\end{bloque}
+
+\tit{Meshtastic Integration}
+While Meshtastic can be a helpful tool for many, it’s best served when used by small
+groups that are within Line-of-Sight of each other. Using Meshtastic in this role does
+not make use of most of its benefits. However, there may be some use in establishing a
+dedicated Meshtastic channel for those who already use Meshtastic. Meshtastic itself
+makes use of what is essentially a national calling frequency (i.e. the default “Long
+Fast” channel), so the implementation of such for GhostNet users may be of some benefit
+as well. At minimum, it doesn’t take much effort to add to a user’s channel list, so even
+if it’s never used it won’t be a burden. This integration also lays the groundwork for
+additional features and support as the Meshtastic project develops.
+
+\tit{Expediency vs Security… and Risk Management}
+As with most ideas in the world of communications, the balance of security versus
+capability must be considered for each specific situation. It is very hard to create a
+communications plan with both ideas in mind. For the most part, many communications
+plans are either based on military doctrine, or emergency management doctrine, with very
+little crossover between the two communities on even the most basic features that are
+needed. Almost all military doctrine, for instance, assumes that most radio
+communications will be encrypted by default… non-encrypted comms are usually not even
+discussed at great length. On the other hand, encrypted comms are not only rare to see in
+the world of emergency management, but also illegal for non-professionals to use in many
+cases (such as in the world of amateur radio).
+
+So, the conundrum becomes apparent… relying on emergency management comms doctrine in a
+warzone might summon an artillery strike within 60 seconds of transmitting, but on the
+other hand using encrypted comms during a widespread hurricane disaster response might
+also not be super effective.
+
+Everything is a balance, and every risk that appears has a mitigation technique. The use
+of radios in war relies on the Emissions Control (EMCON) doctrine to ensure that comms
+can occur, and be as safe as possible considering the overall risk. Disaster
+communications usually require more open communication techniques, but also may
+consider the need for increased security in some situations. Sometimes, even a disaster
+response is not entirely a permissive environment, and thus transmitting one’s
+Personally Identifiable Information (PII) over the airwaves for anyone to see is probably
+not the best idea in all circumstances.
+
+Though very challenging to incorporate into real-world practice and use, the entire
+GhostNet idea intends to bridge this unique gap: to allow for a common standard to be
+adopted by those who need it during peacetime conditions, but also leave the door open
+for more security-conscious use if it’s needed at some point. The VHF/UHF options
+provided are intended to achieve this effect, albeit due to the nature of LoS comms, the
+practicality of such may be questionable over long distances.
+
+Where this plan may be of some value is the expediency that comes with a predetermined
+plan. In short, a group of people can rapidly get together, and already have their radios
+speaking the same language. When seconds count, this will save precious time if/when
+it’s needed. When you need to grab a rucksack and go at a moment’s notice, having the
+ability to not worry about what frequencies to use will be helpful. Since this plan isn’t
+too complicated, and backwards compatible with most radios that are in common use, it is
+also easy to incorporate comms with a variety of users. This allows for a rapid, ad hoc,
+comms hierarchy to stand up really quickly. For example, a team leader/radioman can have
+a digital radio to work with other teams, and individual team members can still use
+their Baofengs amongst themselves as needed.
+
+% ---------------------------------------------------------------- p. 37
+\pagina{CrisisNet Concept}
+
+The challenges of standing up a communications plan during a disaster or contingent
+situation are numerous. As such, taking the basic precautions to get a plan together
+before a crisis is paramount. This is one of the main functions of the GhostNet, which
+not only serves as a training network and weekly information exchange medium, but can
+also serve as an emergency network in response to a groundbreaking world event.
+
+However, with the wide-ranging possibilities to plan for, sometimes a more tailored,
+incident-specific plan is needed. From a communications perspective, the urgency by
+which citizens may want to engage in off-grid comms may vary from crisis to crisis. For
+instance, rushing home from work to activate an HF radio plan might be overkill for a 15
+minute social media outage. However, if cell networks, internet connections, and even
+satellite options all go down at the same time (and stay down for hours), this may
+warrant a more serious and dedicated response.
+
+\tit{Real World Lessons Learned}
+In the months that the GhostNet has been adopted, one important question has remained:
+at what point is it worth going through the effort to set up an HF radio to see what
+traffic the GhostNet can offer? In the (unlikely) event of a complete and simultaneous
+blackout of cellular and internet-based comms, the answer is clear… the GhostNet (or
+other HF comms) may be your only way of maintaining contact with the outside world. But
+what if an incident occurs that falls short of an Apocalyptic scenario, but still impacts
+routine communications platforms? At what point should the GhostNet take a higher
+priority, and what actions should citizens take (comms wise) if various incidents occur?
+
+\tit{The Challenges of Decentralization}
+A highly decentralized (but still somewhat coordinated) communications plan such as the
+GhostNet is largely limited by the platforms and software that is available. These
+technological barriers, combined with a decentralized ecosystem, largely result in a lot
+of inefficiency and much disorganization. In the chaos of a dramatic world event, the fog
+of war results in even more complications. The GhostNet plan is already a system by which
+citizens will get out of it what they put into it. Dedicated and serious citizens will
+benefit greatly from taking a more deliberate approach to their communications
+preparedness. However, the GhostNet also appeals to a wider audience of more casual
+users, who may only wish to check in during standard nets and likely are not interested
+in incident response. Additionally, the GhostNet was designed with the working man (or
+woman) in mind. Having a simple guide for knowing what is worth leaving work for may be
+beneficial for those who have to remain at their workplace and carry on as usual during a
+cataclysmic national event. This enables small, decentralized groups and communities
+around the world to know when to link up via HF radio.
+
+\begin{minipage}[t]{0.56\linewidth}
+\tit{Personal Judgment}
+Due to the above factors, users will have to exercise best judgment when enacting any
+part of this entire plan.
+
+You may wake up one day to find your internet is out, and your cellphone doesn’t work.
+You may have a storm impact your area, which knocks out the power. A missile might strike
+your local TV station.
+
+Throughout any range of scenarios one can dream up, from the most benign and innocent,
+to the most nefarious, communications will be important in any case… but equally
+important will be exercising the personal judgment to know when to use certain
+communications tools. HF radio will not be the sole solution to everything, but you will
+need to have the understanding to discern when this tool might be most beneficial. When
+you have a hammer, not every problem is a nail.
+
+This discernment will come as an operator gets more experience, but in the meantime the
+STRADCON and CrisisNet concepts can help guide users in making better decisions regarding
+the timing and means of using radios in varying situations. Having a plan to communicate
+is important, but knowing when to use all of these procedures is paramount. This will
+largely be a judgment call on the part of citizens who are cut off from the outside
+world.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}\vspace{3mm}
+\begin{bloque}[ion]\small
+\textbf{A CrisisNet is really simple}\par
+Think of it as a standard weekly JS8Call net, but instead of on a schedule, it’s stood up
+in an instant in response to a specific crisis event. As the GhostNet itself is a
+decentralized communications plan, a MAJOR part of a CrisisNet is simply knowing when to
+stand one up. This is not controlled from the top-down, any user can establish a
+CrisisNet for their own needs. However, using the Activation Criteria guidance on the
+following page, we can all generally be on the same standard for what to do if certain
+events occur. Nothing should change from the weekly nets, to establishing a CrisisNet,
+except for the topic.\par
+Now the plan should be a bit more clear… and the weekly JS8Call nets, RTTY, Winlink, and
+ALE procedures should all make more sense. The weekly nets should prepare us for standing
+up a CrisisNet at any time.
+\end{bloque}
+\end{minipage}
+
+% ---------------------------------------------------------------- p. 38
+\pagina{CrisisNet Activation Criteria}
+
+The CrisisNet concept is simple: if any of the events on the chart below occur, the
+Recommended Comms Posture is listed to the right. Keeping things as simple as possible, a
+“CrisisNet” is simply the name for the collective networking on JS8Call as a response to
+a current event. A volcano erupts? Locals on the next island over can hop on JS8Call and
+see if any information is being passed… this is a “CrisisNet”. Locals in the affected
+area can provide information, others can check in with regional contacts, more complex
+and specific data transmission can get set up and take place, all by initially
+coordinating on JS8Call as per the regional net pages. The “CrisisNet” concept is simply
+to have a word to describe the act of getting on JS8Call via the GhostNet procedures, and
+provide a way to link readiness (i.e. the STRADCON process) with real-world events
+(listed below).
+
+{\footnotesize\renewcommand{\arraystretch}{1.15}
+\begin{xltabular}{\linewidth}{|L|L|}
+\hline
+\rowcolor{grisclaro}\textbf{Incident} & \textbf{Recommended Comms Posture}\\ \hline
+\cellcolor{rojoclaro}\textbf{All-Hazard National Planning Scenarios, 1--15}\newline
+As described and outlined by the U.S. Homeland Security Council to include: Nuclear
+Detonation, Biological Attack, Chemical Attack, Major Earthquake, Major Hurricane,
+Radiological Attack, IED Attack, Major Cyberattack.\newline
+{\itshape *Also can include similar incidents that take place around the world.} &
+\cellcolor{rojoclaro}If inside affected area, consider security FIRST!\newline
+If outside affected area, recommend STRADCON 1.\newline
+Recommend distribution of tactical-level comms as required, pre-programmed with all
+necessary freqs and comms procedures.\newline
+Use standard comms net procedures for each region to establish a CrisisNet (i.e. hop on
+JS8Call, 7.107\,MHz, and see if anyone is passing information).\\ \hline
+\cellcolor{naranjaclaro}\textbf{Major Internet and/or Cellular Outage}\newline
+Multiple national/regional cellular and/or internet outages of unknown origin and/or
+scope affecting multiple companies and networks.\newline
+Examples include: multiple cyberattacks affecting multiple, totally separate systems. &
+\cellcolor{naranjaclaro}If not affected by the comms outage, recommend STRADCON 3. If
+affected by the comms outage, and traditional internet-based/cellular comms are heavily
+impacted, shift to STRADCON 2 or 1 (depending on the severity of the outage).\\ \hline
+\cellcolor{amarilloclaro}\textbf{Minor/Single-System Outage}\newline
+National/regional cellular and/or internet outage of unknown origin and/or scope
+affecting only one major network. Also includes IT outages that originate from only one
+source.\newline
+Examples include: nationwide or regional cellular outage affecting only one cellular
+carrier.\newline
+{\itshape *If outages spread to multiple networks, consider upgrading the severity of
+this crisis.} &
+\cellcolor{amarilloclaro}If not affected by the comms outage, recommend STRADCON 3. If
+affected by the comms outage, and traditional internet-based/cellular comms are heavily
+impacted, shift to STRADCON 2 or 1 (depending on the severity of the outage).\\ \hline
+\end{xltabular}}
+
+% ---------------------------------------------------------------- p. 39
+\pagina{Strategic Radio Condition (STRADCON) Concept}\compacto
+
+\begin{center}
+{\impactfont\fontsize{13}{15}\selectfont “How concerned do I need to be?” -- “Should I set up my radio?”}
+\end{center}
+
+HF Radio is difficult. Not only because the concepts of shortwave radio signals are
+challenging to understand, but also because a lot of work is required to set up an HF
+radio. Instead of being able to simply sit on one’s couch and push a PTT button, HF radio
+often requires setting up a large antenna outdoors, running coax cable, and setting up a
+computer to work with the radio. For someone who just got off of a long work shift,
+setting up an HF radio is the last thing they might want to do.
+
+Consequently, creating a system of readiness conditions (or Strategic Radio Conditions)
+may be worthwhile for setting a standard for establishing strategic HF radio networks
+like the GhostNet. This concept can be applied to any radio network, but primarily is
+geared toward HF data modes, or plans similar to the GhostNet.
+
+In short, the STRADCON concept is solely intended to create a standardized process for
+answering the questions of: “How concerned do I need to be?” and “Should I set up my
+radio?”. Admittedly separate questions with separate answers, however if the response is
+“We’re going to STRADCON 1”, anyone can know that this means a very serious incident has
+occurred, and that emergency communications plans should be enacted. Whereas a posture of
+STRADCON 3 might not warrant someone dropping what they are doing to set up their HF
+radio. During a more routine disaster, significant time is often lost due to citizens not
+knowing that an incident has happened; for some people, several hours may pass before an
+internet and/or comms outage is noticed. Someone at work may only notice the outage
+because they didn’t get a text from their spouse at the usual time, or that a few
+coworkers didn’t come back from their lunch break. Once a comms outage is noticed,
+however, one must understand what to do and have a pre-established plan for what happens
+next.
+
+\begin{minipage}[t]{0.57\linewidth}
+\tit{Predicting Communications Outages}
+Most Amateur Radio networks operate under the assumption that a total communications
+blackout of cellular, land-based internet, submarine comms cables, and satellite networks
+could strike at any moment. While planning for the worst-case scenario is preferable,
+most of the time comms outages are localized and short-lived. As cyberattacks become part
+of everyday life over the next few years, outages of critical systems will likely become
+routine, possibly to the point that traditional “emergency” comms methods become a
+burden. With a communications disaster taking place every day, expecting someone to drop
+everything they are doing to go string up an HF antenna is not a realistic expectation.
+
+On the other hand, sometimes communications disasters (or at least the potential for
+such) can be predicted. While the day and hour of a comms outage can’t be known
+beforehand, the increased potential for cyberattacks or other malign actions certainly
+can be. The weeks leading up to a major political election, major holiday seasons, at
+times of heightened international tensions… all of these situations would be great times
+to increase the priority of resilient communications.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\linewidth}\vspace{2mm}
+\begin{bloque}[white]\small
+Think of this system as a blend of the mentality behind MOPP, REDCON, and EMCON
+procedures: a gear-based plan of how prepared to be, that can scale based on the
+likeliness of needing specific radio tools at the strategic level (to monitor
+regional/national/global events).\par\medskip
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\impactfont\fontsize{10}{10}\selectfont]
+  \fill[amarillo,opacity=0.7] (0,0.55) circle (0.85);
+  \fill[verdefuerte,opacity=0.6] (-0.5,-0.3) circle (0.85);
+  \fill[magenta!60!blue,opacity=0.5] (0.5,-0.3) circle (0.85);
+  \draw (0,0.55) circle (0.85) (-0.5,-0.3) circle (0.85) (0.5,-0.3) circle (0.85);
+  \node at (0,1.0) {REDCON};
+  \node at (-0.75,-0.55) {EMCON};
+  \node at (0.75,-0.55) {MOPP};
+\end{tikzpicture}
+\end{bloque}
+\end{minipage}
+
+\tit{Strategic Nature of HF Radio}
+Due to the unique nature of HF radio measures, the extreme long-range of shortwave radio
+is more of a strategic asset. As such, the STRADCON concept is really only best suited
+for HF radio and will be challenging to implement in a more tactical role… this
+plan/concept is simply not needed for handheld VHF/UHF radios as handheld radios are easy
+to set up and use quickly. Not so with most HF radios, which require several minutes to
+set up and are not usually able to be set up easily while on the move.
+
+The CrisisNet concept, when used with STRADCON levels, provides a quick and easy method
+for knowing how much to prioritize using HF radio. A team lead can tell a radio operator
+“take us to STRADCON 2, we’re going to be halted here for a while”, and the entire team
+will know what that means. This process is intended to reduce the downtime for regional
+comms, so that precious time is saved for communities in knowing what’s happening outside
+their immediate area. If a serious incident occurs, saving time with comms is beneficial
+in reducing the workload of the citizen who will undoubtedly have much more to do than
+worry about radio.
+
+% ---------------------------------------------------------------- p. 40
+\pagina{STRADCON Criteria}
+
+{\footnotesize\renewcommand{\arraystretch}{1.1}
+\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{21mm}|L|}
+\hline
+\cellcolor{rojoclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 1} &
+\cellcolor{rojoclaro}\textbf{Full Alert: All Radio Communications Tools Deployed and
+Networking}\newline
+Personal security established in the local area.\newline
+For small teams/groups, handheld radios distributed and turned ON.\newline
+HF radio antennas emplaced and SWR verified to be within acceptable safety limits for the
+radio.\newline
+HF radio (and computer) turned ON, tuned to GhostNet freq on JS8Call (and/or other freq
+specific to team SOP) and networking.\newline
+Second HF radio (if available) turned ON, scanning ALE net.\\ \hline
+\cellcolor{naranjaclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 2} &
+\cellcolor{naranjaclaro}\textbf{Full Alert: All Radio Communications Tools Deployed and
+Ready to Transmit.}\newline
+Personal security established in the local area.\newline
+For small teams/groups/elements, handheld radios distributed and turned OFF.\newline
+HF radio antennas emplaced and SWR verified to be within acceptable safety limits for the
+radio.\newline
+HF radio equipment DEPLOYED, but NOT turned on or transmitting.\\ \hline
+\cellcolor{amarilloclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 3} &
+\cellcolor{amarilloclaro}\textbf{Reduced Alert:}\newline
+HF radio equipment CARRIED, but NOT deployed.\newline
+HF antennas ready to deploy.\newline
+Batteries fully charged and packed for movement.\\ \hline
+\cellcolor{verdeclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 4} &
+\cellcolor{verdeclaro}\textbf{Minimum Alert:}\newline
+All radio equipment readily accessible within one hour. Batteries charging.\\ \hline
+\end{xltabular}}
+
+\tit{Important Note! -- Don’t Forget EMCON Concerns!}
+These Radio Conditions are irrespective of whatever EMCON level may be in place. Personal
+security always takes precedence over generalized procedures, so there may be times when
+it is not appropriate to transmit or follow the readiness levels indicated above. These
+STRADCON levels generally are best emplaced when EMCON levels are more permissive of
+networked communications. You may find yourself in a situation where you need to operate
+at STRADCON 1, but the tactical situation in your area makes radio transmissions
+ill-advised. In all cases, EMCON takes priority over STRADCON. As most people will find
+themselves operating at EMCON Level 1 conditions most of the time (even if a national
+event/crisis is unfolding), having some guidance for how to prioritize radio comms may be
+beneficial. Most importantly, having this guidance in place before a crisis will allow
+prepared citizens to independently and simultaneously know what to do, and all be able
+to link up via HF radio, all without any top-down guidance whatsoever. Again, considering
+the strategic nature of HF radio, these STRADCON criteria are a very niche idea, but a
+concept that is most certainly needed in the event that national/regional communications
+outages become more routine and frequent. In wartime, this standard will likely not be of
+much use… the EMCON concerns of a combat zone make these procedures largely irrelevant,
+or require so much customizing to each user’s needs that a common universal standard
+isn’t really helpful. However, much like the rest of the GhostNet plan, these criteria are
+merely a stopgap solution to long-term strategic problems that currently do not have any
+satisfactory solution. User experiences may vary, along with the real-world usefulness of
+this standard.
+
+% ---------------------------------------------------------------- p. 41
+\pagina{Recommended HF Gear List}\compacto
+
+\tit{Expectation Management}
+Almost all HF radios themselves are developed for the Amateur Radio community. As such,
+users must be aware of the history and culture that results in a heavily influenced
+commercial market.
+
+Virtually no one has designed a radio based on what is technically possible… all radios
+are based on what’s possible within the bounds of the FCC’s (frequently arbitrary and
+capricious) rules. Over the years, this has resulted in a very unique commercial market;
+HF radios use technology that is basically the same as that during the 1930’s, but costs
+the price of a modern smartphone. Most new radio operators are shocked by this. Telling
+someone that they will need to shell out the cost of an iPhone to use a radio in much the
+same way that their great-grandparents did is a hard pill to swallow sometimes. In the HF
+radio world, everything is very unjustifiably expensive. You’ll frequently find used
+radios that were discontinued decades ago for sale at close to their original retail
+price. You may find someone on eBay selling antennas made from cheap wire and PVC pipe…
+and selling them for hundreds of dollars. And in general, you’ll find that brand new
+“cutting edge” radios have features that should have been standard on radios decades
+ago. Consequently, you may spend thousands of dollars to only be completely underwhelmed
+by what HF radio can do when compared to modern comms infrastructure.
+
+\begin{minipage}[t]{0.735\linewidth}\vspace{0pt}
+\tit{Gatekeeping}
+Due to the above factors, there’s sometimes quite a bit of gatekeeping when it comes to
+learning about radios. Currently, there’s no way to legally use the GhostNet HF radio
+plan without at least a General Class Amateur Radio license as designated by the FCC.
+Unlike GMRS and LMR for handheld radios, there’s no way to circumvent the Amateur Radio
+community and legally use radios in a pay-to-play fashion (i.e. just buying a GMRS
+license). This detail, combined with the outrageous expenses of HF radio equipment, has
+resulted in severe elitism over the years; so much so that very few people want to openly
+explain things. This is why many ham radio operators are not enthusiastic to teach
+concepts… they don’t want to run the risk of someone realizing that self-restraint is
+really the only thing keeping unlicensed persons off the airwaves. Technically speaking,
+anyone can physically buy all of this gear, set everything up, and communicate on HF
+radio without a license (albeit illegally). Since there’s no physical barrier stopping
+anyone from doing this, many hams gatekeep the knowledge side of things, protecting
+“their” hobby from unlicensed users. While it’s not advisable to violate FCC regulations
+(and also not advisable to encourage others to do the same), most hams carry this to the
+extreme and refuse to acknowledge even a purely hypothetical war-gaming situation.
+
+Therefore, approaching the hobby from the perspective of what is technically possible
+often yields poor results; the entire ham radio community, from multi-billion-dollar
+corporations down to the individual user, is skewed in favor of what is technically
+possible within the legal limits of what the FCC imposes. Say that a user (purely
+hypothetically) doesn’t care about the FCC regulations… that person would still be at
+the mercy of a radio marketplace that DOES care about FCC regulations. So even if a
+person is not concerned with regulations (like in a SHTF scenario where the FCC no longer
+exists), their radio would be handicapped to comply with federal code anyway. If HF
+radios could be built and operated with no baud limits, no bandwidth limitations, no
+power limits, and allow anonymity, theoretically the average person’s communications
+needs could be met by the radio built without the rules in mind. As is, even in a
+disaster situation where the rules no longer matter, our radios were built to operate
+under these rules and regulations.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.245\linewidth}\vspace{2mm}
+\includegraphics[width=\linewidth]{img/radio_hf.jpg}\par\vspace{2mm}
+\cajamini[white]{\footnotesize\itshape In radio, almost no one asks what can be done
+within the laws of physics… they only ask what can be done within the current FCC
+regulations. If it’s against the rules, all innovation is shut down due to the cultural
+problems among hams. A can-do, push-the-limits mentality is very much discouraged within
+the ham radio community, thus the stagnation of innovation… and why we have to pay
+thousands for 1930’s technology.}
+\end{minipage}
+
+\tit{Unquantifiable Value}
+So what’s the point? The entire reason for accepting these trade-offs is that HF radio
+is really the only option for long-range, point-to-point communication without using
+pre-established infrastructure. HF radio has plenty of faults, is not the most reliable
+due to varying solar weather, and it’s expensive and frustrating to set up. This is why
+most people avoid it altogether. But for those that stick with it, and get a very basic
+plan together with others (such as the GhostNet), HF radio proves its unquantifiable
+wealth during times of crisis.
+
+How much is a tourniquet worth to you, when you’re bleeding out? Paying \$30+ for a brand
+new CAT tourniquet may seem to be a steep price at the time of purchase, but the value it
+has when it’s saving your life is incalculable. Investing in HF radio requires a similar
+mindset; when cellular, internet, and satellite systems go down for any reason (and thus
+leaving HF radio as the only option), the value in being able to talk to someone outside
+your region is simply priceless. The side benefit to radio lies with being able to get
+more routine use out of it, instead of sitting it on a shelf and forgetting about it.
+
+% ---------------------------------------------------------------- p. 42
+\pagina{Recommended HF Gear List}\compacto
+
+\tit{HF Transceivers}
+Generally speaking, HF transceivers (i.e. radios capable of transmitting and receiving)
+are broken up into three categories:
+
+\begin{bloque}[equipoazul]
+\textbf{Basestation Radios:} Huge, chunky rigs that are meant to sit on a desk. Usually
+capable of transmitting at 100\,W. Great for blasting out a lot of power without the
+radio overheating, and often found cheap on the secondary market. Not usually recommended
+for a first-buy, as modern Mobile radios are usually more desirable by most prepared
+citizens. However, if you need to transmit on digital modes a lot, the superior heat
+dissipation basestations offer may be helpful for some. For most others, Mobile radios
+are usually a better fit, even set up permanently in a location.\par
+\textbf{Popular Models:} Icom IC-7100, Icom IC-7300.
+\end{bloque}
+
+\begin{bloque}[quiza]
+\textbf{Mobile Radios:} This category of radio is a bit of a misnomer. The “Mobile” name
+refers to their intended use… for installing inside a vehicle. As such, these radios have
+less power than a Basestation model, but are also more compact and easier to power from
+a 12\,V source (the most common power source used by HF radios). Can easily be converted
+into a “manpack” style radio, to be carried inside a rucksack. These are a good
+compromise between weight and power, but if you need to operate off-grid for long periods
+of time, that weight (and the batteries/solar panels) gets really heavy, really quickly.
+These radios are best served for roles where comms have to be closer to a
+zero-fail/highly-reliable operating environment, but also somewhat easily carried.\par
+\textbf{Popular Models:} Yaesu FT-891, Xiegu G90.
+\end{bloque}
+
+\begin{bloque}[equipogris]
+\textbf{Portable Radios:} Usually smaller, more compact, self-contained units that are
+only a few pounds in weight for maximum portability. This small size usually comes at a
+trade-off… lower power and/or the lack of an antenna tuner. Consequently, Portable radios
+(sometimes called “QRP” radios in ham radio slang, meaning “low-power”) usually are best
+paired with Resonant Antennas to squeeze the most potential out of the radio. Usually
+these radios offer better power consumption, and are a little easier to charge on the go
+(such as the IC-705, which has an internal battery). However, due to their low power most
+users need to use good technique and experience in working with antennas. Used correctly,
+Portable radios can be just as reliable as Mobile radios.\par
+\textbf{Popular Models:} Icom IC-705, Xiegu X6100, Lab599 Discovery TX-500, (tr)uSDX.
+\end{bloque}
+
+{\small\textbf{Note:} Right now, there aren’t any “handheld” HF transceivers. A few
+companies are developing such, but this is cutting-edge at the moment, and not on the
+commercial market. This is mostly due to the antenna being the biggest burden… the radio
+can be very small, but trailing 60\,ft of wire is often counterproductive to any sort of
+tactical movement.\par}
+
+\tit{Cables, Connectors, and Adapters}
+As one might expect, various bits of kit are required to connect everything together.
+
+\begin{bloque}[no]
+\textbf{Cables:} You will need at least one coaxial (coax) cable to connect your radio to
+your antenna. Due to efficiency loss, it’s preferable to get as short of a cable as
+possible. However, your antenna arrangement and type will dictate what length of coax
+you need. Some antennas rely on the coax cable itself to form part of the antenna system,
+so research is needed to determine what length of coax works best for your antenna.
+Regardless of length, always buy the best quality coax you can afford. Coax is NOT
+something you want to pursue a budget option for; high-quality (and expensive) coax will
+drastically increase your transmission range and make your life easier all around.
+
+\textbf{Connectors and Adapters:} There are a few commonly used connectors in the radio
+world. Most frequently used are BNC or PL-259/SO-239 connectors. Less common (but
+becoming more popular) are Type N connectors. You may get lucky and find that your
+antenna, your coax, and your radio all use the same type of connector, but most of the
+time you will probably need an assortment of adapters to make everything work. Again,
+don’t go with the cheapest option available for adapters and connectors. Higher quality
+adapters make everything work more smoothly, and ease troubleshooting later.
+\end{bloque}
+
+\tit{Austere Conditions}
+Amateur Radio is usually a fair-weather hobby. Consequently, most cables/connectors are
+not waterproofed for operating in the rain. Most of the time, DIY options are needed to
+keep connection points and antenna circuitry dry. Coax cable itself is mostly waterproof,
+so if you can keep your connection points dry, this will go a long way toward being able
+to use your radio system in wet-weather conditions.
+
+% ---------------------------------------------------------------- p. 43
+\pagina{Recommended HF Gear List}
+
+\tit{Antenna Options}
+Antenna choices usually fall into two categories: Resonant or Non-Resonant (AKA
+“Tuned”). Your choice of radio will dictate what type of antenna you need.
+
+\begin{bloque}[equipoverde]
+\textbf{Resonant:} Doctrinally speaking the “best” type of antenna, meaning the most
+efficient and the type that jives with your radio the best. The trade-off is size. You
+will need enough ground space to string up at least 70+ feet of wire in as straight of a
+line as possible. For small backyards, this is sometimes a no-go. However, for those with
+the space for them, Resonant antennas are always recommended over “tuned” antennas
+because they’re more forgiving, easier to work with, and it’s harder to fry your radio
+using one. These vary widely in construction, from the eBay special manufactured in
+someone’s garage (and charged a premium for), to more professional multi-band antennas to
+allow for more options (at the cost of length and the frequent need to get these antennas
+really high off the ground, such as throwing up in a tree). Some resonant antennas use
+loading coils to cheat physics a bit, and shorten the overall length of the system
+(Buddipole in particular revolutionized this model of operating), however the trade-off
+is a higher “Q” factor (meaning that the bandwidth the antenna can hear is “thinner”), so
+you may need to frequently adjust the antenna if you need to change freqs a lot. Also of
+note, if you use resonant antennas, you probably will need an Antenna Analyzer (SWR
+meter) to ensure your antenna is in fact resonant on the bands you want to transmit on.
+Some radios have this function built in, but you may want to use a NanoVNA SWR meter (or
+another model) anyway.\par
+\textbf{Popular Brands and Models:} Chameleon: LEFS 8010, EMCOMM series. BuddiPole:
+BuddiPole system, BuddiStick system (definitely recommend an Antenna Analyzer for
+BuddiPole options, for ease of use).
+\end{bloque}
+
+\begin{bloque}[equiporosa]
+\textbf{Non-Resonant (“Tuned”):} These antennas operate much differently than Resonant
+antennas and require the use of a tuner. Some radios have tuners built in, others require
+you to buy a separate tuner to hook up between the radio and the antenna. These antennas
+are often more compact, and able to access more bands/frequencies than resonant options.
+They usually rely on a matching transformer to make the wire part of the antenna shorter,
+but safe to transmit on. This also allows you to use really any piece of metal or wire
+that you can find to transmit on. Fence wire, metal rooftops, and rain gutters have all
+been used with some level of success by those who live in confined spaces and don’t have
+room for a full blown resonant antenna. However, don’t forget that with these kinds of
+antenna, there’s always compromise. Tuners do NOT increase the capabilities of your
+antenna; a horrible antenna emplacement will yield horrible results. Tuners just trick
+your radio into being happy, and thinking that the wire antenna (or whatever the tuner is
+attached to) is safe to transmit on without blowing up the radio. Otherwise, if you hook
+up a bad antenna to your radio and key up the mic, all of that power is not going out
+through the antenna… it’s getting reflected back into the radio which will probably fry
+it. This is why you may need a tuner. The benefits for tuned antennas are mostly felt in
+situations where space is limited. In that case you may have to get as much wire up in
+the air as possible, and slap on a tuner in order to make it work with your radio.\par
+\textbf{Popular Brands and Models:} Chameleon MPAS system (either the Lite or the
+standard version). Antennas made by cottage vendors for the HOA market are usually tuned
+antennas as well, so the options are many. Chameleon is just the largest company making
+antenna systems that rely on a matching transformer and require a tuner to operate.
+\end{bloque}
+
+{\small Antenna systems are usually the cause of most swearing and outbursts of rage
+when it comes to radios. Taking the time to do things right and follow the instructions
+of your antenna is super important. In the field of physics, there is no such thing as a
+free lunch, and there are trade-offs everywhere. Compact antennas can work, but generally
+suck to start with. Gigantic long-wire antennas are annoying to set up, but vastly better
+in every way as far as physics are concerned. If you live in an apartment or urbanized
+area, you may have to go the non-resonant route and hope for the best. This is why most
+low-power portable radios usually don’t have tuners inside them, and you’re expected to
+use a resonant antenna. The manufacturers know that the end user isn’t going to waste
+that precious transmit power by using a tuner anyway, since resonant antennas are more
+efficient. Likewise, a lot of Mobile and Basestation radios will have internal tuners,
+due to largely being used in Homeowners Association territory (where most antenna theory
+regarding “Stealth antennas” is developed).\par}
+
+% ---------------------------------------------------------------- p. 44
+\pagina{Recommended HF Gear List}
+
+\tit{Computers, Software, and Digital Interfaces}
+If you want to take part in the GhostNet, you will need to be familiar with working
+digital modes such as JS8Call. Unlike the old days of simply firing up a radio and keying
+the hand mic, these newer digital modes allow for text/chat-based software to work
+instead of just relying on voice comms. So instead of you controlling your radio by
+pressing the PTT on the hand mic, your computer plugs in to the radio and handles
+everything for you. For all of this to work, you need a few things:
+
+\begin{minipage}[t]{0.36\linewidth}
+\begin{bloque}[equipoarena]\small
+\textbf{The Computer:} Any PC or laptop will work, but most software for ham radio was
+developed for the Windows operating system. You can get most of these software packages
+to work on Linux systems, but there’s no guarantee. As distasteful as Windows is for
+privacy and security, for most people it’s begrudgingly still a more preferable option to
+get started.
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.61\linewidth}
+\begin{bloque}[equipoverde2]\small
+\textbf{Rig Control Software:} If you want to hook up your computer to your radio, you
+need a way for that computer to control the radio. Sometimes radio manufacturers will
+provide their own Rig Control software for use with their own radios. Other times, you
+need to provide your own more generic solution. The most popular options that work with
+most radios are FLRig or Omni-Rig (FLRig is more user friendly).\par
+For some modes, you need “CAT Control” or Computer-Aided Transmission Control. This
+allows your computer to automatically change freq, operating mode, etc, without you
+having to touch the radio. Not all radios can do this, but most HF radios can. Check with
+the manufacturer of your radio to see what settings you need to put into FLRig, in order
+for CAT control to work. In FLRig, go to CONFIG -> Transceiver and put in the data for
+your radio. At minimum, you will need the make and model, the baud rate, and the comm
+port that your radio is using (check under Device Manager in your PC settings).
+\end{bloque}
+\end{minipage}
+
+\begin{bloque}[equipoverde]\small
+\textbf{Digital Interfaces:} If you want to use digital modes like JS8Call, you will need
+a way for your radio to accept digital signals. Most HF radios on the market today are
+essentially using technology from the 1930’s. As such, most HF radios are analog only, so
+we need a third-party piece of hardware to get everything to work. There are a few
+options, but by far the most popular is the DigiRig. This is a small box that plugs in to
+your radio on one side, and your PC (via a USB port) on the other side. It is basically
+an interface between your radio and your computer, that converts audio from your computer
+into a signal to be transmitted by your radio.\par
+The DigiRig box itself is standardized to work with pretty much any radio, but you will
+probably have to buy a cable for it specific to your radio. You may also need driver
+software to allow the DigiRig to work with your computer.\par
+Some companies (such as ICOM) are producing radios (like the IC-705) that don’t need this
+special third-party hardware, but for most radios on the market today, a DigiRig is the
+best option for allowing your radio to use digital modes.
+\end{bloque}
+
+\begin{minipage}[t]{0.48\linewidth}
+\begin{bloque}[no]\small
+\textbf{Specialty Software:} There are lots of different kinds of software used to
+communicate over HF radio. JS8Call (what the GhostNet heavily relies on) is a common
+program to allow keyboard-to-keyboard messages to be sent over the airwaves. WinLink is a
+tool that allows sending rudimentary email-like messages. Ion2G is an advanced program to
+essentially create primitive 2G networks over HF radio. The sky is the limit. JS8Call is
+a great platform to start with as it’s the easiest to set up and is the bedrock of the
+GhostNet.
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}
+\begin{bloque}[quiza]\small
+\textbf{Time Sync Software:} For almost all digital data modes, a very helpful tool is
+BktTimeSync, which uses GPS satellites (or an internet connection) to set the clock on
+your PC. For modes like JS8Call, your PC’s clock must be within a few seconds of
+accuracy, otherwise messages won’t decode. This is often forgotten, so don’t forget to
+run BktTimeSync whenever you start up JS8.\par
+\textbf{Note:} This is not necessarily required. Many people think JS8Call won’t work
+without an internet or satellite connection, but THIS IS FALSE. JS8Call can sync to the
+appropriate time using the transmissions of others, all completely, truly, and utterly
+off-grid. BktTimeSync is just more convenient if satellites are available.
+\end{bloque}
+\end{minipage}
+
+% ---------------------------------------------------------------- p. 45
+\pagina{Recommended HF Gear List}\compacto
+
+\tit{Powering Your Radio}
+Once you get your first HF radio, you might take it out of the box and be rather dismayed
+to find bare wires sticking out of the back of it, instead of a power cable. Some radios
+might not come with a cable at all. Powering HF radios is by far the most neglected
+aspect of operating a radio, and the solutions vary widely depending on what kind of
+radio you have. Generally speaking, the power options for each class of radios are as
+follows:
+
+\begin{minipage}[t]{0.40\linewidth}
+\begin{bloque}[equipoazul]\footnotesize
+\textbf{Basestation Radios:} Usually the easiest to power, because many come with a
+standard AC power cable for plugging in to a wall outlet or a dedicated power supply.
+These radios are not usually powered from a battery source, but this could be an option
+for many (with a bit of work).
+\end{bloque}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.57\linewidth}
+\begin{bloque}[quiza]\footnotesize
+\textbf{Portable and Mobile Radios:} Remember, this category of radio is designed to be
+installed in a vehicle, so almost all options for powering these radios revolve around
+the use of 12\,V batteries. Almost all solutions for such are homebrew, with very few
+commercial options readily available that don’t require some knowledge of electronics.
+Some Portable radios can be powered by an internal battery pack, or a standard USB power
+bank (albeit usually at a lower transmit power).
+\end{bloque}
+\end{minipage}
+
+\tit{Traditional Battery Assembly}
+For most people seeking to use a Mobile or Portable radio off-grid, most solutions are
+DIY in nature and require some knowledge of electrical circuitry. Here’s what you will
+need to build your own radio power system:
+
+{\footnotesize
+\textbf{Battery:} Varies by cell chemistry, with the most common for radio use being
+LiFePO4 (also known as “LFP”). These batteries will usually come with two bare wires for
+connecting to a Solar Charge Controller.\\
+\textbf{Solar Charge Controller:} For charging the battery safely with a solar panel.
+Hooking up a solar panel straight to a battery is a recipe for disaster and could result
+in either killing your battery, or setting it on fire. Make sure you get a solar charge
+controller that is specific for the chemistry (and voltage) of your battery. One of the
+only brands that provides charge controllers safe for LFP batteries is Genasun.\\
+\textbf{Solar Panel(s):} The most popular means of charging radio batteries in the field,
+off-grid. You will probably need much more solar charging capability than you think.\\
+\textbf{Voltmeter/Multimeter:} Optional, but handy to know your battery’s state of
+charge.\\
+\textbf{Plugs, connectors, wire, etc:} All needed for hooking everything up. The
+connectors needed will vary widely based on what battery you get.\\
+\textbf{AC Adapter:} Optional, but useful in charging the battery from a wall outlet if
+you need to operate a radio and solar charging isn’t available.\par}
+
+\begin{minipage}[t]{0.55\linewidth}
+\tit{Commercial Options}
+Now that battery technology has improved significantly over the past few years,
+commercially-available batteries that require no DIY efforts are feasible. Portable
+Power Stations or “Solar Generators” are very popular options for those who don’t want
+to build their own battery solution. In the past, these self-contained power stations
+produced a lot of feedback unsuitable for radio use; radios need a relatively “clean”
+power source, free of interference that causes buzzing when transmitting or receiving.
+Now, most name-brand Portable Power Stations provide a 12\,V plug that is “clean” enough
+to use with radio without much interference. So for those that want the most pre-made
+system available, just buy the manufacturer’s 12\,V cigarette lighter cable for your
+radio and plug it in to a Portable Power Station. Simple as that.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{3mm}
+\includegraphics[width=\linewidth]{img/estacion_energia.jpg}\par
+{\footnotesize\itshape Modern Portable Power Stations are now a feasible option for
+running radios in the field, if users are aware of their limitations and potential EMCON
+concerns.\par}
+\end{minipage}
+
+\begin{bloque}[equipoazul]\footnotesize
+\textbf{Disadvantages:} Pre-made options are not without downsides. For instance, 12\,V
+cigarette lighter plugs are not known for being reliable, and can be frustrating to work
+with as the slightest bump might dislodge the plug, turning off your radio. For most
+people this is negligible, but worth considering for field use in harsh conditions. 12\,V
+cigarette lighter plugs also can’t carry that much amperage, so running 100\,W of power
+usually isn’t possible. For smaller rigs less than 50\,W, most of the time it works fine
+without overheating. Additionally, cheaper 12\,V plugs might cause interference (usually
+due to poor solder work on the inside)… 90\,\% of the interference caused by 12\,V plugs
+can simply be solved by getting a higher-quality plug.
+\end{bloque}
+
+% ---------------------------------------------------------------- p. 46
+\pagina{Notes}
+\lineas{26}
+
+% ---------------------------------------------------------------- p. 47-48
+\newcommand{\plantillaregional}{%
+\pagina{GhostNet \texorpdfstring{\rule{40mm}{0.6pt}}{(template)}}
+{\impactfont\fontsize{13}{15}\selectfont Template}\par\vspace{2mm}
+{\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{|>{\Centering\arraybackslash}m{8mm}|>{\Centering\arraybackslash}m{22mm}|L|}
+\hline
+\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{UTC Times}} & \textbf{Details}\\ \hline
+\cellcolor{verdeclaro}\rule{0pt}{28mm} & \cellcolor{verdeclaro} & \cellcolor{verdeclaro}\\ \hline
+\cellcolor{amarilloclaro}\rule{0pt}{24mm} & \cellcolor{amarilloclaro} & \cellcolor{amarilloclaro}\\ \hline
+\cellcolor{naranjaclaro}\rule{0pt}{24mm} & \cellcolor{naranjaclaro} & \cellcolor{naranjaclaro}\\ \hline
+\cellcolor{rojoclaro}\rule{0pt}{24mm} & \cellcolor{rojoclaro} & \cellcolor{rojoclaro}\\ \hline
+\end{tabularx}}
+\vfill
+\textbf{Groups and notes:}\par
+\lineas{4}}
+\plantillaregional
+\plantillaregional
+
+% ---------------------------------------------------------------- p. 49-50
+% Blank templates, as in the original
+\newcommand{\camposdmr}{\pardatos{TX Freq:}{RX Freq:}%
+  \pardatos{Color Code:}{Timeslot/Repeater Slot:}\pardatos{Groupcall ID Number}{}}
+\newcommand{\sinproword}{\phantom{SAHARA}}
+\newcommand{\plantillabanda}{%
+\paginasintitulo{Band and Mode Details (template)}
+\tablabanda{Rural Line-of-Sight SOI}{VHF}%
+{\camposdmr}{\sinproword}{\pardatos{TX Freq:}{RX Freq:}}{\sinproword}%
+{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}
+\vfill
+\tablabanda{Urban Line-of-Sight SOI}{UHF}%
+{\camposdmr}{\sinproword}{\pardatos{TX Freq:}{RX Freq:}}{\sinproword}%
+{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}}
+\plantillabanda
+\plantillabanda
