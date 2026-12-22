@@ -90,6 +90,11 @@ translation are adaptations of that work and are shared under the same licence
 (see [`LICENSE`](LICENSE)): non-commercial use only, with attribution, and derivatives
 under the same terms.
 
+The **LaTeX code** written for this edition (style, macros, templates and build files) is
+licensed under the [GNU AGPL v3.0](LICENSE-CODE). This does not change the licence of the
+text, images and PDFs, which stay under CC BY-NC-SA 4.0, including the text inside the
+`.tex` files.
+
 ---
 
 ## En castellano
@@ -152,3 +157,8 @@ GhostNet © 2024 S2 Underground, con licencia
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Esta reedición y
 traducción son adaptaciones de esa obra y se comparten con la misma licencia: uso no
 comercial, con atribución y con las obras derivadas bajo las mismas condiciones.
+
+El **código LaTeX** escrito para esta edición (estilo, macros, plantillas y archivos de
+compilación) tiene licencia [GNU AGPL v3.0](LICENSE-CODE). Esto no cambia la licencia de los
+textos, imágenes y PDF, que siguen con CC BY-NC-SA 4.0, también el texto que hay dentro de
+los `.tex`.
