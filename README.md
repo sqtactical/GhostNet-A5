@@ -17,10 +17,10 @@ A5 adaptation and Spanish translation by [@sqtactical](https://github.com/sqtact
 
 Ready-to-print PDFs are in [`pdf/`](pdf/):
 
-| | Cover: original | Cover: woodland | Cover: desert | Booklet (A4) |
-|---|---|---|---|---|
-| **English** | [GhostNet_EN_original.pdf](pdf/GhostNet_EN_original.pdf) | [GhostNet_EN_woodland.pdf](pdf/GhostNet_EN_woodland.pdf) | [GhostNet_EN_desert.pdf](pdf/GhostNet_EN_desert.pdf) | [GhostNet_EN_booklet.pdf](pdf/GhostNet_EN_booklet.pdf) |
-| **Castellano** | [GhostNet_original.pdf](pdf/GhostNet_original.pdf) | [GhostNet_boscoso.pdf](pdf/GhostNet_boscoso.pdf) | [GhostNet_desierto.pdf](pdf/GhostNet_desierto.pdf) | [GhostNet_cuadernillo.pdf](pdf/GhostNet_cuadernillo.pdf) |
+| | Cover: original | Cover: woodland | Cover: desert | Cover: multicam | Booklet (A4) |
+|---|---|---|---|---|---|
+| **English** | [GhostNet_EN_original.pdf](pdf/GhostNet_EN_original.pdf) | [GhostNet_EN_woodland.pdf](pdf/GhostNet_EN_woodland.pdf) | [GhostNet_EN_desert.pdf](pdf/GhostNet_EN_desert.pdf) | [GhostNet_EN_multicam.pdf](pdf/GhostNet_EN_multicam.pdf) | [GhostNet_EN_booklet.pdf](pdf/GhostNet_EN_booklet.pdf) |
+| **Castellano** | [GhostNet_original.pdf](pdf/GhostNet_original.pdf) | [GhostNet_boscoso.pdf](pdf/GhostNet_boscoso.pdf) | [GhostNet_desierto.pdf](pdf/GhostNet_desierto.pdf) | [GhostNet_multicam.pdf](pdf/GhostNet_multicam.pdf) | [GhostNet_cuadernillo.pdf](pdf/GhostNet_cuadernillo.pdf) |
 
 The booklet files put two A5 pages on each side of an A4 sheet: print double-sided,
 flipping on the short edge, fold in half and staple.
@@ -35,7 +35,8 @@ Changes are limited to format and presentation:
   slightly smaller so that each original page still fits on one A5 page.
 - **Fonts:** the original fonts are commercial, so the PDFs use free look-alikes
   (see *Fonts* below).
-- **Covers:** the original camouflage, plus two new variants: woodland and desert.
+- **Covers:** the original camouflage, plus three new variants: woodland, desert and
+  multicam-style (our own drawing, not the commercial pattern).
 - **Printing instructions** (page 2) adapted to A5 and to the booklet files.
 - **Blank notes pages** added at the end so the page count is a multiple of 4 for
   booklet printing.
@@ -58,8 +59,8 @@ The LaTeX source is included so anyone can fix, update or adapt it:
 
 | File | What it is |
 |---|---|
-| `GhostNet_EN_original.tex`, `_woodland`, `_desert` | English edition, three covers |
-| `GhostNet_original.tex`, `_boscoso`, `_desierto` | Spanish edition, three covers |
+| `GhostNet_EN_original.tex`, `_woodland`, `_desert`, `_multicam` | English edition, four covers |
+| `GhostNet_original.tex`, `_boscoso`, `_desierto`, `_multicam` | Spanish edition, four covers |
 | `GhostNet_EN_booklet.tex`, `GhostNet_cuadernillo.tex` | A4 booklet imposition |
 | `ghostnet_estilo.tex` | Shared style: frame, fonts, colours, boxes, covers, language |
 | `sections_en/`, `secciones/` | The text (original pages 2–50) |
@@ -107,8 +108,8 @@ Adaptación a A5 y traducción por [@sqtactical](https://github.com/sqtactical).
 
 ### Descarga
 
-Los PDF listos para imprimir están en [`pdf/`](pdf/) (tabla de arriba): tres portadas
-(camuflaje original, boscoso y desierto) y un cuadernillo en A4 por idioma. El
+Los PDF listos para imprimir están en [`pdf/`](pdf/) (tabla de arriba): cuatro portadas
+(camuflaje original, boscoso, desierto y multicam) y un cuadernillo en A4 por idioma. El
 cuadernillo pone dos páginas A5 por cara de un A4: imprime a doble cara volteando por el
 borde corto, dobla por la mitad y grapa.
 
@@ -121,7 +122,8 @@ GhostNet v1.5. Los cambios son solo de formato y presentación:
   (marco de corte, títulos, cajas de colores, tablas). En alguna página el texto es algo
   más pequeño para que cada página original quepa en una A5.
 - **Fuentes:** las originales son comerciales; los PDF usan equivalentes libres.
-- **Portadas:** el camuflaje original y dos variantes nuevas, boscoso y desierto.
+- **Portadas:** el camuflaje original y tres variantes nuevas: boscoso, desierto y
+  estilo multicam (dibujo propio, no el patrón comercial).
 - **Instrucciones de impresión** (página 2) adaptadas a A5 y al cuadernillo.
 - **Páginas de notas** al final para que el total sea múltiplo de 4.
 - **Nota del editor/traductor** con el significado de las siglas militares de las
@@ -139,7 +141,7 @@ La edición en castellano añade además:
 
 ### Compilar
 
-`GhostNet_original.tex` (o `_boscoso`, `_desierto`) con **XeLaTeX**; el cuadernillo con
+`GhostNet_original.tex` (o `_boscoso`, `_desierto`, `_multicam`) con **XeLaTeX**; el cuadernillo con
 **pdfLaTeX** cuando el PDF A5 ya está en la misma carpeta. Por defecto se usan fuentes
 libres; si tienes las originales, ponlas en `fuentes/` y se usarán solas (no subas esa
 carpeta).

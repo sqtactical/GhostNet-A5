@@ -276,6 +276,12 @@
   \def\veloportada{0.55}
 \fi
 
+\def\camomulticam{multicam}
+\ifx\camuflaje\camomulticam
+  \def\veloportada{0.5}
+  \colorlet{textoportada}{grisportada!20!white}
+\fi
+
 \newcommand{\fondocamo}[1]{%
   \AddToShipoutPictureBG*{\AtPageLowerLeft{%
     \begin{tikzpicture}[x=1pt,y=1pt]
