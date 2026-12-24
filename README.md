@@ -104,7 +104,12 @@ The text, frequencies, schedules, tables and procedures are those of GhostNet v1
 - **Printing instructions** (page 2) adapted to A5 and to the booklet files.
 - **Blank notes pages** added at the end so the page count is a multiple of 4 for booklet printing.
 - **Editor’s note** with the meaning of ES, EA, IDF, PED, PACE, NVIS, LPD and others.
-- **Small fix:** the blank UHF template now reads “ENCRYPTED UHF” (the original template repeats “ENCRYPTED VHF”).
+- **Order:** a few blocks are arranged differently within their page (for example on “Malign Actors” and the STRADCON concept).
+- **Errors of the original corrected:**
+  - The Winlink handshakes of the Australia net start at **0735Z** (the original says 2035Z, outside its 0730–0800 window).
+  - The usual connector is **PL-259** (the original says PL-239).
+  - The blank UHF template reads “ENCRYPTED UHF” (the original repeats “ENCRYPTED VHF”).
+  - Typos, such as “Xeigu” (Xiegu), “piece of mind”, “assertations” or “CoTs data”.
 
 The Spanish edition also adds:
 
@@ -235,7 +240,12 @@ El texto, las frecuencias, los horarios, las tablas y los procedimientos son los
 - **Instrucciones de impresión** (página 2) adaptadas a A5 y al cuadernillo.
 - **Páginas de notas** al final para que el total sea múltiplo de 4.
 - **Nota del editor/traductor** con el significado de las siglas militares de las páginas EMCON (ES, EA, IDF, PED, PACE, NVIS, LPD…).
-- **Corrección menor:** la plantilla UHF en blanco dice «UHF CIFRADO» / «ENCRYPTED UHF» (en el original repite «VHF»).
+- **Orden:** algunos bloques están colocados de otra forma dentro de su página (por ejemplo, en «Actores malintencionados» y el concepto STRADCON).
+- **Errores del original corregidos:**
+  - Los *handshakes* de Winlink de la red de Australia empiezan a las **0735Z** (el original dice 2035Z, fuera de su ventana de 0730–0800).
+  - El conector habitual es el **PL-259** (el original dice PL-239).
+  - La plantilla UHF en blanco dice «UHF CIFRADO» / «ENCRYPTED UHF» (en el original repite «VHF»).
+  - Erratas, como «Xeigu» (Xiegu).
 - **Notas del traductor** (*N. del T.*): plan de bandas de la IARU Región 1, región EU_868 de Meshtastic, ausencia de radio meteorológica NOAA en Europa, equivalentes españoles de los planes de emergencia, etc. Las frecuencias y normas de EE. UU. se mantienen como en el original.
 
 </details>

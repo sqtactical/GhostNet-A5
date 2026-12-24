@@ -53,7 +53,7 @@ transmisiones», porque una red de HF exige dedicación y conocimientos.\par\sma
 Ejemplos: redes de huracanes, repetidores de comarca o ciudad, etc. Suele ser LoS, con
 antenas mayores, más potencia, repetidores, etc.\par\smallskip
 \textbf{Nivel táctico:} comunicaciones de pequeñas unidades, urgentes. Muy corto alcance
-(un par de kilómetros como mucho), pero rápidas de montar y accesibles a más gente,
+(unos tres kilómetros como mucho), pero rápidas de montar y accesibles a más gente,
 porque los portátiles son baratos, móviles y fáciles de aprender.
 \end{minipage}
 
@@ -181,6 +181,7 @@ trabaja: tener una guía sencilla sobre qué justifica dejar el trabajo puede ay
 quien tiene que seguir en su puesto durante un gran suceso nacional. Así, pequeños grupos
 y comunidades descentralizados de todo el mundo saben cuándo enlazar por HF.
 
+\separa
 \begin{minipage}[t]{0.56\linewidth}
 \tit{Criterio personal}
 Por todo lo anterior, cada usuario tendrá que usar su mejor criterio al activar
@@ -230,7 +231,7 @@ regionales. El concepto es simplemente tener una palabra para «entrar en JS8Cal
 procedimientos GhostNet» y vincular la preparación (STRADCON) con los sucesos reales.
 
 {\footnotesize\renewcommand{\arraystretch}{1.15}
-\begin{xltabular}{\linewidth}{|L|L|}
+\begin{tablaancha}{|L|L|}
 \hline
 \rowcolor{grisclaro}\textbf{Incidente} & \textbf{Postura de comunicaciones recomendada}\\ \hline
 \cellcolor{rojoclaro}\textbf{Escenarios de planificación nacional
@@ -239,7 +240,7 @@ Según los define el Consejo de Seguridad Nacional de EE.\,UU.: detonación nucl
 ataque biológico, ataque químico, gran terremoto, gran huracán, ataque radiológico,
 ataque con artefacto explosivo, gran ciberataque.\newline
 {\itshape *También incidentes similares en cualquier parte del mundo.} &
-\cellcolor{rojoclaro}Si estás dentro de la zona afectada, ¡la seguridad PRIMERO!\newline
+\cellcolor{rojoclaro}Si estás dentro de la zona afectada, ¡la seguridad \mbox{PRIMERO!}\newline
 Si estás fuera, se recomienda STRADCON 1.\newline
 Se recomienda distribuir comunicaciones de nivel táctico según haga falta,
 preprogramadas con todas las frecuencias y procedimientos.\newline
@@ -260,7 +261,7 @@ Ejemplo: caída nacional o regional de un solo operador móvil.\newline
 \cellcolor{amarilloclaro}Si no te afecta la caída, se recomienda STRADCON 3. Si te afecta
 y las comunicaciones por internet o móvil están muy dañadas, pasa a STRADCON 2 o 1 (según
 la gravedad).\\ \hline
-\end{xltabular}}
+\end{tablaancha}}
 
 \ndt{el equivalente español a esos escenarios estaría en la Estrategia de Seguridad
 Nacional y el Plan Estatal General de Emergencias de Protección Civil (PLEGEM).}
@@ -293,6 +294,7 @@ comunicaciones. Alguien en el trabajo quizá solo lo note porque no le llegó el
 su pareja a la hora de siempre, o porque unos compañeros no volvieron de comer. Una vez
 detectada la caída, hay que saber qué hacer y tener un plan previo.
 
+\separa
 \begin{minipage}[t]{0.57\linewidth}
 \tit{Predecir caídas de comunicaciones}
 Casi todas las redes de radioafición asumen que en cualquier momento puede producirse un
@@ -317,14 +319,14 @@ REDCON y EMCON: un plan basado en el equipo, sobre cuánto prepararse, que escal
 probabilidad de necesitar herramientas de radio a nivel estratégico (para seguir sucesos
 regionales, nacionales o mundiales).\par\medskip
 \centering
-\begin{tikzpicture}[x=1cm,y=1cm,font=\impactfont\fontsize{10}{10}\selectfont]
-  \fill[amarillo,opacity=0.7] (0,0.55) circle (0.85);
-  \fill[verdefuerte,opacity=0.6] (-0.5,-0.3) circle (0.85);
-  \fill[magenta!60!blue,opacity=0.5] (0.5,-0.3) circle (0.85);
-  \draw (0,0.55) circle (0.85) (-0.5,-0.3) circle (0.85) (0.5,-0.3) circle (0.85);
-  \node at (0,1.0) {MOPP};
-  \node at (-0.75,-0.55) {REDCON};
-  \node at (0.75,-0.55) {EMCON};
+\begin{tikzpicture}[x=1cm,y=1cm,font=\impactfont\fontsize{8.5}{9}\selectfont]
+  \fill[amarillo,opacity=0.7] (0,0.6) circle (0.95);
+  \fill[verdefuerte,opacity=0.6] (-0.6,-0.4) circle (0.95);
+  \fill[magenta!60!blue,opacity=0.5] (0.6,-0.4) circle (0.95);
+  \draw (0,0.6) circle (0.95) (-0.6,-0.4) circle (0.95) (0.6,-0.4) circle (0.95);
+  \node at (0,1.08) {REDCON};
+  \node at (-0.93,-0.6) {MOPP};
+  \node at (0.93,-0.6) {EMCON};
 \end{tikzpicture}
 \end{bloque}
 \end{minipage}
@@ -348,9 +350,9 @@ lo que ocuparse que de la radio.
 \pagina{Criterios STRADCON}
 
 {\footnotesize\renewcommand{\arraystretch}{1.1}
-\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{21mm}|L|}
+\begin{tablaancha}{|K{25mm}|L|}
 \hline
-\cellcolor{rojoclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 1} &
+\cellcolor{rojoclaro}\impactfont\fontsize{13}{14}\selectfont STRADCON 1 &
 \cellcolor{rojoclaro}\textbf{Alerta total: todas las herramientas de radio desplegadas y
 en red.}\newline
 Seguridad personal establecida en la zona.\newline
@@ -359,30 +361,29 @@ Antenas de HF montadas y ROE comprobada dentro de límites seguros para la radio
 Radio de HF (y ordenador) ENCENDIDOS, en la frecuencia GhostNet de JS8Call (y/o la del
 SOP del equipo) y en red.\newline
 Segunda radio de HF (si la hay) ENCENDIDA, escaneando la red ALE.\\ \hline
-\cellcolor{naranjaclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 2} &
+\cellcolor{naranjaclaro}\impactfont\fontsize{13}{14}\selectfont STRADCON 2 &
 \cellcolor{naranjaclaro}\textbf{Alerta total: todas las herramientas de radio desplegadas
 y listas para transmitir.}\newline
 Seguridad personal establecida en la zona.\newline
 En equipos, grupos o elementos pequeños, portátiles repartidos y APAGADOS.\newline
 Antenas de HF montadas y ROE comprobada dentro de límites seguros para la radio.\newline
 Equipo de HF DESPLEGADO, pero NO encendido ni transmitiendo.\\ \hline
-\cellcolor{amarilloclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 3} &
+\cellcolor{amarilloclaro}\impactfont\fontsize{13}{14}\selectfont STRADCON 3 &
 \cellcolor{amarilloclaro}\textbf{Alerta reducida.}\newline
 Equipo de HF TRANSPORTADO, pero NO desplegado.\newline
 Antenas de HF listas para desplegar.\newline
 Baterías cargadas y empaquetadas para moverse.\\ \hline
-\cellcolor{verdeclaro}{\impactfont\fontsize{13}{14}\selectfont STRADCON 4} &
+\cellcolor{verdeclaro}\impactfont\fontsize{13}{14}\selectfont STRADCON 4 &
 \cellcolor{verdeclaro}\textbf{Alerta mínima.}\newline
 Todo el equipo de radio accesible en menos de una hora. Baterías cargando.\\ \hline
-\end{xltabular}}
+\end{tablaancha}}
 
 \tit{¡Nota importante: no olvides el EMCON!}
 Estas condiciones de radio son independientes del nivel EMCON vigente. La seguridad
 personal siempre prevalece sobre los procedimientos generales, así que habrá momentos en
 que no convenga transmitir ni seguir estos niveles. Los niveles STRADCON encajan mejor
 cuando el EMCON permite comunicaciones en red. Puedes verte en una situación en la que
-debas operar en STRADCON 1, pero la situación táctica desaconseje transmitir. En todos
-los casos, el EMCON tiene prioridad sobre el STRADCON. Como casi todo el mundo opera en
+debas operar en STRADCON 1, pero la situación táctica desaconseje transmitir. \textbf{En todos los casos, el EMCON tiene prioridad sobre el STRADCON.} Como casi todo el mundo opera en
 EMCON 1 la mayor parte del tiempo (incluso durante una crisis nacional), tener una guía
 para priorizar la radio puede ser útil. Y lo más importante: tenerla antes de una crisis
 permite que los ciudadanos preparados sepan de forma independiente y simultánea qué
@@ -520,7 +521,7 @@ permitirte. NO es algo en lo que ahorrar: un coaxial de calidad (y caro) aumenta
 alcance y te facilita la vida.
 
 \textbf{Conectores y adaptadores:} hay varios conectores habituales en radio. Los más
-frecuentes son BNC y PL-259/SO-239; menos comunes (pero cada vez más) los tipo N. Puede
+frecuentes son BNC y \mbox{PL-259}/\mbox{SO-239}; menos comunes (pero cada vez más) los tipo N. Puede
 que tengas suerte y antena, coaxial y radio usen el mismo, pero casi siempre necesitarás
 un surtido de adaptadores. De nuevo, no escojas lo más barato: los buenos adaptadores
 hacen que todo funcione mejor y facilitan localizar averías.
@@ -705,6 +706,7 @@ según la batería.\\
 \textbf{Cargador de red:} opcional, útil para cargar la batería desde un enchufe si tienes
 que operar y no hay sol.\par}
 
+\separa
 \begin{minipage}[t]{0.55\linewidth}
 \tit{Opciones comerciales}
 Con la mejora de las baterías en los últimos años, ya hay baterías comerciales que no
@@ -729,7 +731,7 @@ apagar la radio. Para casi todos es irrelevante, pero conviene tenerlo en cuenta
 de campo duro. Además, no soportan mucha corriente, así que normalmente no se puede
 transmitir a 100\,W; con equipos de menos de 50\,W suele ir bien sin calentarse. Y las
 clavijas baratas pueden causar interferencias (normalmente por malas soldaduras): el
-90\,\% de las interferencias de las clavijas de 12\,V se resuelve con una de calidad.
+90\% de las interferencias de las clavijas de 12\,V se resuelve con una de calidad.
 \end{bloque}
 
 % ---------------------------------------------------------------- p. 46
@@ -741,9 +743,9 @@ clavijas baratas pueden causar interferencias (normalmente por malas soldaduras)
 \pagina{GhostNet \texorpdfstring{\rule{40mm}{0.6pt}}{(plantilla)}}
 {\impactfont\fontsize{13}{15}\selectfont Plantilla}\par\vspace{2mm}
 {\renewcommand{\arraystretch}{1.1}
-\begin{tabularx}{\linewidth}{|>{\Centering\arraybackslash}m{8mm}|>{\Centering\arraybackslash}m{22mm}|L|}
+\begin{tabularx}{\linewidth}{|K{8mm}|K{22mm}|L|}
 \hline
-\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{Horas UTC}} & \textbf{Detalles}\\ \hline
+\rowcolor{celeste}\multicolumn{2}{|c|}{\cabecera{Horas UTC}} & \textbf{Detalles}\\ \hline
 \cellcolor{verdeclaro}\rule{0pt}{28mm} & \cellcolor{verdeclaro} & \cellcolor{verdeclaro}\\ \hline
 \cellcolor{amarilloclaro}\rule{0pt}{24mm} & \cellcolor{amarilloclaro} & \cellcolor{amarilloclaro}\\ \hline
 \cellcolor{naranjaclaro}\rule{0pt}{24mm} & \cellcolor{naranjaclaro} & \cellcolor{naranjaclaro}\\ \hline
@@ -768,6 +770,7 @@ clavijas baratas pueden causar interferencias (normalmente por malas soldaduras)
 \vfill
 \tablabanda{SOI urbano con visión directa}{UHF}%
 {\camposdmr}{\sinproword}{\pardatos{Frec. TX:}{Frec. RX:}}{\sinproword}%
-{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}}
+{\camposdmr\casillaclave{11.5mm}{}}{\sinproword}
+\vfill}
 \plantillabanda
 \plantillabanda

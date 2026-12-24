@@ -48,7 +48,7 @@ tradicionales ayuda a garantizar comunicaciones fiables.
 \newcommand{\franja}[5]{% #1 fila, #2 inicio, #3 fin, #4 color, #5 texto
   \fill[#4] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
   \draw[black,line width=0.3pt] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
-  \node[anchor=west,font=\condfont\fontsize{7.5}{8}\selectfont] at (#3*0.5+0.08,-#1*0.62-0.23) {#5};}
+  \node[anchor=west,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (#3*0.5+0.08,-#1*0.62-0.23) {#5};}
 \newcommand{\rejilla}[1]{% #1 numero de filas
   \foreach \h in {0,...,24}{\draw[marco,line width=0.3pt] (\h*0.5,0.05) -- (\h*0.5,-#1*0.62-0.1);}
   \foreach \h in {0,2,...,22}{\node[anchor=south,font=\condfont\fontsize{6.5}{7}\selectfont] at (\h*0.5+0.25,0.05) {\ifnum\h<10 0\fi\h00Z};}}
@@ -60,7 +60,7 @@ tradicionales ayuda a garantizar comunicaciones fiables.
   \franja{0}{1}{3}{azulfuerte!80}{GhostNet Norteamérica (40\,m)}
   \franja{1}{7}{9}{magenta!70}{GhostNet Australia (40\,m)}
   \franja{2}{18}{20}{verdefuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {GhostNet Europa (40\,m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {GhostNet Europa (40\,m)};
 \end{tikzpicture}
 
 \vspace{4mm}
@@ -70,9 +70,9 @@ tradicionales ayuda a garantizar comunicaciones fiables.
   \franja{0}{8}{10}{amarillo}{Puente AUS/PAC (20\,m, 40\,m)}
   \franja{1}{12}{14}{magenta!70}{Puente NA/AUS (20\,m, 80\,m)}
   \franja{2}{18}{20}{verdefuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {Puente NA/EUR (20\,m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {Puente NA/EUR (20\,m)};
   \franja{3}{20}{22}{azulfuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (20*0.5-0.08,-3*0.62-0.23) {Puente EUR/AUS (20\,m, 80\,m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (20*0.5-0.08,-3*0.62-0.23) {Puente EUR/AUS (20\,m, 80\,m)};
 \end{tikzpicture}
 \end{center}
 
@@ -107,20 +107,21 @@ por la mañana en hora ZULU; en hora local norteamericana es la noche del jueves
 % \tarjetaregional{Titulo}{h1}{h2}{h3}{h4}{h5}{hora inicio Winlink}{nota final}
 \newcommand{\tarjetaregional}[8]{%
 \pagina{#1}
-\begin{minipage}[t]{0.62\linewidth}\small
+\vspace{0.8mm}
+\begin{minipage}[t]{0.55\linewidth}\small
 Red semanal de comunicaciones por HF. Por eficiencia, será sobre todo una red solo de
 datos; la voz se reserva para emergencias, para coordinar enlaces posteriores.
 \end{minipage}\hfill
-\begin{minipage}[t]{0.35\linewidth}\raggedleft
+\begin{minipage}[t]{0.42\linewidth}\raggedleft
 {\impactfont\fontsize{13}{15}\selectfont Cada jueves por la noche}
 \end{minipage}
 
 \vspace{1.5mm}
 \renewcommand{\arraystretch}{1.1}%
-\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{4.2mm}|>{\Centering\arraybackslash}m{20mm}|L|}
+\begin{tablaancha}{|K{4.2mm}|K{20mm}|L|}
 \hline
-\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{Horas UTC}} & \textbf{Detalles}\\ \hline
-\cellcolor{verdeclaro}\rotatebox{90}{\condfont\footnotesize #2--#3}
+\rowcolor{celeste}\multicolumn{2}{|c|}{\cabecera{Horas UTC}} & \textbf{Detalles}\\ \hline
+\cellcolor{verdeclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#2--#3\hspace{1mm}}
 & \cellcolor{verdeclaro}\textbf{JS8Call}\newline (40\,m)\newline NVIS\newline
 \textbf{7,107\,MHz}\newline\vspace{1mm}{\footnotesize Usa los \emph{offsets} para buscar un
 hueco libre. Todos los mensajes de la banda se decodifican igualmente, así que elige
@@ -131,7 +132,7 @@ normal, entradas en red y POSREP. \emph{Heartbeats} por debajo de 1000\,Hz de
 \emph{offset}. Si hay muchas estaciones, JS8 puede usarse para asignar frecuencias a
 otras comunicaciones. El tráfico se organiza con grupos, y todas las estaciones
 vigilarán como mínimo @GHOSTNET y @GSTFLASH. Lista completa de grupos más abajo.\\ \hline
-\cellcolor{amarilloclaro}\rotatebox{90}{\condfont\footnotesize #3--#4}
+\cellcolor{amarilloclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#3--#4\hspace{1mm}}
 & \cellcolor{amarilloclaro}\textbf{Winlink P2P}\newline (Vara, USB)\newline NVIS\newline
 \textbf{7,107\,MHz}
 & \cellcolor{amarilloclaro}\footnotesize Las estaciones que quieran intercambiar correos
@@ -140,14 +141,14 @@ indicativos acordados para no enlazar con nodos formales de Winlink. Los
 \emph{handshakes} empiezan a las #7, y la ráfaga de datos dura lo que haga falta. Usa la
 ventana de JS8Call para fijar indicativos y el orden de envío. Deja los correos en la
 bandeja de salida ANTES de la ventana para ganar eficiencia.\\ \hline
-\cellcolor{naranjaclaro}\rotatebox{90}{\condfont\footnotesize #4--#5}
+\cellcolor{naranjaclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#4--#5\hspace{1mm}}
 & \cellcolor{naranjaclaro}\textbf{RTTY}\newline\textbf{7,077\,MHz}\newline 45,45 baudios
 & \cellcolor{naranjaclaro}\footnotesize Ráfagas cortas de RTTY para transmitir a ciegas a
 las estaciones que no entraron en red. Las estaciones que pierdan una ventana usarán
 los mensajes RTTY predefinidos de su radio para comunicar el problema. Si se recupera el
 contacto, se puede reenviar el tráfico crítico perdido. Si se desea, RTTY también puede
 usarse en esta ventana para enviar tráfico a estaciones de solo escucha (SWL).\\ \hline
-\cellcolor{rojoclaro}\rotatebox{90}{\condfont\footnotesize #5--#6}
+\cellcolor{rojoclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#5--#6\hspace{1mm}}
 & \cellcolor{rojoclaro}\textbf{Voz HF}\newline Simplex LSB\newline (40\,m)\newline
 \textbf{7,190\,MHz}
 & \cellcolor{rojoclaro}\footnotesize\textbf{SOLO PARA EMERGENCIAS GRAVES, NO ES UNA RED
@@ -155,7 +156,7 @@ HABITUAL.} La frecuencia de voz se escuchará en los cinco últimos minutos de t
 ventanas, por mucho que se alarguen. Si una estación no ha entrado en ninguna de las
 ventanas anteriores, las que tengan más opciones de éxito la llamarán por voz. Si se
 espera que participe y sigue sin oírse, pasa al plan PACE de emergencia.\\ \hline
-\end{xltabular}
+\end{tablaancha}
 
 \begin{bloquesin}[grisclaro]\footnotesize
 \textbf{@GHOSTNET}: grupo general para etiquetar mensajes rutinarios. Muy útil también
@@ -190,7 +191,7 @@ más baja en la que la mayoría de radioaficionados puede transmitir con regular
 }
 \newcommand{\puente}[3]{% #1 color, #2 nombre, #3 franjas
   \begin{bloque}[#1]
-  \begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{22mm}L@{}}
+  \begin{tabularx}{\linewidth}{@{}E{24mm}>{\RaggedRight\arraybackslash}X@{}}
   \textbf{#2} & #3
   \end{tabularx}
   \end{bloque}}
@@ -202,7 +203,7 @@ más baja en la que la mayoría de radioaficionados puede transmitir con regular
 
 % ---------------------------------------------------------------- p. 15-16 (Europa)
 \tarjetaregional{GhostNet Europa}{1800}{1830}{1900}{1930}{2000}{1835Z}%
-  {\ndt{en España peninsular, 1800--2000 UTC equivale a 19:00--21:00 en horario de
+  {\let\small\footnotesize\ndt{en España peninsular, 1800--2000 UTC equivale a 19:00--21:00 en horario de
   invierno (CET) y a 20:00--22:00 en horario de verano (CEST).}}
 
 \tarjetapuentes{Puentes de datos de Europa}{%

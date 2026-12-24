@@ -47,7 +47,7 @@ bands can also help to ensure reliable comms.
 \newcommand{\franja}[5]{% #1 row, #2 start, #3 end, #4 colour, #5 label
   \fill[#4] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
   \draw[black,line width=0.3pt] (#2*0.5,-#1*0.62) rectangle (#3*0.5,-#1*0.62-0.46);
-  \node[anchor=west,font=\condfont\fontsize{7.5}{8}\selectfont] at (#3*0.5+0.08,-#1*0.62-0.23) {#5};}
+  \node[anchor=west,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (#3*0.5+0.08,-#1*0.62-0.23) {#5};}
 \newcommand{\rejilla}[1]{% #1 number of rows
   \foreach \h in {0,...,24}{\draw[marco,line width=0.3pt] (\h*0.5,0.05) -- (\h*0.5,-#1*0.62-0.1);}
   \foreach \h in {0,2,...,22}{\node[anchor=south,font=\condfont\fontsize{6.5}{7}\selectfont] at (\h*0.5+0.25,0.05) {\ifnum\h<10 0\fi\h00Z};}}
@@ -59,7 +59,7 @@ bands can also help to ensure reliable comms.
   \franja{0}{1}{3}{azulfuerte!80}{GhostNet North America (40m)}
   \franja{1}{7}{9}{magenta!70}{GhostNet AUS (40m)}
   \franja{2}{18}{20}{verdefuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {GhostNet EUR (40m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {GhostNet EUR (40m)};
 \end{tikzpicture}
 
 \vspace{4mm}
@@ -69,9 +69,9 @@ bands can also help to ensure reliable comms.
   \franja{0}{8}{10}{amarillo}{AUS/PAC Data Bridge (20m, 40m)}
   \franja{1}{12}{14}{magenta!70}{NA/AUS Data Bridge (20m, 80m)}
   \franja{2}{18}{20}{verdefuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {NA/EUR Data Bridge (20m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (18*0.5-0.08,-2*0.62-0.23) {NA/EUR Data Bridge (20m)};
   \franja{3}{20}{22}{azulfuerte!80}{}
-  \node[anchor=east,font=\condfont\fontsize{7.5}{8}\selectfont] at (20*0.5-0.08,-3*0.62-0.23) {EUR/AUS Data Bridge (20m, 80m)};
+  \node[anchor=east,fill=white,inner sep=1pt,font=\condfont\fontsize{7.5}{8}\selectfont] at (20*0.5-0.08,-3*0.62-0.23) {EUR/AUS Data Bridge (20m, 80m)};
 \end{tikzpicture}
 \end{center}
 
@@ -108,20 +108,21 @@ Local to North America, this translates to Thursday night.\par}
 % \tarjetaregional{Title}{h1}{h2}{h3}{h4}{h5}{Winlink start}{closing note}
 \newcommand{\tarjetaregional}[8]{%
 \pagina{#1}
-\begin{minipage}[t]{0.62\linewidth}\small
+\vspace{0.8mm}
+\begin{minipage}[t]{0.55\linewidth}\small
 Weekly HF radio communications network. For efficiency, this will largely be a data-only
 net, with voice comms only being used in an emergency to coordinate further link-ups.
 \end{minipage}\hfill
-\begin{minipage}[t]{0.35\linewidth}\raggedleft
+\begin{minipage}[t]{0.42\linewidth}\raggedleft
 {\impactfont\fontsize{13}{15}\selectfont Weekly Every Thursday Night}
 \end{minipage}
 
 \vspace{1.5mm}
 \renewcommand{\arraystretch}{1.1}%
-\begin{xltabular}{\linewidth}{|>{\Centering\arraybackslash}m{4.2mm}|>{\Centering\arraybackslash}m{20mm}|L|}
+\begin{tablaancha}{|K{4.2mm}|K{20mm}|L|}
 \hline
-\rowcolor{celeste}\multicolumn{2}{|c|}{\textbf{All Times GMT}} & \textbf{Details}\\ \hline
-\cellcolor{verdeclaro}\rotatebox{90}{\condfont\footnotesize #2--#3 UTC}
+\rowcolor{celeste}\multicolumn{2}{|c|}{\cabecera{All Times GMT}} & \textbf{Details}\\ \hline
+\cellcolor{verdeclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#2--#3 UTC\hspace{1mm}}
 & \cellcolor{verdeclaro}\textbf{JS8Call}\newline (40m)\newline NVIS\newline
 \textbf{7.107\,MHz}\newline\vspace{1mm}{\footnotesize Use Offsets to find a clear space to
 transmit. All messages along the band will be decoded anyway, so pick any offset that’s
@@ -132,7 +133,7 @@ check-ins and POSREPs. Heartbeats sent below offset of 1000\,Hz. If many station
 present, JS8 can be used to allocate freqs for further comms. Groups shall be used to
 organize traffic and all stations shall monitor at minimum @GHOSTNET and @GSTFLASH.
 See below for complete list of Group Names.\\ \hline
-\cellcolor{amarilloclaro}\rotatebox{90}{\condfont\footnotesize #3--#4 UTC}
+\cellcolor{amarilloclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#3--#4 UTC\hspace{1mm}}
 & \cellcolor{amarilloclaro}\textbf{Winlink P2P}\newline (Vara, USB)\newline NVIS\newline
 \textbf{7.107\,MHz}
 & \cellcolor{amarilloclaro}\footnotesize Stations wishing to exchange emails may do so
@@ -141,14 +142,14 @@ avoid linking with formal Winlink nodes. Handshakes start at #7, data burst as l
 it takes. Use the JS8Call window to determine callsigns, and the order of stations
 sending emails. Emails should be posted to outbox BEFORE comm window to maximize
 efficiency.\\ \hline
-\cellcolor{naranjaclaro}\rotatebox{90}{\condfont\footnotesize #4--#5 UTC}
+\cellcolor{naranjaclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#4--#5 UTC\hspace{1mm}}
 & \cellcolor{naranjaclaro}\textbf{RTTY}\newline\textbf{7.077\,MHz}\newline 45.45 Baud
 & \cellcolor{naranjaclaro}\footnotesize Use short RTTY bursts to transmit blindly to
 stations that missed check-in. Stations missing windows are to use RTTY presets on radio
 to communicate problem. If contact is re-acquired, can re-send critical msg traffic that
 was missed earlier. If so desired, RTTY can also be used to send traffic to SWL-only
 stations during this window.\\ \hline
-\cellcolor{rojoclaro}\rotatebox{90}{\condfont\footnotesize #5--#6 UTC}
+\cellcolor{rojoclaro}\rotatebox{90}{\condfont\footnotesize\hspace{1mm}#5--#6 UTC\hspace{1mm}}
 & \cellcolor{rojoclaro}\textbf{HF Voice}\newline Simplex LSB\newline (40m)\newline
 \textbf{7.190\,MHz}
 & \cellcolor{rojoclaro}\footnotesize\textbf{ONLY FOR USE IN A DIRE EMERGENCY, NOT A
@@ -157,7 +158,7 @@ windows, no matter how the window flexes. If a station misses all prior check-in
 stations with highest likelihood of comm success will initiate voice calls for missing
 station as required. If station is expected to participate in the net, but is still not
 heard, proceed with Emergency PACE plan.\\ \hline
-\end{xltabular}
+\end{tablaancha}
 
 \begin{bloquesin}[grisclaro]\footnotesize
 \textbf{@GHOSTNET} -- Generalized group for tagging routine messages. Also very useful for
@@ -192,7 +193,7 @@ into your local time):}\par
 }
 \newcommand{\puente}[3]{% #1 colour, #2 name, #3 time slots
   \begin{bloque}[#1]
-  \begin{tabularx}{\linewidth}{@{}>{\RaggedRight\arraybackslash}p{22mm}L@{}}
+  \begin{tabularx}{\linewidth}{@{}E{24mm}>{\RaggedRight\arraybackslash}X@{}}
   \textbf{#2} & #3
   \end{tabularx}
   \end{bloque}}

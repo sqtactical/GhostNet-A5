@@ -15,6 +15,7 @@ Sigue esta lista si tu estación JS8Call de solo recepción no funciona.
 2 -- Si usas un WebSDR, comprueba que has pulsado el botón de «iniciar audio» en el
 navegador.
 
+\separa
 \begin{minipage}[t]{0.52\linewidth}
 \tit{Revisa cables y ajustes de audio}
 1 -- Si usas cables de audio virtuales, comprueba que VB-Cable está seleccionado como
@@ -305,7 +306,7 @@ pilas. Suelen recibir casi cualquier transmisión del planeta. Si tienes uno, es
 que merece la pena escuchar:
 
 {\footnotesize\renewcommand{\arraystretch}{1.1}
-\begin{xltabular}{\linewidth}{|>{\RaggedRight\arraybackslash}m{17mm}|>{\RaggedRight\arraybackslash}m{33mm}|L|}
+\begin{tablaancha}{|E{20mm}|M{35mm}|L|}
 \hline
 \rowcolor{celestepalido}\textbf{Tu equipo} & \textbf{Qué puedes recibir} & \textbf{Buenas prácticas}\\ \hline
 \textbf{Receptor de onda corta sencillo} &
@@ -321,7 +322,7 @@ biblioteca de canales entre los que saltar rápido. No todos lo hacen bien; comp
 modelo.\newline
 · Como mínimo, escanea al amanecer y al atardecer. Ahorra batería y crea un plan
 estándar para quien esté transmitiendo a ciegas en la zona.\\ \hline
-\textbf{SDR (con antena y PC con Windows/Linux)} &
+\textbf{SDR (con antena y PC con Windows\slash Linux)} &
 · Todos los modos de datos de HF\newline
 · Casi todos los modos de voz digital\newline
 · Casi cualquier señal de radio (según el SDR)\newline
@@ -345,7 +346,7 @@ frecuencias locales o escuchar los repetidores de radioaficionado.\\ \hline
 · Todas las señales habituales de voz &
 Escuchar el tráfico local de forma persistente ayuda en sucesos locales. Vigila la
 batería.\\ \hline
-\end{xltabular}}
+\end{tablaancha}}
 
 \ndt{en Europa no hay radio meteorológica NOAA, y muchos servicios públicos usan TETRA
 cifrado, que un escáner no puede escuchar.}
@@ -393,7 +394,7 @@ cifrado, que un escáner no puede escuchar.}
     \fontsize{10}{10}\selectfont #4\end{minipage}\\ \hline}
 % Cabecera de cada tabla: titulo en Minion Pro y notas a la derecha
 \newcommand{\titulosoi}[1]{%
-  \noindent{\titfont\fontsize{19.5}{20}\selectfont #1}\hfill
+  \noindent{\titfont\fontsize{18}{20}\selectfont #1}\hfill
   {\fontsize{7.5}{8.1}\selectfont\itshape\begin{tabular}[b]{@{}r@{}}
     *Australia/Pacífico: frecuencias de EE.\,UU.*\\ *África: frecuencias de EUR*
   \end{tabular}}\par\vspace{1pt}}

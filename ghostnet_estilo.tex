@@ -166,12 +166,27 @@
 \setlength{\tabcolsep}{3pt}
 \renewcommand{\arraystretch}{1.15}
 \renewcommand\tabularxcolumn[1]{m{#1}}
-\newcolumntype{L}{>{\RaggedRight\arraybackslash}X}
-\newcolumntype{C}{>{\Centering\arraybackslash}X}
+% Aire arriba y abajo en las celdas, para que el texto no toque las lineas
+\newcommand{\airearriba}{\rule{0pt}{\dimexpr0.7\baselineskip+1.5pt\relax}}
+\newcommand{\aireabajo}{\ifhmode\rule[\dimexpr-0.3\baselineskip-0.9pt\relax]{0pt}{1pt}\fi}
+\newcommand{\sinpartir}{\hyphenpenalty=10000\relax}
+\newcolumntype{L}{>{\RaggedRight\arraybackslash\airearriba}X<{\aireabajo}}
+\newcolumntype{M}[1]{>{\RaggedRight\arraybackslash\airearriba}m{#1}<{\aireabajo}}% texto
+\newcolumntype{E}[1]{>{\RaggedRight\arraybackslash\sinpartir\airearriba}m{#1}<{\aireabajo}}% etiqueta
+\newcolumntype{K}[1]{>{\Centering\arraybackslash\sinpartir\airearriba}m{#1}<{\aireabajo}}% centrada
+% Tabla a todo el ancho que no se parte entre paginas
+\newenvironment{tablaancha}[1]{\par\addvspace{0.8ex}\noindent\tabularx{\linewidth}{#1}}%
+  {\endtabularx\par\addvspace{0.8ex}}
+\newcommand{\cabecera}[1]{\rule[-3.2pt]{0pt}{12.2pt}\textbf{#1}}
 \arrayrulecolor{black}
 \emergencystretch=2em
 \pagestyle{empty}
 \frenchspacing
+% Las mayusculas con tilde no deben separar mas unas lineas que otras
+\normallineskiplimit=-2pt \lineskiplimit=-2pt
+\AtBeginDocument{\normallineskiplimit=-2pt \lineskiplimit=-2pt
+  \hyphenation{STRADCON REDCON EMCON MESHTASTIC Meshtastic GhostNet CrisisNet
+    WinLink Winlink BktTimeSync BKTTimeSync MAJOR IMPORTANTE}}
 
 % ---------- Marco de corte y numero de pagina (como el original) ----------
 \newif\ifmostrarnum \mostrarnumtrue
@@ -193,7 +208,7 @@
 \newcommand{\pagina}[1]{%
   \clearpage\normalsize\setlength{\parskip}{0.3ex plus 0.3ex}\gdef\fuentebloque{\normalsize}
   \phantomsection\addcontentsline{toc}{section}{#1}%
-  \noindent{\fuentetitulo #1\par}%
+  \noindent{\raggedright\sinpartir\fuentetitulo #1\par}%
   \vspace{0.3mm}}
 % Titulo con el aviso rosa de "documento sensible" a la derecha
 \newcommand{\paginaconnota}[1]{%
@@ -218,7 +233,10 @@
 \newcommand{\compacto}{\fontsize{8.9}{9.02}\selectfont\setlength{\parskip}{0.15ex plus 0.2ex}%
   \gdef\fuentebloque{\fontsize{8.9}{9.02}\selectfont}}
 % Encabezado de apartado (Impact 10 pt en el original -> 13,5 pt)
-\newcommand{\tit}[1]{\par\addvspace{0.8ex}{\impactfont\fontsize{13.5}{14.5}\selectfont #1\par}\nopagebreak\vspace{0.1ex}}
+\newcommand{\tit}[1]{\par\addvspace{0.8ex}{\raggedright\sinpartir
+  \impactfont\fontsize{13.5}{14.5}\selectfont #1\par}\nopagebreak\vspace{0.1ex}}
+% Separacion antes de dos columnas que empiezan con un \tit
+\newcommand{\separa}{\par\addvspace{0.7ex}}
 % Encabezado en linea (Impact, como "The Need for Aliases")
 \newcommand{\titl}[1]{{\impactfont\fontsize{12}{12}\selectfont #1}\enspace}
 \newcommand{\verde}[1]{{\color{adaptacion}#1}}
@@ -244,7 +262,7 @@
 % Caja simple (sin tcolorbox) para usar dentro de minipages
 \newcommand{\cajamini}[2][celestesuave]{%
   {\setlength{\fboxsep}{1.6mm}\setlength{\fboxrule}{\grosor}%
-   \fcolorbox{black}{#1}{\parbox{\dimexpr\linewidth-3.2mm-2\grosor\relax}{\small #2}}}}
+   \fcolorbox{black}{#1}{\parbox{\dimexpr\linewidth-3.2mm-2\grosor\relax}{\small\RaggedRight #2}}}}
 
 % Etiqueta de nivel (EMCON, STRADCON...): numero en Impact y nombre en negrita
 \newcommand{\nivel}[4]{% #1 fondo, #2 color texto, #3 numero, #4 nombre

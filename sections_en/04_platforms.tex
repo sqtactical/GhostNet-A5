@@ -15,6 +15,7 @@ Follow this checklist in the event your receive-only JS8Call setup is not workin
 2 -- If using a WebSDR, check that you have clicked the button to “start audio” within
 the web browser.
 
+\separa
 \begin{minipage}[t]{0.52\linewidth}
 \tit{Check Audio Cables and Settings}
 1 -- If using Virtual Audio Cables, check to make sure that VBCable is selected as the
@@ -144,8 +145,8 @@ access to the digital file, you can do so easily on the next page.
 File and choose the codeplug file.\\
 · If you are starting from scratch, and have internet access, you can load the standard
 codeplug here.\\
-· Without internet access or a codeplug file: Settings -> Channels -> click the Plus
-symbol on the upper right, and add in each channel manually.\par}
+· If you are setting this up without internet access, and without a pre-established codeplug
+file, you will need to go to Settings -> Channels -> click the Plus symbol on the upper right, and add in each channel manually.\par}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
 \includegraphics[width=\linewidth]{img/ion2g_codeplug.png}
@@ -160,15 +161,15 @@ software. To change this, click Settings -> ALE Self Addresses -> click Plus sym
 upper right to add New ALE Address.
 
 Put your callsign in the Address box, select a network in the drop down menu, and check
-the box marked Primary. You will need to create a Self Address for each of the networks
-you operate on. When using the standard codeplug, this means you will need 3 addresses,
+the box marked Primary. You will need to create a Self Address for each of the networks you operate on. This is just putting in your
+callsign for each of these networks. When using the standard codeplug, this means you will need 3 addresses,
 one for HFN, HLN, and HFN AQC. If using the GhostNet, you will need an additional address
 for that.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.33\linewidth}\vspace{0pt}
 \includegraphics[width=\linewidth]{img/ion2g_direccion.png}\par
 {\small\color{rojo}\bfseries Put your callsign here and check this box.}\par\medskip
-\includegraphics[width=0.8\linewidth]{img/ion2g_canal.png}
+\includegraphics[width=0.62\linewidth]{img/ion2g_canal.png}
 \end{minipage}
 
 \textbf{3 -- Check Audio Source:} This is not set automatically, you need to select your
@@ -191,7 +192,7 @@ transceiver.
 \pagina{GhostNet ALE Frequency List}
 
 If you would like to verify your codeplug, or make sure that you have input all channels
-correctly, below are the channels as they are set up in the codeplug file.
+correctly, below is a screenshot of the channels as they are set up in the codeplug file.
 
 \begin{minipage}[t]{0.44\linewidth}\vspace{0pt}
 \renewcommand{\arraystretch}{1.25}
@@ -270,13 +271,15 @@ received by your SDR, where they are displayed as audio. That audio has to be in
 the appropriate software in order to be decoded. If your radio isn’t “piped in” to
 software that will hear it, no communications will be heard. Since our SDR is a device
 plugged in to a USB hub, we have to make this connection virtually, with software.
-VBAudio cable allows the audio from the SDR to be input into JS8Call, instead of coming
+VBAudio cable is a simple software package to allow the audio from the SDR to be input into JS8Call, instead of coming
 out of your computer’s speakers.\par
 \textbf{3 -- JS8Call:} The main software package for decoding the bulk of our GhostNet
 signals, which use the JS8 protocol. This program will decode the audio that is fed into
-it (the audio that comes from your SDR) into plain text.\par
-\textbf{4 -- FLRig and FLDigi:} Supplementary software that decodes a variety of other
-signals, such as Radio Teletype or RTTY, instead of the JS8 protocol. Needed for GhostNet
+it (the audio that comes from your SDR) and decode those digital
+signals into plain text.\par
+\textbf{4 -- FLRig and FLDigi:} Supplementary software that is similar to JS8 in
+that it decodes signals, but instead of decoding the JS8 protocol, FLDigi decodes a variety
+of other signals, such as Radio Teletype or RTTY. This software will be needed for GhostNet
 comm windows that require decoding RTTY.\par
 \textbf{5 -- BKTTimeSync:} Software to set your computer’s time to accurate GPS time.
 Necessary to decode JS8Call messages which rely on a very accurate clock.\par
@@ -290,7 +293,7 @@ drivers for your SDR dongle.\\
 \textbf{2 -- Open VBCable:} Download VBAudio Cable, open the .exe file, and install the
 driver.\\
 \textbf{3 -- Insert SDR, launch Driver Replacement:} Plug in your antenna to the SDR,
-insert your SDR into an open USB port, and use Zadig to install the proper driver for
+insert your SDR into an open USB port, and use the Zadig software to install the proper driver for
 your SDR (Windows will automatically install the incorrect driver for most SDRs, so
 Zadig is needed to correct this mistake).\\
 \textbf{4 -- Note Com Port:} With your SDR dongle inserted into your PC, open Device
@@ -300,17 +303,16 @@ from the drop down menu, select your SDR device. You should see signals coming i
 waterfall. This program is necessary to receive signals using your SDR (if you don’t want
 to use FLRig/FLDigi). You can pipe the audio from SDR\# directly into JS8Call using
 VBCable.\\
-\textbf{6 -- Install and open BKTTimeSync:} This will sync your PC clock to the most
-accurate time, required for JS8Call to decode messages. This app will require an
+\textbf{6 -- Install and open BKTTimeSync:} This will sync your PC clock to the most accurate time. This is required for JS8Call to decode messages. This app will require an
 internet connection (not ideal) or a GPS dongle/internal GPS on your computer/tablet.
 Alternatively, you can use the Automatic Time Drift function in JS8.\\
 \textbf{7 -- Install and Open JS8Call:} Follow the prompts for installation. When prompted
 to select a rig, choose “none”. Open File -> Settings -> Audio, and under the Input drop
 down menu, make sure to select the VBAudio OUTPUT. Remember, your SDR (using the VBAudio
 cable software) is OUTPUTTING audio, which needs to be piped in to the INPUT of JS8Call.
-This “connects” the audio cable so that JS8Call can hear the signals that are being
+This “connects” the audio cable so that JS8Call can hear the audio signals that are being
 received by your SDR. You should now begin decoding JS8 signals.\\
-\textbf{8 -- Install and open FLRig and FLDigi:} These can be set up in a similar fashion
+\textbf{8 -- Install and open FLRig and FLDigi:} These software packages can be set up in a similar fashion
 as JS8Call. FLDigi can be used to send and receive RTTY messages (along with many other
 data modes). A receive-only arrangement can be established using FLDigi as well.\par}
 
@@ -332,7 +334,7 @@ These radios can usually receive most radio transmissions on Earth. If you have 
 shortwave radio, here’s what’s worth monitoring:
 
 {\footnotesize\renewcommand{\arraystretch}{1.1}
-\begin{xltabular}{\linewidth}{|>{\RaggedRight\arraybackslash}m{17mm}|>{\RaggedRight\arraybackslash}m{33mm}|L|}
+\begin{tablaancha}{|E{20mm}|M{35mm}|L|}
 \hline
 \rowcolor{celestepalido}\textbf{The Gear You Have} & \textbf{What You Can Receive} & \textbf{Best Practices}\\ \hline
 \textbf{Simple Shortwave Receiver} &
@@ -350,7 +352,7 @@ efficiently, so check your specific model to determine if it’s worth it.\newli
 - At minimum, scan the airwaves with your receiver at sunrise and sunset. This conserves
 maximum battery power, and also creates a standard plan for those who may be blindly
 transmitting to others in their local area.\\ \hline
-\textbf{Software Defined Radio (with antenna and Windows/Linux PC)} &
+\textbf{Software Defined Radio (with antenna and Windows\slash Linux PC)} &
 - All digital HF data modes\newline
 - Most digital voice modes\newline
 - Almost every radio signal in existence (depending on the SDR)\newline
@@ -374,7 +376,7 @@ scanning local freqs or monitoring local ham radio repeaters for information.\\ 
 - All common radio signals used for voice communications &
 Scanning local radio traffic persistently is beneficial for local events. Be mindful of
 battery usage.\\ \hline
-\end{xltabular}}
+\end{tablaancha}}
 
 % ---------------------------------------------------------------- p. 33
 % Same layout as the original sheet: two tables per page (rural and urban

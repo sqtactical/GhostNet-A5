@@ -16,6 +16,7 @@ Si se necesita una letra más grande, puede imprimirse en A4 eligiendo «Ajustar
 página»: el documento se ampliará sin pérdida de calidad. Con fundas de plástico, es
 un buen añadido para cualquier carpeta de procedimientos.
 
+\separa
 \begin{minipage}[t]{0.55\linewidth}
 \tit{Paso 1: comprobar y descargar}
 Asegúrate de tener la última versión. El original más reciente se publica en la
@@ -29,9 +30,7 @@ página de GitHub de S2 Underground:\\
 \tit{Paso 2: imprimir}
 \textbf{Opción A, hojas sueltas:} imprime en papel A5 a «Tamaño real», a doble cara,
 volteando por el borde largo.\\
-\textbf{Opción B, cuadernillo:} compila \texttt{GhostNet\_cuadernillo.tex}, que coloca
-dos páginas A5 en cada cara de un A4 apaisado en el orden correcto. Imprime a doble
-cara volteando por el \emph{borde corto}, dobla por la mitad y grapa por el lomo.\\
+\textbf{Opción B, cuadernillo:} imprime \texttt{GhostNet\_cuadernillo.pdf}, que coloca dos páginas A5 en cada cara de un A4 apaisado en el orden correcto. A doble cara, volteando por el \emph{borde corto}; dobla por la mitad y grapa por el lomo.\\
 Si la impresora tiene modo de alta calidad, úsalo. Mejor papel es mejor, pero el
 documento funciona en papel de copistería normal.
 
@@ -41,6 +40,7 @@ color con el resto de publicaciones de S2 Underground. Si imprimes A5 en A4, cor
 el exterior del marco. Plastifica cada hoja con fundas A5 si quieres; mejor de
 125\,micras (5\,mil). Las fundas autoadhesivas sirven si no tienes plastificadora.
 
+\separa
 \begin{minipage}[t]{0.58\linewidth}
 \tit{Paso 4: taladrar y encuadernar}
 Con una taladradora de oficina, perfora cada hoja plastificada en el orden que
@@ -55,8 +55,9 @@ La elección es tuya.
 \end{minipage}
 
 \vfill
-{\footnotesize GhostNet © 2024 S2 Underground, con licencia CC BY-NC-SA 4.0. Para ver una
-copia de la licencia: \url{https://creativecommons.org/licenses/by-nc-sa/4.0/}.
+{\footnotesize GhostNet © 2024 S2 Underground, con licencia CC BY-NC-SA 4.0. Para ver una copia de la
+licencia:\\
+\url{https://creativecommons.org/licenses/by-nc-sa/4.0/}.
 \creditoadaptacion\ (traducción no oficial); en caso de duda, prevalece el original en
 inglés.\par}
 
@@ -66,7 +67,7 @@ inglés.\par}
 Usa esta página para anotar detalles importantes que quedan fuera de las
 comunicaciones por radio, pero que también son herramientas de comunicación.
 
-\begin{tabularx}{\linewidth}{|>{\RaggedRight\arraybackslash}m{0.40\linewidth}|X|}
+\begin{tabularx}{\linewidth}{|M{0.40\linewidth}|X|}
 \hline
 \textbf{Contraseña familiar}\newline
 {\small (Contraseña que los miembros de la familia pueden usar para verificar que
@@ -309,6 +310,7 @@ equipos para que, en cualquier momento, los planes alternativos puedan activarse
 perder capacidad. Los simulacros sorpresa de caída total de móvil e internet son
 estupendos para no oxidarse.
 
+\separa
 \begin{minipage}[t]{0.55\linewidth}
 \tit{Radios de HF frente a VHF/UHF y la niebla de la guerra}
 Aunque los portátiles de VHF/UHF son mucho más comunes, si un nodo C2 tiene que
@@ -339,6 +341,7 @@ respuesta al incidente y prepararse para lo que viene te convierte en un activo
 para tu comunidad, no en un no combatiente más.}
 \end{minipage}
 
+\separa
 \begin{minipage}[t]{0.56\linewidth}
 \tit{Ajustar las expectativas}
 Si estás en mitad de una crisis que te obliga a desplazarte, no es realista esperar un
@@ -461,31 +464,32 @@ distintos niveles de confianza.
 \begin{center}
 \begin{tikzpicture}[font=\condfont\fontsize{7.5}{8.5}\selectfont,
   etq/.style={draw=black,line width=0.3pt,fill=#1,inner sep=1.5pt,align=center},
-  etq/.default=celeste]
-  \fill[rosa]  (-2.55,0.35) circle (2.05);
-  \fill[amarillo!30] (1.75,0.95) circle (1.55);
-  \fill[verdeclaro]  (1.75,-0.85) circle (1.55);
-  \draw (-2.55,0.35) circle (2.05);
-  \draw (1.75,0.95) circle (1.55);
-  \draw (1.75,-0.85) circle (1.55);
-  \node[font=\bfseries\fontsize{8.5}{9}\selectfont] at (-2.55,2.0) {Ámbito público};
-  \node[etq=amarillo!60] at (-2.55,1.45) {JS8Call*};
-  \node[etq=amarillo!60] at (-2.55,1.05) {RTTY*};
-  \node[etq] at (-2.55,0.45) {Cualquier comunicación\\dependiente de internet};
-  \node[etq=amarillo!60] at (-0.5,0.2) {Meshtastic};
-  \node[font=\bfseries\fontsize{8.5}{9}\selectfont,align=center] at (1.75,2.1) {Ámbito de\\confianza parcial};
-  \node[etq=amarillo!60] at (1.75,1.5) {Winlink*};
-  \node[etq] at (1.75,1.1) {Repetidores VHF/UHF};
-  \node[etq] at (2.75,0.35) {Portátiles\\VHF/UHF};
-  \node[etq=amarillo!60] at (1.55,0.25) {Ion2G ALE};
-  \node[etq=amarillo!60] at (1.55,-0.15) {Meshtastic};
-  \node[etq=amarillo!60] at (0.55,-0.75) {JS8Call*};
-  \node[etq=amarillo!60] at (2.75,-0.75) {Winlink*};
-  \node[etq] at (1.75,-1.25) {Teléfono / mensajero\\por satélite};
-  \node[etq] at (1.75,-1.85) {Móvil};
-  \node[font=\bfseries\fontsize{8.5}{9}\selectfont] at (1.75,-2.6) {Ámbito de confianza};
-  \node[etq] at (-2.85,-2.05) {Medios que debe establecer\\el usuario a nivel local};
-  \node[etq=amarillo!60] at (-2.85,-2.75) {Funciones que pueden\\cubrir los recursos GhostNet};
+  etq/.default=celeste,
+  amb/.style={font=\bfseries\fontsize{8.5}{9}\selectfont,align=center}]
+  \fill[rosa]  (-3,0.95) circle (2.1);
+  \fill[amarillo!30] (2.3,1.15) circle (1.95);
+  \fill[verdeclaro]  (2.3,-1.15) circle (1.95);
+  \draw (-3,0.95) circle (2.1);
+  \draw (2.3,1.15) circle (1.95);
+  \draw (2.3,-1.15) circle (1.95);
+  \node[amb] at (-3,2.5) {Ámbito público};
+  \node[etq=amarillo!60] at (-3,1.95) {JS8Call*};
+  \node[etq=amarillo!60] at (-3,1.5) {RTTY*};
+  \node[etq] at (-3,0.85) {Cualquier comunicación\\dependiente de internet};
+  \node[etq=amarillo!60] at (-0.6,1.2) {Meshtastic};
+  \node[amb] at (2.3,2.6) {Ámbito de\\confianza parcial};
+  \node[etq=amarillo!60] at (2.3,2.0) {Winlink*};
+  \node[etq] at (2.3,1.5) {Repetidores VHF/UHF};
+  \node[etq] at (3.6,0.62) {Portátiles\\VHF/UHF};
+  \node[etq=amarillo!60] at (2.15,0.22) {Ion2G ALE};
+  \node[etq=amarillo!60] at (2.15,-0.24) {Meshtastic};
+  \node[etq=amarillo!60] at (1.05,-0.85) {JS8Call*};
+  \node[etq=amarillo!60] at (3.55,-0.85) {Winlink*};
+  \node[etq] at (2.3,-1.42) {Teléfono / mensajero\\por satélite};
+  \node[etq] at (2.3,-2.02) {Móvil};
+  \node[amb] at (2.3,-2.6) {Ámbito de\\confianza};
+  \node[etq] at (-3,-1.65) {Medios que debe establecer\\el usuario a nivel local};
+  \node[etq=amarillo!60] at (-3,-2.45) {Funciones que pueden\\cubrir los recursos GhostNet};
 \end{tikzpicture}
 \end{center}
 
