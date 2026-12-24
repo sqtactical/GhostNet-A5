@@ -402,6 +402,12 @@ battery usage.\\ \hline
   \contourlength{0.75pt}\contour{black}{#2}}}
 \newcommand{\soloemergencia}{THIS IS NOT A STANDARD NET, ONLY FOR USE IN A SCENARIO IN
   WHICH FCC AMATEUR RADIO REGULATIONS NO LONGER EXIST.}
+% Band label: size #1, shrunk only if it does not fit the column
+\newsavebox{\cajarotulo}
+\newcommand{\rotulobanda}[2]{%
+  \sbox{\cajarotulo}{\impactfont\fontsize{#1}{#1}\selectfont #2}%
+  {\Centering\ifdim\wd\cajarotulo>\bzq\resizebox{\bzq}{!}{\usebox{\cajarotulo}}%
+   \else\usebox{\cajarotulo}\fi\par}}
 \newcommand{\filabanda}[4]{%
   \cellcolor{#2}\begin{minipage}[c][#1][s]{\bzq}#3\end{minipage} &
   \cellcolor{#2}\begin{minipage}[c][#1][c]{\bdr}\offinterlineskip\impactfont
@@ -422,16 +428,16 @@ battery usage.\\ \hline
   \makebox[\bzq]{\impactfont\fontsize{10}{10}\selectfont\rule[-0.4em]{0pt}{1.4em}Band and Mode} &
   \makebox[\bdr]{\impactfont\fontsize{10}{10}\selectfont Details}\\ \hline
   \filabanda{26.5mm}{verdeclaro}{%
-    {\Centering\impactfont\fontsize{18}{18}\selectfont #2 DIGITAL\par}
+    \vspace*{2.5pt}\rotulobanda{18}{#2 DIGITAL}
     \vspace{1.5pt}{\Centering\fontsize{9}{9}\selectfont DMR TIER II STANDARD\par}
     \vfill{\bfseries\fontsize{11}{11}\selectfont PROWORD:\par}\vspace{2pt}
     {\color{verdefuerte}\proword{19}{#4}\par}\vspace{3.5pt}}{#3}
   \filabanda{15mm}{amarilloclaro}{%
-    \vspace{1pt}{\Centering\impactfont\fontsize{18}{18}\selectfont #2 ANALOG\par}\vfill
+    \vspace*{2.5pt}\rotulobanda{18}{#2 ANALOG}\vfill
     {\bfseries\fontsize{11}{11}\selectfont PROWORD: }{\color{amarillo}\proword{16}{#6}}\par
     \vspace{3.5pt}}{#5}
   \filabanda{41mm}{rojoclaro}{%
-    \vspace{1pt}{\Centering\impactfont\fontsize{17}{17}\selectfont ENCRYPTED #2\par}
+    \vspace*{2.5pt}\rotulobanda{17}{ENCRYPTED #2}
     \vspace{1.5pt}{\Centering\fontsize{9}{10}\selectfont DMR TIER II STANDARD\\
     {\fontsize{10}{11}\selectfont AES-256}\par}
     \vfill{\Centering\bfseries\fontsize{7.6}{8.6}\selectfont\soloemergencia\par}\vfill
