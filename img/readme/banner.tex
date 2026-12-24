@@ -1,0 +1,34 @@
+% !TEX program = xelatex
+% SPDX-License-Identifier: AGPL-3.0-only
+% README banner / Banner del README. From the main folder, desde la carpeta principal:
+%   xelatex img/readme/banner.tex   (x2)
+%   pdftoppm -r 144 -jpeg -singlefile banner.pdf img/readme/banner
+\def\camuflaje{original}
+\input{ghostnet_estilo}
+\geometry{paperwidth=800bp,paperheight=300bp,margin=0pt}
+\ClearShipoutPictureFG
+\newcommand{\hoja}[6]{% x, y, giro, pagina, ancho, archivo (alto = ancho x 1,414)
+  \node[rotate=#3,inner sep=0pt,fill=black,opacity=0.5,minimum width=#5bp,minimum height=1.414*#5bp]
+    at ($(#1,#2)+(4,-5)$) {};
+  \node[rotate=#3,inner sep=0pt,fill=white] at (#1,#2)
+    {\includegraphics[page=#4,width=#5bp]{pdf/GhostNet_#6.pdf}};}
+\newcommand{\txt}[4]{\node[anchor=base west,inner sep=0pt,text=#1,font=#2] at (#3) {#4};}
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay,x=1bp,y=1bp,shift={(current page.south west)}]
+  \clip (0,0) rectangle (800,300);
+  \node[inner sep=0pt] at (400,150) {\includegraphics[width=800bp]{portadas/camo_original_portada.jpg}};
+  \fill[black,opacity=0.35] (0,0) rectangle (800,300);
+  \hoja{716}{140}{-10}{23}{136}{original}
+  \hoja{650}{147}{-4}{22}{136}{EN_original}
+  \hoja{584}{150}{2}{12}{136}{original}
+  \hoja{515}{150}{8}{1}{140}{EN_multicam}
+  \fill[grisportada] (34,150) rectangle (400,258);
+  \draw[black,line width=1pt] (34,150) rectangle (400,258);
+  \txt{black}{\titfont\fontsize{62}{62}\selectfont}{49,197}{GhostNet}
+  \txt{black}{\titfont\fontsize{27}{27}\selectfont}{49,164}{Version 1.5}
+  \txt{white}{\titfont\fontsize{27}{27}\selectfont}{34,112}{S2 Underground}
+  \txt{white}{\bfseries\fontsize{15}{15}\selectfont}{34,80}{A5 edition · English \& Castellano}
+  \txt{white}{\fontsize{13}{13}\selectfont}{34,38}{Unofficial re-edition · Reedición no oficial · \usuariogithub}
+\end{tikzpicture}
+\end{document}
