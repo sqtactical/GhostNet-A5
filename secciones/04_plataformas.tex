@@ -380,6 +380,12 @@ cifrado, que un escáner no puede escuchar.}
   \contourlength{0.75pt}\contour{black}{#2}}}
 \newcommand{\soloemergencia}{NO ES UNA RED HABITUAL. SOLO PARA UN ESCENARIO EN EL
   QUE YA NO EXISTA LA NORMATIVA DE RADIOAFICIONADOS.}
+% Rotulo de banda: a tamano #1, reducido solo si no cabe en la columna
+\newsavebox{\cajarotulo}
+\newcommand{\rotulobanda}[2]{%
+  \sbox{\cajarotulo}{\impactfont\fontsize{#1}{#1}\selectfont #2}%
+  {\Centering\ifdim\wd\cajarotulo>\bzq\resizebox{\bzq}{!}{\usebox{\cajarotulo}}%
+   \else\usebox{\cajarotulo}\fi\par}}
 % Una fila: #1 alto, #2 fondo, #3 columna izquierda, #4 casillas de datos
 \newcommand{\filabanda}[4]{%
   \cellcolor{#2}\begin{minipage}[c][#1][s]{\bzq}#3\end{minipage} &
@@ -402,16 +408,16 @@ cifrado, que un escáner no puede escuchar.}
   \makebox[\bzq]{\impactfont\fontsize{10}{10}\selectfont\rule[-0.4em]{0pt}{1.4em}Banda y modo} &
   \makebox[\bdr]{\impactfont\fontsize{10}{10}\selectfont Detalles}\\ \hline
   \filabanda{26.5mm}{verdeclaro}{%
-    {\Centering\impactfont\fontsize{18}{18}\selectfont #2 DIGITAL\par}
+    \vspace*{2.5pt}\rotulobanda{18}{#2 DIGITAL}
     \vspace{1.5pt}{\Centering\fontsize{9}{9}\selectfont DMR TIER II ESTÁNDAR\par}
     \vfill{\bfseries\fontsize{11}{11}\selectfont PROWORD:\par}\vspace{2pt}
     {\color{verdefuerte}\proword{19}{#4}\par}\vspace{3.5pt}}{#3}
   \filabanda{15mm}{amarilloclaro}{%
-    \vspace{1pt}{\Centering\impactfont\fontsize{18}{18}\selectfont #2 ANALÓGICO\par}\vfill
+    \vspace*{2.5pt}\rotulobanda{18}{#2 ANALÓGICO}\vfill
     {\bfseries\fontsize{11}{11}\selectfont PROWORD: }{\color{amarillo}\proword{16}{#6}}\par
     \vspace{3.5pt}}{#5}
   \filabanda{41mm}{rojoclaro}{%
-    \vspace{1pt}{\Centering\impactfont\fontsize{17}{17}\selectfont #2 CIFRADO\par}
+    \vspace*{2.5pt}\rotulobanda{17}{#2 CIFRADO}
     \vspace{1.5pt}{\Centering\fontsize{9}{10}\selectfont DMR TIER II ESTÁNDAR\\
     {\fontsize{10}{11}\selectfont AES-256}\par}
     \vfill{\Centering\bfseries\fontsize{7.6}{8.6}\selectfont\soloemergencia\par}\vfill
